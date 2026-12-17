@@ -1,8 +1,8 @@
 # Muse Video 2 (20s) vs Muse Video 1 (10s) — Same Reference Image Test
 
-[![Preview](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133429614710280412-preview.webp)](https://suno.bi/muse-video?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=peiyuankp-280412)
+[![Preview](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133429614710280412-preview.webp)](https://suno.bi/prompts/muse-video-2/peiyuankp-280412?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=peiyuankp-280412)
 
-**[▶ Try Meta Muse Video 2 on SunoMV (32 cr/s · Web & MCP)](https://suno.bi/muse-video?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=peiyuankp-280412)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133429614710280412-video.mp4) · [Source post](https://x.com/peiyuankp/status/2133429614710280412)
+**[▶ Try Meta Muse Video 2 on SunoMV (32 cr/s · Web & MCP)](https://suno.bi/prompts/muse-video-2/peiyuankp-280412?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=peiyuankp-280412)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133429614710280412-video.mp4) · [Source post](https://x.com/peiyuankp/status/2133429614710280412)
 
 - Author / credit: 七七 (@peiyuankp)
 - Duration: 20.01 seconds
@@ -24,4 +24,4 @@ Prompt source: https://x.com/peiyuankp/status/2133429834768670749
 
 Original media, prompts and post text remain the property of their creators. See [media rights](../MEDIA-RIGHTS.md).
 
-[More Meta Muse Video 2 work on SunoMV →](https://suno.bi/muse-video?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos)
+[More Meta Muse Video 2 work on SunoMV →](https://suno.bi/prompts/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos)

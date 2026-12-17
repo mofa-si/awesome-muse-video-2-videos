@@ -1,8 +1,8 @@
 # Muse Video 2 (30s) vs Kling 4.5 (45s) — Song Dynasty Ink-Wash One-Take
 
-[![Preview](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133357152974844198-preview.webp)](https://suno.bi/muse-video?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=vastxie-844198)
+[![Preview](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133357152974844198-preview.webp)](https://suno.bi/prompts/muse-video-2/vastxie-844198?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=vastxie-844198)
 
-**[▶ Try Meta Muse Video 2 on SunoMV (32 cr/s · Web & MCP)](https://suno.bi/muse-video?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=vastxie-844198)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133357152974844198-video.mp4) · [Source post](https://x.com/vastxie/status/2133357152974844198)
+**[▶ Try Meta Muse Video 2 on SunoMV (32 cr/s · Web & MCP)](https://suno.bi/prompts/muse-video-2/vastxie-844198?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=vastxie-844198)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133357152974844198-video.mp4) · [Source post](https://x.com/vastxie/status/2133357152974844198)
 
 - Author / credit: 弎水 (@vastxie)
 - Duration: 45.04 seconds
@@ -29,4 +29,4 @@ Prompt source: https://x.com/vastxie/status/2133357705024942120
 
 Original media, prompts and post text remain the property of their creators. See [media rights](../MEDIA-RIGHTS.md).
 
-[More Meta Muse Video 2 work on SunoMV →](https://suno.bi/muse-video?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos)
+[More Meta Muse Video 2 work on SunoMV →](https://suno.bi/prompts/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos)

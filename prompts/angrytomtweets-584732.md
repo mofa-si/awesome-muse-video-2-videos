@@ -1,8 +1,8 @@
 # 6-Shot Handmade Claymation Kitchen Heist (Cat & Two Mice)
 
-[![Preview](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133381742438584732-preview.webp)](https://drama.so/features/ai-short-drama-generator?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=angrytomtweets-584732)
+[![Preview](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133381742438584732-preview.webp)](https://drama.so/prompts/muse-video-2/angrytomtweets-584732?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=angrytomtweets-584732)
 
-**[▶ Turn these Muse Video 2 story prompts into an AI short drama on DramaSo](https://drama.so/features/ai-short-drama-generator?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=angrytomtweets-584732)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133381742438584732-video.mp4) · [Source post](https://x.com/AngryTomtweets/status/2133381742438584732)
+**[▶ Turn these Muse Video 2 story prompts into an AI short drama on DramaSo](https://drama.so/prompts/muse-video-2/angrytomtweets-584732?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=angrytomtweets-584732)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133381742438584732-video.mp4) · [Source post](https://x.com/AngryTomtweets/status/2133381742438584732)
 
 - Author / credit: Angry Tom (@AngryTomtweets)
 - Duration: 20.00 seconds
@@ -28,4 +28,4 @@ Prompt source: https://x.com/AngryTomtweets/status/2133381742438584732
 
 Original media, prompts and post text remain the property of their creators. See [media rights](../MEDIA-RIGHTS.md).
 
-[More Meta Muse Video 2 work on DramaSo →](https://drama.so/features/ai-short-drama-generator?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos)
+[More Meta Muse Video 2 work on DramaSo →](https://drama.so/prompts/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos)

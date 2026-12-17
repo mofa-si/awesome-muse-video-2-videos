@@ -1,8 +1,8 @@
 # 30-Second 2D Hand-Drawn Sci-Fi Sea-City Anime Episode Clip
 
-[![Preview](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133417812312174668-preview.webp)](https://drama.so/features/ai-short-drama-generator?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=licoycn-174668)
+[![Preview](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133417812312174668-preview.webp)](https://drama.so/prompts/muse-video-2/licoycn-174668?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=licoycn-174668)
 
-**[▶ Turn these Muse Video 2 story prompts into an AI short drama on DramaSo](https://drama.so/features/ai-short-drama-generator?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=licoycn-174668)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133417812312174668-video.mp4) · [Source post](https://x.com/licoycn/status/2133417812312174668)
+**[▶ Turn these Muse Video 2 story prompts into an AI short drama on DramaSo](https://drama.so/prompts/muse-video-2/licoycn-174668?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=licoycn-174668)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133417812312174668-video.mp4) · [Source post](https://x.com/licoycn/status/2133417812312174668)
 
 - Author / credit: Licoy (@licoycn)
 - Duration: 30.00 seconds
@@ -24,4 +24,4 @@ Prompt source: https://x.com/licoycn/status/2133417873792217450
 
 Original media, prompts and post text remain the property of their creators. See [media rights](../MEDIA-RIGHTS.md).
 
-[More Meta Muse Video 2 work on DramaSo →](https://drama.so/features/ai-short-drama-generator?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos)
+[More Meta Muse Video 2 work on DramaSo →](https://drama.so/prompts/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos)

@@ -1,8 +1,8 @@
 # Night Courtyard Suspense Short with Girl and Black Cat (30s)
 
-[![Preview](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133405247515304099-preview.webp)](https://drama.so/features/ai-short-drama-generator?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=crazystarxu-304099)
+[![Preview](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133405247515304099-preview.webp)](https://drama.so/prompts/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=crazystarxu-304099#short-drama)
 
-**[▶ Turn these Muse Video 2 story prompts into an AI short drama on DramaSo](https://drama.so/features/ai-short-drama-generator?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=crazystarxu-304099)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133405247515304099-video.mp4) · [Source post](https://x.com/CrazystarXu/status/2133405247515304099)
+**[▶ Turn these Muse Video 2 story prompts into an AI short drama on DramaSo](https://drama.so/prompts/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=crazystarxu-304099#short-drama)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133405247515304099-video.mp4) · [Source post](https://x.com/CrazystarXu/status/2133405247515304099)
 
 - Author / credit: 暴躁的土拨鼠 (@CrazystarXu)
 - Duration: 30.00 seconds
@@ -20,4 +20,4 @@ The creator did not publish an exact prompt in the sources reviewed for this ent
 
 Original media, prompts and post text remain the property of their creators. See [media rights](../MEDIA-RIGHTS.md).
 
-[More Meta Muse Video 2 work on DramaSo →](https://drama.so/features/ai-short-drama-generator?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos)
+[More Meta Muse Video 2 work on DramaSo →](https://drama.so/prompts/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos)

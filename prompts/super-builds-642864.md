@@ -1,8 +1,8 @@
 # 5-Image R2V Oriental Mythology Megalith Journey (5 Hard Cuts)
 
-[![Preview](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133354798984642864-preview.webp)](https://suno.bi/muse-video?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=super-builds-642864)
+[![Preview](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133354798984642864-preview.webp)](https://suno.bi/prompts/muse-video-2/super-builds-642864?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=super-builds-642864)
 
-**[▶ Try Meta Muse Video 2 on SunoMV (32 cr/s · Web & MCP)](https://suno.bi/muse-video?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=super-builds-642864)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133354798984642864-video.mp4) · [Source post](https://x.com/super_builds/status/2133354798984642864)
+**[▶ Try Meta Muse Video 2 on SunoMV (32 cr/s · Web & MCP)](https://suno.bi/prompts/muse-video-2/super-builds-642864?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=super-builds-642864)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133354798984642864-video.mp4) · [Source post](https://x.com/super_builds/status/2133354798984642864)
 
 - Author / credit: 超人BOT (@super_builds)
 - Duration: 15.00 seconds
@@ -36,4 +36,4 @@ Prompt source: https://x.com/super_builds/status/2133354893880758780
 
 Original media, prompts and post text remain the property of their creators. See [media rights](../MEDIA-RIGHTS.md).
 
-[More Meta Muse Video 2 work on SunoMV →](https://suno.bi/muse-video?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos)
+[More Meta Muse Video 2 work on SunoMV →](https://suno.bi/prompts/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos)

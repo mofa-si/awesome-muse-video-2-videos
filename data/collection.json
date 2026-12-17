@@ -30,7 +30,8 @@
     "landingUrl": "https://suno.bi/muse-video",
     "landingUrlZh": "https://suno.bi/muse-video",
     "cta": "Try Meta Muse Video 2 on SunoMV (32 cr/s · Web & MCP)",
-    "ctaZh": "在 SunoMV 试用 Meta Muse Video 2（32 积分/秒 · 网页与 MCP）"
+    "ctaZh": "在 SunoMV 试用 Meta Muse Video 2（32 积分/秒 · 网页与 MCP）",
+    "pagesUrl": "https://suno.bi/prompts/muse-video-2"
   },
   "routes": [
     {
@@ -42,7 +43,8 @@
         "landingUrl": "https://drama.so/features/ai-short-drama-generator",
         "landingUrlZh": "https://drama.so/zh/features/ai-short-drama-generator",
         "cta": "Turn these Muse Video 2 story prompts into an AI short drama on DramaSo",
-        "ctaZh": "把这些 Muse Video 2 多镜头提示词放进 DramaSo 拍成 AI 短剧"
+        "ctaZh": "把这些 Muse Video 2 多镜头提示词放进 DramaSo 拍成 AI 短剧",
+        "pagesUrl": "https://drama.so/prompts/muse-video-2"
       },
       "description": "Short drama, anime episode clips, and multi-shot storytelling made with Meta Muse Video 2 (4–30s native stereo audio, up to 20 reference images). Watch creator takes with verbatim public prompts, then build your own multi-episode AI short drama in DramaSo.",
       "descriptionZh": "Meta Muse Video 2 创作的 AI 短剧、番剧片段与多镜头故事合集（4–30 秒原生立体声、最多 20 张参考图），附作者原文提示词，一键带进 DramaSo 生成完整分镜与短剧。"
