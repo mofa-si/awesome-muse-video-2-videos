@@ -1,0 +1,1119 @@
+{
+  "repo": "awesome-muse-video-2-videos",
+  "project": "sunomv",
+  "kind": "video",
+  "title": "Awesome Meta Muse Video 2 Videos, Prompts & Agent Skill",
+  "titleZh": "Meta Muse Video 2 精选视频、原文提示词与可安装 Agent Skill",
+  "description": "Curated Meta Muse Video 2 (4–30s 720p, native 48 kHz stereo audio, up to 20 reference images + 5 audio references, $0.08/s) creator videos, verbatim prompts, and an installable Agent Skill connected to the hosted SunoMV MCP server (suno.bi/api/mcp). Music videos, comparisons, 30s one-takes, and R2V route to SunoMV; short drama and anime storytelling route to DramaSo.",
+  "descriptionZh": "精选 Meta Muse Video 2（单镜 4–30 秒、720p、48 kHz 原生立体声、最多 20 张参考图 + 5 段参考音频、$0.08/秒）创作者视频与原文提示词，首屏内置可一行安装的 Agent Skill 与托管付费 SunoMV MCP（suno.bi/api/mcp，默认模型 muse-video-2，32 cr/s）。音乐 MV / 对比 / 30 秒一镜 / 多参考图分流至 SunoMV，短剧与番剧叙事分流至 DramaSo。",
+  "model": "Meta Muse Video 2",
+  "collectedOn": "2026-12-17",
+  "publicationCutoffUtc": "2026-12-16T18:00:00Z",
+  "maxDurationSeconds": 120,
+  "topics": [
+    "muse-video-2",
+    "meta-muse-video-2",
+    "meta-muse",
+    "ai-video",
+    "text-to-video",
+    "image-to-video",
+    "reference-to-video",
+    "agent-skills",
+    "mcp",
+    "music-video",
+    "short-drama",
+    "sunomv"
+  ],
+  "site": {
+    "name": "SunoMV",
+    "host": "suno.bi",
+    "landingUrl": "https://suno.bi/muse-video",
+    "landingUrlZh": "https://suno.bi/muse-video",
+    "cta": "Try Meta Muse Video 2 on SunoMV (32 cr/s · Web & MCP)",
+    "ctaZh": "在 SunoMV 试用 Meta Muse Video 2（32 积分/秒 · 网页与 MCP）"
+  },
+  "routes": [
+    {
+      "category": "short-drama",
+      "project": "drama",
+      "site": {
+        "name": "DramaSo",
+        "host": "drama.so",
+        "landingUrl": "https://drama.so/features/ai-short-drama-generator",
+        "landingUrlZh": "https://drama.so/zh/features/ai-short-drama-generator",
+        "cta": "Turn these Muse Video 2 story prompts into an AI short drama on DramaSo",
+        "ctaZh": "把这些 Muse Video 2 多镜头提示词放进 DramaSo 拍成 AI 短剧"
+      },
+      "description": "Short drama, anime episode clips, and multi-shot storytelling made with Meta Muse Video 2 (4–30s native stereo audio, up to 20 reference images). Watch creator takes with verbatim public prompts, then build your own multi-episode AI short drama in DramaSo.",
+      "descriptionZh": "Meta Muse Video 2 创作的 AI 短剧、番剧片段与多镜头故事合集（4–30 秒原生立体声、最多 20 张参考图），附作者原文提示词，一键带进 DramaSo 生成完整分镜与短剧。"
+    }
+  ],
+  "sponsor": {
+    "name": "SunoMV & DramaSo",
+    "host": "suno.bi",
+    "url": "https://suno.bi/muse-video",
+    "urlZh": "https://suno.bi/muse-video",
+    "tagline": "Run Meta Muse Video 2 (4–30s native stereo, 32 cr/s) in the browser or via hosted MCP (suno.bi/api/mcp) — built for AI music videos on SunoMV and AI short dramas on DramaSo.",
+    "taglineZh": "在网页或托管 MCP（suno.bi/api/mcp）直接跑 Meta Muse Video 2（4–30 秒原生立体声、32 积分/秒），覆盖 SunoMV 音乐 MV 与 DramaSo AI 短剧全流程。"
+  },
+  "skill": {
+    "name": "muse-video-2",
+    "installCmd": "npx skills add mofa-si/awesome-muse-video-2-videos",
+    "mcpAddCmd": "claude mcp add --transport http sunomv https://suno.bi/api/mcp",
+    "pluginMarketplaceCmd": "/plugin marketplace add mofa-si/sunomv-skill",
+    "pluginInstallCmd": "/plugin install sunomv@sunomv",
+    "mcpUrl": "https://suno.bi/api/mcp",
+    "mcpDocsUrl": "https://suno.bi/mcp",
+    "mcpKeyUrl": "https://suno.bi/user/integration",
+    "mcpHost": "suno.bi",
+    "skillPath": "skills/muse-video-2/SKILL.md",
+    "summary": "Install the Muse Video 2 prompt engineering & execution skill in one command, then connect the hosted SunoMV MCP server (`muse-video-2` is the default clip model at `32 cr/s` — quotes before every paid step).",
+    "summaryZh": "一行安装 Meta Muse Video 2 提示词与工作流 Skill，直连托管 SunoMV MCP（默认视频模型已切至 `muse-video-2`，`32 cr/s`，每次扣费前先报价再执行）。"
+  },
+  "news": [
+    {
+      "date": "2026-12-17",
+      "en": "Launch release: 53 verified Meta Muse Video 2 videos (10 verbatim public prompts) + installable `muse-video-2` Agent Skill & hosted `suno.bi/api/mcp` setup.",
+      "zh": "首发上线：收录 53 条核验通过的 Meta Muse Video 2 原创视频（含 10 条作者原文提示词），内置一行可装 `muse-video-2` Agent Skill 与 `suno.bi/api/mcp` 实战入口。"
+    }
+  ],
+  "mediaHosts": [
+    "bibigpt-apps.chatvid.ai"
+  ],
+  "categories": [
+    {
+      "id": "mv",
+      "en": "Music Videos, Singing & Rhythm",
+      "zh": "音乐 MV、演唱与节奏"
+    },
+    {
+      "id": "comparison",
+      "en": "Model Comparisons (vs Kling 4.5 / Veo 3.1 / HappyWan / Seedance)",
+      "zh": "同提示词模型对比（vs Kling 4.5 / Veo 3.1 / HappyWan / Seedance）"
+    },
+    {
+      "id": "one-take",
+      "en": "30s One-Take & Native Stereo Audio",
+      "zh": "30 秒一镜到底与原生立体声"
+    },
+    {
+      "id": "r2v",
+      "en": "Multi-Reference & Character Consistency (R2V)",
+      "zh": "多参考图与角色一致性（R2V）"
+    },
+    {
+      "id": "short-drama",
+      "en": "Short Drama, Anime & Multi-Shot Storytelling",
+      "zh": "短剧、番剧与多镜头叙事"
+    }
+  ],
+  "entries": [
+    {
+      "id": "alex-tctr-954140",
+      "title": "Multi-Stem AI Rock Band Music Video Chorus",
+      "titleZh": "多音轨分离参考摇滚乐队副歌 MV",
+      "category": "mv",
+      "author": {
+        "name": "Alex | TCTR",
+        "handle": "Alex_TCTR",
+        "url": "https://x.com/Alex_TCTR"
+      },
+      "sourceUrl": "https://x.com/Alex_TCTR/status/2133359897743954140",
+      "publishedAt": "2026-12-17T00:33:30Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133359897743954140-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133359897743954140-video.mp4",
+      "durationSeconds": 31.5,
+      "note": "Creator assigned separate audio stems to drummer, guitarist, and vocalist with character reference images across basement, street, underpass, and rooftop shots; notes shifting audio 6 frames earlier locks lip sync and beat."
+    },
+    {
+      "id": "hisa-aiart-131755",
+      "title": "Anime Girl Singing on a Snowy Observatory (30s Synced Audio)",
+      "titleZh": "雪夜展望台歌唱少女 30 秒音画同步单镜",
+      "category": "mv",
+      "author": {
+        "name": "HISA ✨️",
+        "handle": "HISA_AIArt",
+        "url": "https://x.com/HISA_AIArt"
+      },
+      "sourceUrl": "https://x.com/HISA_AIArt/status/2133354179192131755",
+      "publishedAt": "2026-12-17T00:10:46Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133354179192131755-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133354179192131755-video.mp4",
+      "durationSeconds": 30,
+      "note": "Continuous 30-second push-in from full body to face close-up with synced singing audio."
+    },
+    {
+      "id": "mirai-ai2050-543883",
+      "title": "30-Second High-Energy Studio Dance with Character Consistency",
+      "titleZh": "30 秒高强度排练室双人舞蹈与角色一致性",
+      "category": "mv",
+      "author": {
+        "name": "藍澤 ミライ",
+        "handle": "mirai_ai2050",
+        "url": "https://x.com/mirai_ai2050"
+      },
+      "sourceUrl": "https://x.com/mirai_ai2050/status/2133436312749543883",
+      "publishedAt": "2026-12-17T05:37:08Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133436312749543883-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133436312749543883-video.mp4",
+      "durationSeconds": 30,
+      "note": "Tests 30-second fast dance choreography and facial identity stability."
+    },
+    {
+      "id": "sdt-side-967246",
+      "title": "Summer Melancholy — 6-Cut Vertical 9:16 Mood Montage",
+      "titleZh": "《夏日忧郁》6 镜头竖屏 9:16 氛围感短片",
+      "category": "mv",
+      "author": {
+        "name": "SDT🌱",
+        "handle": "SDT_side",
+        "url": "https://x.com/SDT_side"
+      },
+      "sourceUrl": "https://x.com/SDT_side/status/2133431627086967246",
+      "publishedAt": "2026-12-17T05:18:31Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133431627086967246-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133431627086967246-video.mp4",
+      "durationSeconds": 18,
+      "note": "Vertical 9:16, 18-second 6-cut aesthetic sequence generated from storyboard scene stills."
+    },
+    {
+      "id": "voxelplot-326950",
+      "title": "Mixed-Media Basketball Montage (Live-Action + 2D Hand-Drawn FX)",
+      "titleZh": "实拍与手绘 2D 特效混剪篮球短片",
+      "category": "mv",
+      "author": {
+        "name": "VoxelPlot",
+        "handle": "voxelplot",
+        "url": "https://x.com/voxelplot"
+      },
+      "sourceUrl": "https://x.com/voxelplot/status/2133338691842326950",
+      "publishedAt": "2026-12-16T23:09:14Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133338691842326950-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133338691842326950-video.mp4",
+      "durationSeconds": 63.3,
+      "note": "Creator published a 5-part production breakdown covering art direction, lighting, 2D animation passes, and character design in the source thread."
+    },
+    {
+      "id": "jarvis11x-725641",
+      "title": "30-Second Rhythmic 18-Outfit Lookbook on One Character",
+      "titleZh": "单角色 30 秒 18 套穿搭卡点变装",
+      "category": "mv",
+      "author": {
+        "name": "Jarvis｜AI 商业实验室",
+        "handle": "jarvis11x",
+        "url": "https://x.com/jarvis11x"
+      },
+      "sourceUrl": "https://x.com/jarvis11x/status/2133416508885725641",
+      "publishedAt": "2026-12-17T04:18:27Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133416508885725641-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133416508885725641-video.mp4",
+      "durationSeconds": 30,
+      "note": "Single character switching across 18 distinct outfits in one 30-second rhythmic clip."
+    },
+    {
+      "id": "leviwoyun-405986",
+      "title": "Muse Video 2 vs Kling 4.5 — Snow Battlefield Action Comparison",
+      "titleZh": "Muse Video 2 对比 Kling 4.5：雪原动作大场面",
+      "category": "comparison",
+      "author": {
+        "name": "Levi 卧云",
+        "handle": "Leviwoyun",
+        "url": "https://x.com/Leviwoyun"
+      },
+      "sourceUrl": "https://x.com/Leviwoyun/status/2133403684302405986",
+      "publishedAt": "2026-12-17T03:27:29Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133403684302405986-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133403684302405986-video.mp4",
+      "durationSeconds": 45,
+      "note": "Side-by-side comparison evaluating Muse Video 2 ($0.08/s) against Kling 4.5 on dramatic action and motion."
+    },
+    {
+      "id": "sammyxxiv-334227",
+      "title": "Muse Video 2 vs Google Veo 3.1 — Street Walk Realism",
+      "titleZh": "Muse Video 2 对比 Google Veo 3.1：街头写实感",
+      "category": "comparison",
+      "author": {
+        "name": "SAMMY",
+        "handle": "sammyXXIV",
+        "url": "https://x.com/sammyXXIV"
+      },
+      "sourceUrl": "https://x.com/sammyXXIV/status/2133345767989334227",
+      "publishedAt": "2026-12-16T23:37:21Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133345767989334227-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133345767989334227-video.mp4",
+      "durationSeconds": 15,
+      "note": "Side-by-side street-level photorealism comparison between Muse Video 2 and Google Veo 3.1."
+    },
+    {
+      "id": "vastxie-844198",
+      "title": "Muse Video 2 (30s) vs Kling 4.5 (45s) — Song Dynasty Ink-Wash One-Take",
+      "titleZh": "Muse Video 2（30s）对比 Kling 4.5（45s）：零参考图水墨长镜头",
+      "category": "comparison",
+      "author": {
+        "name": "弎水",
+        "handle": "vastxie",
+        "url": "https://x.com/vastxie"
+      },
+      "sourceUrl": "https://x.com/vastxie/status/2133357152974844198",
+      "publishedAt": "2026-12-17T00:22:35Z",
+      "prompt": "A single unbroken 30-second continuous surrealist Chinese ink-wash (shuimohua) animated film, shot with museum-grade Song Dynasty landscape aesthetics. Strictly monochrome jet-black, charcoal, and misty gray sumi ink floating inside an expanse of pristine, crisp, unbleached off-white raw Xuan rice paper negative space (liubai). Strictly ONE isolated color accent in the entire film: a deep cinnabar vermilion red oiled-paper umbrella. Authentic fibrous ink-on-paper texture, dry-brush feibai strokes, and wet ink bleed — strictly NO yellow-sepia filter, NO neon colors, NO glossy 3D CGI plastic rendering, NO Westernized kung-fu clichés.\n[0:00–0:06] Overhead macro shot of a blank, textured raw white Xuan paper surface. The tip of a traditional wolf-hair calligraphy brush enters from the top edge and releases one heavy drop of jet-black liquid ink. The drop strikes the dry paper and blooms organically along raw paper fibers into five subtle shades of ink, while the surrounding white paper stays immaculate and clean.\n[0:06–0:13] Defying gravity, the wet ink bloom rises vertically off the flat paper in crisp calligraphic brush strokes, sculpting itself into a monumental floating Song Dynasty cliff peak and a narrow, graceful arched stone bridge suspended in pure white void. Thick black liquid ink pours down the cliff face as a silent suspended waterfall, shattering into drifting ink mist below.\n[0:13–0:22] The camera glides smoothly down to eye level beside the arched ink bridge. A solitary traditional ink-wash figure — a slender robed scholar wearing a bamboo rain hat and flowing wide-sleeved black-and-ash robes — walks calmly from left to right across the stone arch with steady, natural human gait. As the wind blows, the trailing hem of the scholar's dark sleeves continuously frays and dissolves into wispy dry-brush calligraphic ink trails without breaking human anatomy. In one hand, the scholar holds open the film's sole burst of color: a vivid cinnabar vermilion oiled-paper umbrella. Halfway across the bridge, the scholar pauses and tilts the umbrella slightly upward as a massive translucent liquid-ink koi fish glides cleanly through the open arch beneath the bridge, arcs gracefully overhead through the mist, and sheds floating beads of black liquid ink that bounce crisply off the red umbrella canopy without staining the red color.\n[0:22–0:30] The camera sweeps 180 degrees behind the umbrella-holding figure and pulls smoothly far back and upward in one unbroken motion — revealing that the entire floating ink mountain, arched bridge, waterfall, and miniature red-umbrella walker are suspended just inches above the dark wet pool of a black stone inkstone resting on a minimalist wooden scholar's desk. The wolf-hair brush and the stained Xuan paper corner from the opening second remain untouched beside the inkstone in quiet daylight.\nNative Diegetic Audio (minimalist, spacious, zero background music): [0:00–0:06] Near-silence, one crisp soft wet drop hitting dry paper and faint paper-fiber rustle. [0:06–0:13] Soft hollow wind through open void and gentle liquid ink trickle. [0:13–0:22] Delicate quiet footsteps on stone, soft rustle of silk sleeves, tiny crisp pat-pat taps of ink droplets striking the taut oiled-paper umbrella, followed by ONE single, clear, resonant guqin harmonic note echoing into stillness. [0:22–0:30] Sound softly recedes into calm quiet room tone. Strictly NO orchestral music, NO electronic synth, NO narration.",
+      "promptSourceUrl": "https://x.com/vastxie/status/2133357705024942120",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133357152974844198-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133357152974844198-video.mp4",
+      "durationSeconds": 45.04,
+      "note": "Top: Muse Video 2 (30s); bottom: Kling 4.5 (45s). Same zero-reference prompt; creator notes domestic models still edge ahead on Eastern ink-wash nuance."
+    },
+    {
+      "id": "badxstudio-807847",
+      "title": "Muse Video 2 vs HappyWan Prime vs Seedance 2.5 — Perfume Commercial",
+      "titleZh": "Muse Video 2 / HappyWan Prime / Seedance 2.5 香水广告同题盲测",
+      "category": "comparison",
+      "author": {
+        "name": "Bad Decisions Studio",
+        "handle": "badxstudio",
+        "url": "https://x.com/badxstudio"
+      },
+      "sourceUrl": "https://x.com/badxstudio/status/2133384952909807847",
+      "publishedAt": "2026-12-17T02:13:03Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133384952909807847-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133384952909807847-video.mp4",
+      "durationSeconds": 15,
+      "note": "Three-way commercial test (same prompt, one take each) comparing product specular detail and lighting."
+    },
+    {
+      "id": "anomalydaiki-924044",
+      "title": "Muse Video 2 vs HappyWan — Las Vegas Day-to-Night Timelapse",
+      "titleZh": "Muse Video 2 对比 HappyWan：拉斯维加斯昼夜延时",
+      "category": "comparison",
+      "author": {
+        "name": "drakemaly",
+        "handle": "anomalydaiki",
+        "url": "https://x.com/anomalydaiki"
+      },
+      "sourceUrl": "https://x.com/anomalydaiki/status/2133357548782924044",
+      "publishedAt": "2026-12-17T00:24:10Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133357548782924044-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133357548782924044-video.mp4",
+      "durationSeconds": 15,
+      "note": "Side-by-side Vegas day-to-night timelapse comparison."
+    },
+    {
+      "id": "offscreenhq-087764",
+      "title": "3-Model Same-Prompt Test: Two Hands Shuffling Cards (Kling vs Muse 2 vs HappyWan)",
+      "titleZh": "三模型同提示词手部物理测试：双手洗扑克牌",
+      "category": "comparison",
+      "author": {
+        "name": "Offscreen",
+        "handle": "offscreenhq",
+        "url": "https://x.com/offscreenhq"
+      },
+      "sourceUrl": "https://x.com/offscreenhq/status/2133436189181087764",
+      "publishedAt": "2026-12-17T05:36:39Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133436189181087764-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133436189181087764-video.mp4",
+      "durationSeconds": 30,
+      "note": "First take from each model with no retries; creator notes Muse Video 2 produced the most realistic hands while HappyWan executed a fuller riffle."
+    },
+    {
+      "id": "peiyuankp-280412",
+      "title": "Muse Video 2 (20s) vs Muse Video 1 (10s) — Same Reference Image Test",
+      "titleZh": "Muse Video 2（20s）对比一代（10s）：同参考图人物与穿搭还原",
+      "category": "comparison",
+      "author": {
+        "name": "七七",
+        "handle": "peiyuankp",
+        "url": "https://x.com/peiyuankp"
+      },
+      "sourceUrl": "https://x.com/peiyuankp/status/2133429614710280412",
+      "publishedAt": "2026-12-17T05:10:32Z",
+      "prompt": "参考图片给我生成一段 20秒的美女街头自拍比爱心视频",
+      "promptSourceUrl": "https://x.com/peiyuankp/status/2133429834768670749",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133429614710280412-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133429614710280412-video.mp4",
+      "durationSeconds": 20.01,
+      "note": "Same character reference image and prompt (only length raised from 10s to 20s); Muse Video 2 preserves facial identity, wrist cord, belt, and shoes."
+    },
+    {
+      "id": "souhiro-meem-ch-387905",
+      "title": "Muse Video 2 vs Muse Video 1 — Character Shape Consistency Comparison",
+      "titleZh": "Muse Video 2 对比一代：特殊造型角色一致性",
+      "category": "comparison",
+      "author": {
+        "name": "そぴちゃんねる",
+        "handle": "souhiro_meem_ch",
+        "url": "https://x.com/souhiro_meem_ch"
+      },
+      "sourceUrl": "https://x.com/souhiro_meem_ch/status/2133434315451387905",
+      "publishedAt": "2026-12-17T05:29:12Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133434315451387905-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133434315451387905-video.mp4",
+      "durationSeconds": 20,
+      "note": "Left: Muse Video 2; right: original Muse Video — compares character silhouette preservation."
+    },
+    {
+      "id": "dorayakiwalk-504913",
+      "title": "Original Indie Anime Scene vs Muse Video 2 Reference Remake",
+      "titleZh": "原创动画原片对比 Muse Video 2 同提示词+参考图重绘",
+      "category": "comparison",
+      "author": {
+        "name": "DorayakiWalk",
+        "handle": "DorayakiWalk",
+        "url": "https://x.com/DorayakiWalk"
+      },
+      "sourceUrl": "https://x.com/DorayakiWalk/status/2133434753030504913",
+      "publishedAt": "2026-12-17T05:30:57Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133434753030504913-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133434753030504913-video.mp4",
+      "durationSeconds": 10,
+      "note": "Left: original anime episode 18 scene; right: Muse Video 2 generated from the same prompt and reference image."
+    },
+    {
+      "id": "caravfxaigc-690845",
+      "title": "2D Cartoon Animal Action Test — Muse Video 2 vs Kling 4.5",
+      "titleZh": "2D 卡通动物打斗测试：Muse Video 2 与 Kling 4.5 实测对比",
+      "category": "comparison",
+      "author": {
+        "name": "Cara卡拉",
+        "handle": "caravfxaigc",
+        "url": "https://x.com/caravfxaigc"
+      },
+      "sourceUrl": "https://x.com/caravfxaigc/status/2133418571644690845",
+      "publishedAt": "2026-12-17T04:26:39Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133418571644690845-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133418571644690845-video.mp4",
+      "durationSeconds": 45,
+      "note": "Creator compares Muse Video 2 multi-reference flexibility against Kling 4.5 prompt adherence on 2D animation."
+    },
+    {
+      "id": "venturetwins-620602",
+      "title": "30-Second Pure Text-to-Video Sci-Fi Gym Encounter ($2.40 on fal)",
+      "titleZh": "30 秒纯文生视频科幻体育馆遭遇战（fal 成本 $2.40）",
+      "category": "one-take",
+      "author": {
+        "name": "Justine Moore",
+        "handle": "venturetwins",
+        "url": "https://x.com/venturetwins"
+      },
+      "sourceUrl": "https://x.com/venturetwins/status/2133332794365620602",
+      "publishedAt": "2026-12-16T22:45:48Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133332794365620602-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133332794365620602-video.mp4",
+      "durationSeconds": 30,
+      "note": "Pure text-to-video 30-second take highlighting spatial awareness, acting performance, and photorealism."
+    },
+    {
+      "id": "kevinro90-838845",
+      "title": "36-Second Continuous Pelican Riding a Bicycle Through 11 Art Styles",
+      "titleZh": "36 秒一镜到底：骑自行车的鹈鹕穿越 11 种艺术史画风",
+      "category": "one-take",
+      "author": {
+        "name": "KR9",
+        "handle": "KevinRo90",
+        "url": "https://x.com/KevinRo90"
+      },
+      "sourceUrl": "https://x.com/KevinRo90/status/2133383019230838845",
+      "publishedAt": "2026-12-17T02:05:22Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133383019230838845-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133383019230838845-video.mp4",
+      "durationSeconds": 36.03,
+      "note": "Continuous take morphing across cave painting, Dunhuang fresco, Song ink wash, ukiyo-e, Van Gogh, Mucha, silent film, pop art, cyberpunk, and photoreal."
+    },
+    {
+      "id": "kevinro90-575849",
+      "title": "40-Second Escaping Shrimp Across Traditional Chinese Art Styles",
+      "titleZh": "40 秒「逃跑的虾」穿越中国美术史 Muse Video 2 复刻",
+      "category": "one-take",
+      "author": {
+        "name": "KR9",
+        "handle": "KevinRo90",
+        "url": "https://x.com/KevinRo90"
+      },
+      "sourceUrl": "https://x.com/KevinRo90/status/2133395123417575849",
+      "publishedAt": "2026-12-17T02:53:28Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133395123417575849-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133395123417575849-video.mp4",
+      "durationSeconds": 40.04,
+      "note": "20-minute creator remake inspired by @splucksp's viral art-history shrimp film."
+    },
+    {
+      "id": "dragono64v-604030",
+      "title": "30-Second Unbroken FPV Drone Pursuit Over F1 Cars at Sunset",
+      "titleZh": "30 秒一镜到底：雨后黄昏 F1 赛道 FPV 穿越机追拍",
+      "category": "one-take",
+      "author": {
+        "name": "dragon",
+        "handle": "dragono64v",
+        "url": "https://x.com/dragono64v"
+      },
+      "sourceUrl": "https://x.com/dragono64v/status/2133395023819604030",
+      "publishedAt": "2026-12-17T02:53:04Z",
+      "prompt": "好莱坞大片级真实FPV穿越机航拍，第一人称视角，16mm超广角变形镜头，155°大视场，IMAX画幅质感，24fps电影帧率，180°快门真实运动模糊，横向变形镜头光晕，体积光，HDR高动态范围，青橙电影调色，轻微胶片颗粒，一镜到底无剪辑，真实物理运动、飞行惯性与轻微机身微震，16:9横屏，30秒完整单镜头。\n\n场景与主角锁定：黄昏F1赛道最后一圈，雨后湿滑沥青如镜面倒映晚霞，夕阳低悬于主直道尽头，逆光勾勒赛车与漫天水雾，远处满座看台、红白路肩、跨赛道天桥与发车格龙门架。20辆真实F1规格赛车：Halo保护架、巨大前后翼、半雨胎、雨灯闪烁，无品牌纯色涂装。主角全程锁定：领头红色赛车为英雄车，蓝色赛车为宿敌，银色与橙色为配角，其余车阵背景跟随；所有赛车方向、夕阳位置、赛道走向全程一致，不得跳变。\n\n0-5秒·决战开场：穿越机距湿路面仅30厘米高速倒飞，贴着主直道中央，正对迎面全油门冲来的20辆车阵。红车与蓝车并排居中领跑，半雨胎拉起数米高白色水雾尾迹被夕阳染成金色，路面倒影被车轮碾碎向两侧飞溅，看台人群起立挥舞旗帜，前景湿沥青、中景车阵、远景看台与落日形成三层强视差。水珠飞溅打在镜头上形成短暂水痕，随即被强气流吹散，营造即将相撞的窒息感。\n\n5-10秒·穿针与被超车：距红车不足3米时，穿越机猛然右倾35°滚转并180°甩尾转向，带真实惯性过冲，瞬间转为与车阵同向加速，从红车与蓝车之间不足1米的缝隙穿过，后轮与尾翼擦着画面边缘掠过，能看清车手头盔反光与胎面排水纹。紧接着进入一号弯，蓝车走外线晚刹车、轮胎轻微锁死冒出白烟，与红车轮对轮并排过弯，最终蓝车抢先出弯完成超车，红车被水雾吞没半个车身。\n\n10-15秒·DRS直道追猎：穿越机升至尾翼高约1米，沿车阵侧翼高速S形穿梭，掠过3-4辆赛车，DRS尾翼接连开合，赛车在尾流中左右摆动寻找超车角度。镜头俯冲穿过跨赛道天桥下方，桥上观众探身惊呼；再擦着挥绿旗的橙衣裁判站飞过，直升机影子在赛道上一闪而过。红车紧咬蓝车尾流，水雾在两车之间形成白色隧道，距离以肉眼可见的速度缩短。\n\n15-20秒·危机爆发：前方银色赛车在水雾中突然打滑横甩，轮胎白烟瞬间形成一堵烟墙，黄旗在裁判站挥舞。红车向左、蓝车向右同时紧急变线躲避，穿越机做一个完整桶滚从烟墙中央的缝隙中穿过，烟雾与水珠扑满镜头又瞬间散开，银车在路肩上惊险救回、没有碰撞。这一刻速度不减、危机解除，红蓝两车重新并排，胜负回到同一起跑线。\n\n20-25秒·绝境反超：雨势短暂加大，雨滴在镜头光晕中如金色流星，红车雨灯急闪。穿越机贴着维修区围墙低空掠过，维修团队探身挥拳呐喊。红车借尾流抽头而出，在发夹弯前极限晚刹车走内线，底盘钛合金滑板擦出火花，与蓝车轮对轮并排入弯，车手方向盘快速修正，红车以半个车身优势抢回领先，看台声浪肉眼可见地沸腾，彩烟在看台上空升起。\n\n25-30秒·冲线与史诗揭示：红蓝两车并排冲向终点线，裁判站挥舞黑白格旗，红车以鼻翼之差率先冲线，礼花与彩带在看台上空绽放。穿越机随即45°仰头螺旋爬升，穿透金色水雾云层冲向夕阳，速度转化为高度，车阵在下方显露全貌——20辆赛车如彩色河流蜿蜒穿过赛道S弯，每辆车拖着水雾尾迹，整条赛道、看台、远山与落日尽收眼底。最终停在120米高空俯瞰全景缓慢前推，太阳爆出自然光晕，最后一秒稳稳定格在史诗级大远景。\n\n全程实拍感：无慢动作，无镜头切换，无CG感，无画面变形，赛车结构准确、车轮转动与转向真实、红蓝主角车全程可辨认，光线为真实黄金时刻逆光，色彩为金、青、深灰的高级电影调色。\n\n好莱坞级声音设计：以真实同期声为底——F1 V6涡轮混动引擎高转尖啸带强烈多普勒效应，换挡与回火声，湿路面胎噪嘶嘶声，气流呼啸随滚转与转向变调，银车打滑时轮胎尖啸，看台人群声浪在反超与冲线时两次爆发，维修区呐喊短暂掠过，无线电只有模糊杂音、无清晰人声。在此之上叠加低音量史诗管弦乐：开场低弦乐脉动，危机段鼓点骤停只剩引擎与心跳般的低频，反超段铜管与打击乐全面爆发，冲线后音乐收束为温暖长音，引擎声渐远，风声空旷收尾。无解说，无歌词。\n\n无剪辑切换，无慢动作，无卡通，无CG渲染感，无赛车变形融合，无车轮错位，无漂浮滑行，无主角车颜色跳变，无赛道方向跳变，无品牌标志文字，无字幕水印，无镜头水痕长驻，无过曝死白，无血腥碰撞，无无人机机身入镜",
+      "promptSourceUrl": "https://x.com/dragono64v/status/2133395130052985244",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133395023819604030-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133395023819604030-video.mp4",
+      "durationSeconds": 30,
+      "note": "Full 30-second single-shot FPV racing choreography with wet-asphalt reflections and native engine roar."
+    },
+    {
+      "id": "jarvis11x-513474",
+      "title": "30-Second Unbroken FPV Harbor Flyover to Cargo Ship",
+      "titleZh": "30 秒无剪辑一镜到底 FPV 港口穿越至货轮",
+      "category": "one-take",
+      "author": {
+        "name": "Jarvis｜AI 商业实验室",
+        "handle": "jarvis11x",
+        "url": "https://x.com/jarvis11x"
+      },
+      "sourceUrl": "https://x.com/jarvis11x/status/2133406076691513474",
+      "publishedAt": "2026-12-17T03:37:00Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133406076691513474-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133406076691513474-video.mp4",
+      "durationSeconds": 30,
+      "note": "Used by the creator to verify full 30-second unbroken generation without 10s cuts."
+    },
+    {
+      "id": "timliu92-756107",
+      "title": "30-Second Street Breakfast Stall Story in One Continuous Take",
+      "titleZh": "30 秒一镜到底：写实街头早餐摊烟火气故事",
+      "category": "one-take",
+      "author": {
+        "name": "白日梦想家(｡･･｡)💤",
+        "handle": "timliu92",
+        "url": "https://x.com/timliu92"
+      },
+      "sourceUrl": "https://x.com/timliu92/status/2133385142240756107",
+      "publishedAt": "2026-12-17T02:13:48Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133385142240756107-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133385142240756107-video.mp4",
+      "durationSeconds": 30,
+      "note": "Scripted in 0-10s / 10-20s / 20-30s beats in a single 30-second generation with native street ambience."
+    },
+    {
+      "id": "wolfriccardo-519391",
+      "title": "One-Line Historical Prompt: November 10, 1938 in Türkiye",
+      "titleZh": "一句话历史提示词：1938 年 11 月 10 日的土耳其",
+      "category": "one-take",
+      "author": {
+        "name": "Riccardo Wolf",
+        "handle": "WolfRiccardo",
+        "url": "https://x.com/WolfRiccardo"
+      },
+      "sourceUrl": "https://x.com/WolfRiccardo/status/2133346821015519391",
+      "publishedAt": "2026-12-16T23:41:32Z",
+      "prompt": "November 10, 1938, in Türkiye.",
+      "promptSourceUrl": "https://x.com/WolfRiccardo/status/2133346821015519391",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133346821015519391-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133346821015519391-video.mp4",
+      "durationSeconds": 20,
+      "note": "Zero reference images, 20-second historical crowd and atmosphere test from a single date-and-place prompt."
+    },
+    {
+      "id": "influencer-seo-129365",
+      "title": "One-Line Historical Prompt: December 17, 1903, Kitty Hawk",
+      "titleZh": "一句话历史提示词：1903 年 12 月 17 日基蒂霍克首飞",
+      "category": "one-take",
+      "author": {
+        "name": "Bennett | Generative Media | AI SEO @ fal",
+        "handle": "influencer_seo",
+        "url": "https://x.com/influencer_seo"
+      },
+      "sourceUrl": "https://x.com/influencer_seo/status/2133435545888129365",
+      "publishedAt": "2026-12-17T05:34:06Z",
+      "prompt": "17 December 1903, Kitty Hawk, North Carolina.",
+      "promptSourceUrl": "https://x.com/influencer_seo/status/2133435545888129365",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133435545888129365-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133435545888129365-video.mp4",
+      "durationSeconds": 20,
+      "note": "Generated on fal Muse Video 2 MCP endpoint in 75 seconds from a single date-and-location prompt."
+    },
+    {
+      "id": "dondcruz-724840",
+      "title": "30-Second Natural Street Interview with Synced Dialogue",
+      "titleZh": "30 秒街头采访原生对白与环境音实测",
+      "category": "one-take",
+      "author": {
+        "name": "Don D'Cruz",
+        "handle": "_dondcruz",
+        "url": "https://x.com/_dondcruz"
+      },
+      "sourceUrl": "https://x.com/_dondcruz/status/2133430833373724840",
+      "publishedAt": "2026-12-17T05:15:22Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133430833373724840-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133430833373724840-video.mp4",
+      "durationSeconds": 30.21,
+      "note": "30-second handheld street-interview clip with natural spoken cadence and street noise."
+    },
+    {
+      "id": "ronrauwerda-035309",
+      "title": "Single-Prompt Skincare UGC Ad with Natural Voiceover",
+      "titleZh": "单提示词护肤品 UGC 真人口播广告",
+      "category": "one-take",
+      "author": {
+        "name": "Ron",
+        "handle": "RonRauwerda",
+        "url": "https://x.com/RonRauwerda"
+      },
+      "sourceUrl": "https://x.com/RonRauwerda/status/2133352019281035309",
+      "publishedAt": "2026-12-17T00:02:11Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133352019281035309-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133352019281035309-video.mp4",
+      "durationSeconds": 15,
+      "note": "15-second UGC commercial generated from a single prompt with synced spoken delivery."
+    },
+    {
+      "id": "mukuarchives-930343",
+      "title": "30-Second Realistic UGC Demo Without a Character Sheet",
+      "titleZh": "无角色设定图 30 秒写实 UGC 演示",
+      "category": "one-take",
+      "author": {
+        "name": "muku",
+        "handle": "mukuarchives",
+        "url": "https://x.com/mukuarchives"
+      },
+      "sourceUrl": "https://x.com/mukuarchives/status/2133423510684930343",
+      "publishedAt": "2026-12-17T04:46:16Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133423510684930343-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133423510684930343-video.mp4",
+      "durationSeconds": 30,
+      "note": "One-shot 30-second realistic UGC clip without reference sheets; creator shares process in replies."
+    },
+    {
+      "id": "mikimatsu3772-626099",
+      "title": "Winter Sunrise Runner Passing Fukuyama Castle (10s)",
+      "titleZh": "冬日朝霞中跑过福山城的慢跑者（10 秒）",
+      "category": "one-take",
+      "author": {
+        "name": "みきまつ",
+        "handle": "mikimatsu3772",
+        "url": "https://x.com/mikimatsu3772"
+      },
+      "sourceUrl": "https://x.com/mikimatsu3772/status/2133430234007626099",
+      "publishedAt": "2026-12-17T05:12:59Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133430234007626099-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133430234007626099-video.mp4",
+      "durationSeconds": 10,
+      "note": "10-second golden-hour outdoor running shot with atmospheric morning light."
+    },
+    {
+      "id": "tomochacafe-082829",
+      "title": "Morning Routine Lifestyle Digest with Native Sound (20s)",
+      "titleZh": "20 秒清晨洗漱日常蒙太奇与原生环境音",
+      "category": "one-take",
+      "author": {
+        "name": "ơ๑ㅇとも茶カフェ¨̮ 🍵۶",
+        "handle": "tomochacafe",
+        "url": "https://x.com/tomochacafe"
+      },
+      "sourceUrl": "https://x.com/tomochacafe/status/2133434484834082829",
+      "publishedAt": "2026-12-17T05:29:53Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133434484834082829-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133434484834082829-video.mp4",
+      "durationSeconds": 19.81,
+      "note": "Lifestyle morning routine clip generated in Muse Video 2 with minor pacing trim."
+    },
+    {
+      "id": "billh8x-856581",
+      "title": "30-Second Lakeside Teahouse Dialogue & Lip-Sync Test",
+      "titleZh": "30 秒湖畔茶室人物对话与口型实测",
+      "category": "one-take",
+      "author": {
+        "name": "bill",
+        "handle": "billh8x",
+        "url": "https://x.com/billh8x"
+      },
+      "sourceUrl": "https://x.com/billh8x/status/2133432176561856581",
+      "publishedAt": "2026-12-17T05:20:42Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133432176561856581-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133432176561856581-video.mp4",
+      "durationSeconds": 30,
+      "note": "Tests multi-character spoken dialogue and lip-sync improvement in Muse Video 2."
+    },
+    {
+      "id": "ailker-860312",
+      "title": "Multi-Scene Reference-to-Video Continuity Benchmark on fal",
+      "titleZh": "fal 多场景 R2V 角色与道具连续性长片实测",
+      "category": "r2v",
+      "author": {
+        "name": "ilker",
+        "handle": "ailker",
+        "url": "https://x.com/ailker"
+      },
+      "sourceUrl": "https://x.com/ailker/status/2133349055069860312",
+      "publishedAt": "2026-12-16T23:50:25Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133349055069860312-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133349055069860312-video.mp4",
+      "durationSeconds": 118.75,
+      "note": "Nearly 2-minute multi-scene R2V evaluation testing @jfischoff's reference-to-video benchmark on fal."
+    },
+    {
+      "id": "gavinni9-843743",
+      "title": "Flying Whale Outside a Cozy Train Window (R2V on fal)",
+      "titleZh": "温馨列车窗外的飞翔巨鲸（fal R2V 实测）",
+      "category": "r2v",
+      "author": {
+        "name": "gavinni",
+        "handle": "gavinni9",
+        "url": "https://x.com/gavinni9"
+      },
+      "sourceUrl": "https://x.com/gavinni9/status/2133339994198843743",
+      "publishedAt": "2026-12-16T23:14:24Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133339994198843743-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133339994198843743-video.mp4",
+      "durationSeconds": 12,
+      "note": "12-second stylized R2V shot directly out of fal's muse-video-2 reference-to-video endpoint."
+    },
+    {
+      "id": "super-builds-642864",
+      "title": "5-Image R2V Oriental Mythology Megalith Journey (5 Hard Cuts)",
+      "titleZh": "5 张参考图 R2V 东方神话巨构之旅（5 段硬切 + 连续配乐）",
+      "category": "r2v",
+      "author": {
+        "name": "超人BOT",
+        "handle": "super_builds",
+        "url": "https://x.com/super_builds"
+      },
+      "sourceUrl": "https://x.com/super_builds/status/2133354798984642864",
+      "publishedAt": "2026-12-17T00:13:14Z",
+      "prompt": "生成15秒东方神话史诗电影，9:16竖屏，1080×1920，24fps，带同步背景音乐，无字幕、无旁白、无水印。五张图依次做五个镜头，每段3秒，硬切，禁止图片之间变形融合。\n\n每段必须从原图首帧开始运动，保持原构图、机位、色彩和人物大小。人物始终是巨大建筑里的小小一个，禁止放大人物、禁止特写、禁止追踪裁切、禁止自动调色和压暗画面。去掉原图右下角水印，画面禁止出现任何文字。\n\n0—3秒古石祭坛：白衣人从平台走向台阶，云雾流动，瀑布下落；\n3—6秒云海露台：沿露台边缘慢走，衣摆长发被风吹动，云海翻涌；\n6—9秒白龙瀑布：沿栏杆行走，白龙云间游动，仙鹤飞过，瀑布持续下落；\n9—12秒星河镜面庭院：背对镜头走向远方，镜面倒影同步移动，星光轻闪；\n12—15秒月亮天门：先静立，再朝天城走两步，仙鹤从巨月前飞过，停在未抵达的瞬间。\n\n配乐一条线连续递进，切镜不重启：古钟洞箫开场，弦乐渐厚，中段中国大鼓进入，结尾圆号、弦乐和无词合唱到高潮，钟鸣收尾。环境声压在音乐下面，脚步声极轻。\n\n禁止：人物瞬移、脚底滑行、建筑变形、衣袍穿模、廉价仙侠特效、过曝神光、新增人物。",
+      "promptSourceUrl": "https://x.com/super_builds/status/2133354893880758780",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133354798984642864-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133354798984642864-video.mp4",
+      "durationSeconds": 15,
+      "note": "15-second 9:16 sequence keeping the tiny white-robed figure scale intact across 5 reference images with continuous score."
+    },
+    {
+      "id": "meatmetac-974654",
+      "title": "Plush Mascot Riding a Commuter Train (Two Stitched Shots)",
+      "titleZh": "毛绒角色通勤列车短片（双镜头衔接）",
+      "category": "r2v",
+      "author": {
+        "name": "Meat",
+        "handle": "MeatMETAc",
+        "url": "https://x.com/MeatMETAc"
+      },
+      "sourceUrl": "https://x.com/MeatMETAc/status/2133369759034974654",
+      "publishedAt": "2026-12-17T01:12:41Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133369759034974654-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133369759034974654-video.mp4",
+      "durationSeconds": 24.5,
+      "note": "Creator stitched two shorter shots for tighter direction control on character motion."
+    },
+    {
+      "id": "honeybiu-105157",
+      "title": "Cozy Mascot Hanging Lunar New Year Lanterns (Character Lock)",
+      "titleZh": "毛绒角色挂新春灯笼（16 秒多镜人物一致）",
+      "category": "r2v",
+      "author": {
+        "name": "HoneyBiu",
+        "handle": "HoneyBiu",
+        "url": "https://x.com/HoneyBiu"
+      },
+      "sourceUrl": "https://x.com/HoneyBiu/status/2133385971836105157",
+      "publishedAt": "2026-12-17T02:17:06Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133385971836105157-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133385971836105157-video.mp4",
+      "durationSeconds": 16.02,
+      "note": "16-second festive interior sequence demonstrating consistent character proportions and lighting."
+    },
+    {
+      "id": "baaadas-599689",
+      "title": "One-Sentence Prompt: Mascot Scrolling Reels of Itself",
+      "titleZh": "一句话提示词：吉祥物刷自己短视频后抬头看镜头",
+      "category": "r2v",
+      "author": {
+        "name": "Jiaming Song",
+        "handle": "baaadas",
+        "url": "https://x.com/baaadas"
+      },
+      "sourceUrl": "https://x.com/baaadas/status/2133432821146599689",
+      "publishedAt": "2026-12-17T05:23:16Z",
+      "prompt": "Jolly scrolling through Reels of itself, then looking at the camera.",
+      "promptSourceUrl": "https://x.com/baaadas/status/2133432821146599689",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133432821146599689-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133432821146599689-video.mp4",
+      "durationSeconds": 26.02,
+      "note": "26-second clip with generated phone UI, character voice, and sound design from a single sentence."
+    },
+    {
+      "id": "bilalpn-425073",
+      "title": "Character-Sheet Mascot Ice-Rescuing a European Town",
+      "titleZh": "角色设定图驱动：毛绒英雄冰封救援欧洲小镇",
+      "category": "r2v",
+      "author": {
+        "name": "Mohammed Bilal | AI Content Creator",
+        "handle": "bilalpn",
+        "url": "https://x.com/bilalpn"
+      },
+      "sourceUrl": "https://x.com/bilalpn/status/2133393235821425073",
+      "publishedAt": "2026-12-17T02:45:58Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133393235821425073-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133393235821425073-video.mp4",
+      "durationSeconds": 27.9,
+      "note": "28-second multi-shot character-sheet narrative clip with synced ambience."
+    },
+    {
+      "id": "yuya-bonheur-339174",
+      "title": "One-Line Prompt: Mascot Hitting a Home Run in a Packed Stadium",
+      "titleZh": "一句话提示词：吉祥物在满座棒球场击出本垒打",
+      "category": "r2v",
+      "author": {
+        "name": "ゆうや🐷ぼなーるちゃんねる⚾️",
+        "handle": "yuya_bonheur",
+        "url": "https://x.com/yuya_bonheur"
+      },
+      "sourceUrl": "https://x.com/yuya_bonheur/status/2133435564347339174",
+      "publishedAt": "2026-12-17T05:34:10Z",
+      "prompt": "テストでいい動画作って",
+      "promptSourceUrl": "https://x.com/yuya_bonheur/status/2133435564347339174",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133435564347339174-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133435564347339174-video.mp4",
+      "durationSeconds": 28,
+      "note": "28-second multi-scene sports sequence generated from a single short Japanese prompt."
+    },
+    {
+      "id": "misakin883-183854",
+      "title": "Reference-Image Character Dining Scene with Clear Japanese Dialogue",
+      "titleZh": "参考图角色用餐与清晰日语对白实测",
+      "category": "r2v",
+      "author": {
+        "name": "ミサキ",
+        "handle": "misakin883",
+        "url": "https://x.com/misakin883"
+      },
+      "sourceUrl": "https://x.com/misakin883/status/2133435944200183854",
+      "publishedAt": "2026-12-17T05:35:41Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133435944200183854-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133435944200183854-video.mp4",
+      "durationSeconds": 10,
+      "note": "10-second test highlighting improved reference-image fidelity and Japanese speech pronunciation."
+    },
+    {
+      "id": "kimmineum-846677",
+      "title": "Underwater Floating Plush Mascot Celebration (10s)",
+      "titleZh": "水下漂浮毛绒角色庆祝短片（10 秒）",
+      "category": "r2v",
+      "author": {
+        "name": "kimmineum",
+        "handle": "kimmineum",
+        "url": "https://x.com/kimmineum"
+      },
+      "sourceUrl": "https://x.com/kimmineum/status/2133436322555846677",
+      "publishedAt": "2026-12-17T05:37:11Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133436322555846677-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133436322555846677-video.mp4",
+      "durationSeconds": 10,
+      "note": "10-second sunlit underwater character animation with caustic reflections."
+    },
+    {
+      "id": "tirtavex-466642",
+      "title": "3-Reference-Image Multi-Character Park Conversation (30s)",
+      "titleZh": "3 张参考图多角色公园对话（30 秒）",
+      "category": "r2v",
+      "author": {
+        "name": "𝗧𝗶𝗿𝘁𝗮",
+        "handle": "tirtaVEX",
+        "url": "https://x.com/tirtaVEX"
+      },
+      "sourceUrl": "https://x.com/tirtaVEX/status/2133431091151466642",
+      "publishedAt": "2026-12-17T05:16:24Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133431091151466642-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133431091151466642-video.mp4",
+      "durationSeconds": 30,
+      "note": "30-second three-character dialogue scene driven by 3 reference images."
+    },
+    {
+      "id": "angrytomtweets-584732",
+      "title": "6-Shot Handmade Claymation Kitchen Heist (Cat & Two Mice)",
+      "titleZh": "6 镜头手工粘土定格动画：厨房奶酪大盗（猫与双鼠）",
+      "category": "short-drama",
+      "author": {
+        "name": "Angry Tom",
+        "handle": "AngryTomtweets",
+        "url": "https://x.com/AngryTomtweets"
+      },
+      "sourceUrl": "https://x.com/AngryTomtweets/status/2133381742438584732",
+      "publishedAt": "2026-12-17T02:00:18Z",
+      "prompt": "Shoot the storyboard in Image 1 as a claymation film: 20 seconds, six shots, one for each numbered panel, in order. The look: handmade plasticine puppets with visible fingerprints and tool marks, animated frame by frame at 12 frames a second, glass bead eyes, a miniature kitchen set of painted wood and card with tiny real props, warm practical light from a stove's little glow and a moonlit window, real miniature depth of field. It should look like a handmade film that took a year to shoot, never like 3D animation. The storyboard itself never appears; from the first frame it is the finished film.\n\n1: a cosy kitchen at night, a fat tabby cat asleep in a basket by the stove, the camera pushing in slowly. 2: two small mice peek out of a hole in the skirting board, one tall and thin, one round. 3: they tiptoe past the sleeping cat's twitching whiskers. 4: on the kitchen table, the last wedge of cheese under a glass dome; the round mouse lifts the dome while the thin one slides the wedge out. 5: close on the cat: one eye opens. 6: the mice run for their hole with the wedge carried between them, and the cat's paw lands just too late; hold.\n\nSound from the first frame to the last: the cat's slow snoring, a ticking clock, tiny pattering feet, the soft clink of the glass dome, a squeak; no music, no speech.",
+      "promptSourceUrl": "https://x.com/AngryTomtweets/status/2133381742438584732",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133381742438584732-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133381742438584732-video.mp4",
+      "durationSeconds": 20,
+      "note": "20-second 12fps stop-motion claymation generated from a 6-panel Muse Image 2 storyboard with pure foley audio (no music, no speech)."
+    },
+    {
+      "id": "licoycn-174668",
+      "title": "30-Second 2D Hand-Drawn Sci-Fi Sea-City Anime Episode Clip",
+      "titleZh": "30 秒原创二维手绘科幻海上城市番剧片段",
+      "category": "short-drama",
+      "author": {
+        "name": "Licoy",
+        "handle": "licoycn",
+        "url": "https://x.com/licoycn"
+      },
+      "sourceUrl": "https://x.com/licoycn/status/2133417812312174668",
+      "publishedAt": "2026-12-17T04:23:38Z",
+      "prompt": "16∶9横屏，30秒，原创二维手绘科幻动画，赛璐璐上色，深蓝的海上城市，楼顶架着密密麻麻的输电线，主角是穿黄色飞行夹克、戴红色护目镜的短发女维修员，随身带着一枚发蓝光的六角电池，镜头间保持服装和电池形状一致，普通话对白，无字幕  0到5秒，远景，整座城市从远到近逐片熄灯，海面上的倒影跟着消失，切近景，维修员按住耳机听到男声喊“备用电源也断了！”  5到12秒，侧面跟拍，维修员右手抓着电池沿屋顶奔跑，脚下金属踏板一块块亮起又熄灭，她冲到天台边缘，纵身跃向对面的发电塔  12到18秒，俯拍，她左手抓住塔边的栏杆，右手的电池脱手下坠，她用脚背把电池挑回空中，右手重新接住，配乐停一拍  18到25秒，近景，维修员把电池推入栏杆旁的六角插槽，咔哒一声，电流沿着线缆向四面八方跑开，她对着耳机说“抬头看看”  25到30秒，回到开头的城市全景，灯光从发电塔向外逐街亮起，海面重新映出整座城，远处传来一声轮船汽笛",
+      "promptSourceUrl": "https://x.com/licoycn/status/2133417873792217450",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133417812312174668-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133417812312174668-video.mp4",
+      "durationSeconds": 30,
+      "note": "5-beat 30-second cel-shaded anime episode sequence keeping jacket, goggles, and glowing hex battery consistent with Mandarin dialogue."
+    },
+    {
+      "id": "memuringo7544-011586",
+      "title": "Rooftop Fantasy Anime Parkour Extended via Continue-Video",
+      "titleZh": "奇幻屋顶跑酷动漫短片（含续写镜头）",
+      "category": "short-drama",
+      "author": {
+        "name": "まめ_りんご",
+        "handle": "memuringo7544",
+        "url": "https://x.com/memuringo7544"
+      },
+      "sourceUrl": "https://x.com/memuringo7544/status/2133368844958011586",
+      "publishedAt": "2026-12-17T01:09:03Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133368844958011586-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133368844958011586-video.mp4",
+      "durationSeconds": 20.02,
+      "note": "20-second anime action sequence demonstrating before/after extension continuity."
+    },
+    {
+      "id": "whatranjusaid-126733",
+      "title": "Fantasy Dragon Arena Cinematic Action Sequence (34s)",
+      "titleZh": "奇幻巨龙角斗场 34 秒电影感动作短片",
+      "category": "short-drama",
+      "author": {
+        "name": "Ranju",
+        "handle": "whatRanjuSaid",
+        "url": "https://x.com/whatRanjuSaid"
+      },
+      "sourceUrl": "https://x.com/whatRanjuSaid/status/2133405339748126733",
+      "publishedAt": "2026-12-17T03:34:04Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133405339748126733-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133405339748126733-video.mp4",
+      "durationSeconds": 34.01,
+      "note": "34-second dark-fantasy action sequence with fire effects and synchronized sound."
+    },
+    {
+      "id": "vinicioreis3-764812",
+      "title": "Delivery Rider Fleeing a T-Rex in Rainy São Paulo (3-Scene Story)",
+      "titleZh": "暴雨圣保罗外卖员躲避霸王龙 3 幕微短剧",
+      "category": "short-drama",
+      "author": {
+        "name": "vgreis",
+        "handle": "vinicioreis3",
+        "url": "https://x.com/vinicioreis3"
+      },
+      "sourceUrl": "https://x.com/vinicioreis3/status/2133339400557764812",
+      "publishedAt": "2026-12-16T23:12:03Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133339400557764812-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133339400557764812-video.mp4",
+      "durationSeconds": 30.08,
+      "note": "30-second 3-scene action micro-drama directed iteratively scene by scene."
+    },
+    {
+      "id": "jangxiin-021311",
+      "title": "Cyberpunk Rooftop Pursuit Anime Action Sequence (30s)",
+      "titleZh": "30 秒赛博朋克楼顶追逐动漫动作戏",
+      "category": "short-drama",
+      "author": {
+        "name": "3poche",
+        "handle": "JangXiin",
+        "url": "https://x.com/JangXiin"
+      },
+      "sourceUrl": "https://x.com/JangXiin/status/2133378814164021311",
+      "publishedAt": "2026-12-17T01:48:40Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133378814164021311-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133378814164021311-video.mp4",
+      "durationSeconds": 30.02,
+      "note": "High-tempo 30-second animated cyberpunk chase with explosions and dynamic camera sweeps."
+    },
+    {
+      "id": "darachaww-519263",
+      "title": "Period Drama Candlelit Interior Opening Scene (30s Critique)",
+      "titleZh": "30 秒古典室内烛光对话短剧开场（实测反馈）",
+      "category": "short-drama",
+      "author": {
+        "name": "Dara Chaw",
+        "handle": "DaraChaww",
+        "url": "https://x.com/DaraChaww"
+      },
+      "sourceUrl": "https://x.com/DaraChaww/status/2133358536109519263",
+      "publishedAt": "2026-12-17T00:28:05Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133358536109519263-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133358536109519263-video.mp4",
+      "durationSeconds": 30,
+      "note": "Creator's honest critique comparing Muse Video 2 against their prior reference-driven period drama opening."
+    },
+    {
+      "id": "densitylucky-742313",
+      "title": "30-Second Slice-of-Life Japanese Anime Scene on fal",
+      "titleZh": "fal 直出 30 秒日式日常番剧镜头",
+      "category": "short-drama",
+      "author": {
+        "name": "Density | AI 魔法师",
+        "handle": "Densitylucky",
+        "url": "https://x.com/Densitylucky"
+      },
+      "sourceUrl": "https://x.com/Densitylucky/status/2133422379078742313",
+      "publishedAt": "2026-12-17T04:41:46Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133422379078742313-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133422379078742313-video.mp4",
+      "durationSeconds": 30,
+      "note": "Calm 30-second slice-of-life anime sequence generated directly via fal ($0.08/s)."
+    },
+    {
+      "id": "crazystarxu-304099",
+      "title": "Night Courtyard Suspense Short with Girl and Black Cat (30s)",
+      "titleZh": "30 秒暗夜庭院少女与黑猫悬疑微短剧",
+      "category": "short-drama",
+      "author": {
+        "name": "暴躁的土拨鼠",
+        "handle": "CrazystarXu",
+        "url": "https://x.com/CrazystarXu"
+      },
+      "sourceUrl": "https://x.com/CrazystarXu/status/2133405247515304099",
+      "publishedAt": "2026-12-17T03:33:42Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133405247515304099-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133405247515304099-video.mp4",
+      "durationSeconds": 30,
+      "note": "30-second atmospheric thriller sequence testing story continuity."
+    },
+    {
+      "id": "licoycn-595704",
+      "title": "Vertical Sunlit Bedroom Daily-Life Micro-Drama (30s)",
+      "titleZh": "30 秒竖屏午后卧室日常微短剧",
+      "category": "short-drama",
+      "author": {
+        "name": "Licoy",
+        "handle": "licoycn",
+        "url": "https://x.com/licoycn"
+      },
+      "sourceUrl": "https://x.com/licoycn/status/2133382101722595704",
+      "publishedAt": "2026-12-17T02:01:44Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133382101722595704-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133382101722595704-video.mp4",
+      "durationSeconds": 30,
+      "note": "30-second quiet indoor vertical drama clip testing subtle motion."
+    },
+    {
+      "id": "i3fszkgtznmxglg-467385",
+      "title": "Neon Kabukicho Mascot Turf-War Comedy Skit (15s)",
+      "titleZh": "15 秒霓虹歌舞伎町吉祥物喜剧短片",
+      "category": "short-drama",
+      "author": {
+        "name": "全部入り速報 （with 三人のAI）| みんなの知りたい最新情報を全部入りby rosu",
+        "handle": "i3fSzkgtzNMxgLG",
+        "url": "https://x.com/i3fSzkgtzNMxgLG"
+      },
+      "sourceUrl": "https://x.com/i3fSzkgtzNMxgLG/status/2133412673031467385",
+      "publishedAt": "2026-12-17T04:03:12Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133412673031467385-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133412673031467385-video.mp4",
+      "durationSeconds": 15,
+      "note": "Stylized 15-second neon street comedy skit with synced Japanese dialogue."
+    },
+    {
+      "id": "fingvo-754111",
+      "title": "Neon Cyberpunk Action Rescue Sequence (30s)",
+      "titleZh": "30 秒霓虹赛博朋克动作救援短片",
+      "category": "short-drama",
+      "author": {
+        "name": "Fingvo",
+        "handle": "fingvo",
+        "url": "https://x.com/fingvo"
+      },
+      "sourceUrl": "https://x.com/fingvo/status/2133435066474754111",
+      "publishedAt": "2026-12-17T05:32:11Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133435066474754111-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133435066474754111-video.mp4",
+      "durationSeconds": 30,
+      "note": "30-second high-action cyberpunk rescue with sparks, flying debris, and synced SFX."
+    }
+  ]
+}
