@@ -12,6 +12,19 @@ Curated Meta Muse Video 2 (4–30s 720p, native 48 kHz stereo audio, up to 20 re
 
 **[SunoMV & DramaSo](https://suno.bi/muse-video?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=sponsor)** — Run Meta Muse Video 2 (4–30s native stereo, 32 cr/s) in the browser or via hosted MCP (suno.bi/api/mcp) — built for AI music videos on SunoMV and AI short dramas on DramaSo.
 
+## ⚡ Installable Agent Skill + Live MCP Server
+
+Install the Muse Video 2 prompt engineering & execution skill in one command, then connect the hosted SunoMV MCP server (`muse-video-2` is the default clip model at `32 cr/s` — quotes before every paid step).
+
+```bash
+npx skills add mofa-si/awesome-muse-video-2-videos
+claude mcp add --transport http sunomv https://suno.bi/api/mcp
+```
+
+- **Skill spec**: [`skills/muse-video-2/SKILL.md`](skills/muse-video-2/SKILL.md) (works with Claude Code, Codex, Cursor, Gemini CLI)
+- **Hosted MCP server**: `https://suno.bi/api/mcp` (OAuth or `sk_mv_` API key: [Get API Key](https://suno.bi/user/integration?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=skill-mcp-key) · [MCP Docs](https://suno.bi/mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=skill-mcp-docs))
+- **Claude Code plugin**: `/plugin marketplace add mofa-si/sunomv-skill` → `/plugin install sunomv@sunomv`
+
 **[▶ Try Meta Muse Video 2 on SunoMV (32 cr/s · Web & MCP)](https://suno.bi/muse-video?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos)**
 
 **[▶ Browse all and try them on SunoMV](https://suno.bi/prompts/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos)**

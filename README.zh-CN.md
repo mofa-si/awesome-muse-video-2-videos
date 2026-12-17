@@ -12,6 +12,19 @@
 
 **[SunoMV & DramaSo](https://suno.bi/muse-video?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=sponsor)** — 在网页或托管 MCP（suno.bi/api/mcp）直接跑 Meta Muse Video 2（4–30 秒原生立体声、32 积分/秒），覆盖 SunoMV 音乐 MV 与 DramaSo AI 短剧全流程。
 
+## ⚡ 一行安装 Agent Skill + 付费 MCP 实战调用
+
+一行安装 Meta Muse Video 2 提示词与工作流 Skill，直连托管 SunoMV MCP（默认视频模型已切至 `muse-video-2`，`32 cr/s`，每次扣费前先报价再执行）。
+
+```bash
+npx skills add mofa-si/awesome-muse-video-2-videos
+claude mcp add --transport http sunomv https://suno.bi/api/mcp
+```
+
+- **Skill 说明**：[`skills/muse-video-2/SKILL.md`](skills/muse-video-2/SKILL.md)（兼容 Claude Code / Codex / Cursor / Gemini CLI）
+- **托管 MCP 端点**：`https://suno.bi/api/mcp`（OAuth 或 `sk_mv_` Key：[获取 Key](https://suno.bi/user/integration?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=skill-mcp-key) · [MCP 文档](https://suno.bi/mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=skill-mcp-docs)）
+- **Claude Code 插件一键装**：`/plugin marketplace add mofa-si/sunomv-skill` → `/plugin install sunomv@sunomv`
+
 **[▶ 在 SunoMV 试用 Meta Muse Video 2（32 积分/秒 · 网页与 MCP）](https://suno.bi/muse-video?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos)**
 
 **[▶ 在 SunoMV 浏览全部并直接试](https://suno.bi/zh/prompts/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos)**
