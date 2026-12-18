@@ -7,7 +7,7 @@
   "description": "Curated Meta Muse Video 2 (4–30s 720p, native 48 kHz stereo audio, up to 20 reference images + 5 audio references, $0.08/s) creator videos, verbatim prompts, and an installable Agent Skill connected to the hosted SunoMV MCP server (suno.bi/api/mcp). Music videos, comparisons, 30s one-takes, and R2V route to SunoMV; short drama and anime storytelling route to DramaSo.",
   "descriptionZh": "精选 Meta Muse Video 2（单镜 4–30 秒、720p、48 kHz 原生立体声、最多 20 张参考图 + 5 段参考音频、$0.08/秒）创作者视频与原文提示词，首屏内置可一行安装的 Agent Skill 与托管付费 SunoMV MCP（suno.bi/api/mcp，默认模型 muse-video-2，32 cr/s）。音乐 MV / 对比 / 30 秒一镜 / 多参考图分流至 SunoMV，短剧与番剧叙事分流至 DramaSo。",
   "model": "Meta Muse Video 2",
-  "collectedOn": "2026-12-17",
+  "collectedOn": "2026-12-18",
   "publicationCutoffUtc": "2026-12-16T18:00:00Z",
   "maxDurationSeconds": 120,
   "topics": [
@@ -73,6 +73,11 @@
     "summaryZh": "一行安装 Meta Muse Video 2 提示词与工作流 Skill，直连托管 SunoMV MCP（默认视频模型已切至 `muse-video-2`，`32 cr/s`，每次扣费前先报价再执行）。"
   },
   "news": [
+    {
+      "date": "2026-12-18",
+      "en": "Daily refresh: +16 verified Meta Muse Video 2 videos (+6 verbatim public prompts, including 30s casting audition, candid iPhone UGC, 360° whip-pan R2V face lock, and 30s cel-anime short) — now 69 videos (16 verbatim prompts) from 63 creators.",
+      "zh": "每日增量更新：新增 16 条核验通过的 Meta Muse Video 2 原创视频（含 +6 条作者原文提示词，覆盖 30 秒四情绪试镜、手持实拍喜剧、360° 甩镜锁脸 R2V 与 30 秒手绘治愈动画）——累计 69 条视频（16 条原文提示词），来自 63 位创作者。"
+    },
     {
       "date": "2026-12-17",
       "en": "Launch release: 53 verified Meta Muse Video 2 videos (10 verbatim public prompts) + installable `muse-video-2` Agent Skill & hosted `suno.bi/api/mcp` setup.",
@@ -1116,6 +1121,310 @@
       "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133435066474754111-video.mp4",
       "durationSeconds": 30,
       "note": "30-second high-action cyberpunk rescue with sparks, flying debris, and synced SFX."
+    },
+    {
+      "id": "gillesguerraz-847404",
+      "title": "30s One-Take Casting Audition Across Four Directed Emotions",
+      "titleZh": "30 秒一镜到底四情绪试镜独白（画外音无线电导演指令）",
+      "category": "short-drama",
+      "author": {
+        "name": "Gilles Guerraz",
+        "handle": "gillesguerraz",
+        "url": "https://x.com/gillesguerraz"
+      },
+      "sourceUrl": "https://x.com/gillesguerraz/status/2133648217438847404",
+      "publishedAt": "2026-12-17T19:39:10Z",
+      "prompt": "DURATION: 30 seconds, single continuous shot, no cuts. \nSUBJECT:\n\nFRAMING & CAMERA: Static close-up, face only, from chin to top of forehead, eyes on the upper third. Eye-level, frontal, very slightly off-axis (3/4 tilt of a few degrees). 85mm full-frame equivalent, shallow depth of field, eyes in sharp focus. Locked-off camera, no movement, no zoom, no reframing.\n\nLIGHTING & LOOK: Neutral dark grey studio background, softly out of focus. Single large soft key light from camera-left, gentle fill from the right, faint rim light separating her hair from the background. Natural skin texture with visible pores, no retouching. Naturalistic, restrained color grade, low to moderate saturation.\n\nAUDIO: An off-screen male casting director voice gives each instruction. The voice has a lo-fi radio texture: band-limited mid frequencies, slight static, light compression, like a talkback speaker in a studio. The actress's voice is clean, close-miked, natural room tone. No music.\nTIMELINE:\n[0–7.5s]\n00:00 — Off-screen radio voice: \"First emotion: pride.\"\n00:01 — She reacts to the instruction and expresses pride.\n00:04 — She says: \"It was you.\"\n00:05 — She returns to a neutral listening face.\n[7.5–15s]\n00:07.5 — Off-screen radio voice: \"Guilt.\"\n00:08.5 — She expresses guilt.\n00:11 — She says: \"It was you.\"\n00:12 — She returns to a neutral listening face.\n[15–22.5s]\n00:15 — Off-screen radio voice: \"Relief.\"\n00:16 — She expresses relief.\n00:18.5 — She says: \"It was you.\"\n00:19.5 — She returns to a neutral listening face.\n[22.5–30s]\n00:22.5 — Off-screen radio voice: \"Suspicion.\"\n00:23.5 — She expresses suspicion.\n00:26 — She says: \"It was you.\"\n00:27 — She returns to a neutral listening face until the end of the shot.\n\nPERFORMANCE RULES: Her line is always exactly \"It was you.\", in English, with accurate lip sync.\n\nCONSTRAINTS: NO camera movement or cuts; NO exaggerated or theatrical expressions; NO crying with falling tears; NO changes in hair, makeup, earrings or clothing between emotions; NO face morphing or identity drift; NO lighting changes; NO on-screen text or subtitles; NO background music; NO extra dialogue beyond \"It was you.\"",
+      "promptSourceUrl": "https://x.com/gillesguerraz/status/2133648217438847404",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133648217438847404-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133648217438847404-video.mp4",
+      "durationSeconds": 30,
+      "note": "Locked-off 85mm studio close-up where an off-screen talkback radio casting director cues pride, guilt, relief, and suspicion in 7.5s intervals while the actress repeats \"It was you.\" with micro-expression shifts and consistent lighting."
+    },
+    {
+      "id": "kevin-t-ngo-342063",
+      "title": "Muse Video 2 VFX Previs vs GPT-6.3 Astra Real-Time GLSL Shaders",
+      "titleZh": "Muse Video 2 特效参考动画 vs GPT-6.3 Astra 实时 GLSL 着色器同屏对比",
+      "category": "comparison",
+      "author": {
+        "name": "Kevin Ngo",
+        "handle": "kevin_t_ngo",
+        "url": "https://x.com/kevin_t_ngo"
+      },
+      "sourceUrl": "https://x.com/kevin_t_ngo/status/2133664950212342063",
+      "publishedAt": "2026-12-17T20:45:40Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133664950212342063-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133664950212342063-video.mp4",
+      "durationSeconds": 26,
+      "note": "Game-dev workflow split screen: Nano Banana 3 keyframes animated into 5 VFX clips in ~2 minutes with Muse Video 2 (left) and recreated as real-time game-ready GLSL shaders (right)."
+    },
+    {
+      "id": "venturetwins-266115",
+      "title": "30s Candid iPhone Family UGC: Dad Brings Home the Wrong Dog",
+      "titleZh": "30 秒纯文生手持手机家庭实拍：老爸接错狗的一镜到底喜剧",
+      "category": "one-take",
+      "author": {
+        "name": "Justine Moore",
+        "handle": "venturetwins",
+        "url": "https://x.com/venturetwins"
+      },
+      "sourceUrl": "https://x.com/venturetwins/status/2133637348395266115",
+      "publishedAt": "2026-12-17T18:55:59Z",
+      "prompt": "An unguarded thirty seconds of real life. Candid iPhone footage with the specificity and immediacy of a genuinely funny family video that was never intended to go viral. A woman in her mid-twenties is filming her dad arriving home from the dog groomer because she wants to capture their family dog's ridiculously expensive new haircut. Her dad, Steve, 61, slightly overweight, faded navy polo shirt tucked into khaki shorts, reading glasses hanging from his collar, is coming up the driveway with a freshly groomed, medium-sized caramel Australian labradoodle wearing a little blue patterned bandana. He has unknowingly brought home someone else's dog. The daughter is behind the camera. Suburban Northern California. American English.\n\nLate afternoon sunshine, slightly overgrown hydrangeas, a concrete driveway with hairline cracks, an aging silver Subaru with the driver's side window still down. Honest unretouched faces, sun damage, ordinary clothes, beautifully detailed freshly clipped curly dog fur. The dog is friendly, curious and completely unconcerned, sniffing the unfamiliar surroundings and occasionally wagging his tail. Vertical handheld phone footage, slightly imperfect autofocus, framing that responds to events a fraction late. One continuous take.\n\nLive sound: dog tags jingling, nails clicking against concrete, a distant lawn mower, birds, the faint rustle of the phone being repositioned. Intelligible English dialogue, two distinct natural voices, accurate lip sync, no soundtrack or narration. The quoted lines happen once each, in order, casually, as if just thought of. Keep the hesitation, overlapping speech and breaths. The daughter's laughter occasionally interferes with her ability to speak clearly.\n\n0-5s: The daughter starts filming as her dad approaches with the dog. She speaks in an excited, affectionate high-pitched voice. \"Hi, Tilly! Oh my God, look at your little—\" Her voice abruptly returns to its normal register. \"Dad, whose dog is that?\"\n\n5-10s: Steve looks at his daughter, mildly confused, still walking toward her. \"What do you mean, whose dog is that? It's Tilly.\"\n\n10-15s: The daughter says \"Dad. That is not Tilly.\" Steve looks down at the dog and says, slightly defensively, \"Well, they've taken her a bit shorter than usual.\"\n\n15-20s: The dog turns sideways to investigate a flowerpot. The daughter says \"Dad. That's a boy.\" Steve stops walking. He looks down properly for the first time. A moment of genuine, silent realization. Very quietly, \"Oh, shit.\"\n\n20-25s: The daughter dissolves into laughter. Steve is still looking at the dog, beginning to piece together the events of the last twenty minutes. \"He didn't wanna get in the car.\"\n\n25-30s: Steve bends down to give the unfamiliar dog an apologetic scratch behind the ears. Almost to himself, with genuine regret, he says \"I kept saying, 'You love the car.'\" The camera shakes as his daughter completely loses it.\n\nSteve is a fundamentally sweet, competent man having an extremely embarrassing afternoon. His concern gradually shifts from defending himself to feeling terrible for the dog. Underplay everything. No exaggerated double takes, no deliberate comedic timing, no knowing smiles at the camera. The dog behaves like a real dog throughout, with no anthropomorphic reactions. Natural motion, ordinary exposure, no slow motion, titles, subtitles, logos or camera interface.",
+      "promptSourceUrl": "https://x.com/venturetwins/status/2133638554358313070",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133637348395266115-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133637348395266115-video.mp4",
+      "durationSeconds": 28.8,
+      "note": "Pure text-to-video single 30s take in vertical handheld phone framing with overlapping laughter, subtle timing beats, and naturalistic backyard sound effects (tags jingling, birds, distant mower)."
+    },
+    {
+      "id": "lonely-mh-528289",
+      "title": "Golden-Hour Seaside Boardwalk 360° Whip-Pan Face Lock (R2V)",
+      "titleZh": "日落海边木栈道 360° 甩镜一镜到底锁脸实测（单参考图）",
+      "category": "r2v",
+      "author": {
+        "name": "Lonely",
+        "handle": "Lonely__MH",
+        "url": "https://x.com/Lonely__MH"
+      },
+      "sourceUrl": "https://x.com/Lonely__MH/status/2133468463574528289",
+      "publishedAt": "2026-12-17T07:44:54Z",
+      "prompt": "一张参考图定人：长相、发型、妆容、服装全部照参考图来，不额外添加妆容细节，不换脸、不改脸型。场景：海边木栈道，日落前金色逆光，海面波光、栏杆与远处灯塔虚化成背景。10 秒一镜到底、绝不切镜：0–2s 低角度仰拍，沿栈道边走边摆；2–3s 卡在音乐重拍上甩手机 360° 旋转转场，带强运动模糊且不许推迟——旋转的只是镜头和背景，人物始终是同一个人、同一个身体连续转过去；3–5s 侧面跟拍与低角度仰拍交替；5–10s 转前置自拍，微笑拨头发，最后看向镜头收尾。全程手持轻微晃动、真实手机抓拍感、浅景深；皮肤保留毛孔与自然油光、不磨皮，海风吹动发丝和衣摆。全程画面里有且只有一个人物。卡点音乐，甩镜瞬间卡重拍。9:16、30fps。负面词：复制人、双人、重影、换脸、服装变化、甩镜推迟、手指错乱、硬切、水印、字幕。",
+      "promptSourceUrl": "https://x.com/Lonely__MH/status/2133468467932381640",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133468463574528289-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133468463574528289-video.mp4",
+      "durationSeconds": 10,
+      "note": "Single reference image locked across a 10s boardwalk walk, beat-synced 360° camera whip-pan with motion blur, and front-facing selfie close-up without identity or outfit drift."
+    },
+    {
+      "id": "ozansihay-252592",
+      "title": "30s Street Dance & Bilingual Singing MV with Vinyl-to-Stage Transition",
+      "titleZh": "30 秒街头唱跳 MV（英/土双语人声 + 黑胶唱片转场至街头舞台）",
+      "category": "mv",
+      "author": {
+        "name": "Ozan Sihay",
+        "handle": "ozansihay",
+        "url": "https://x.com/ozansihay"
+      },
+      "sourceUrl": "https://x.com/ozansihay/status/2133461613315252592",
+      "publishedAt": "2026-12-17T07:17:41Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133461613315252592-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133461613315252592-video.mp4",
+      "durationSeconds": 30,
+      "note": "Creator tested English and Turkish native vocal generation in Muse Video 2, showcasing a fluid vinyl-to-street-stage cut and synchronized street dance choreography."
+    },
+    {
+      "id": "gerem-x-188364",
+      "title": "Rainy French Boulangerie Dialogue Scene with Native French Audio",
+      "titleZh": "雨夜法式面包店对话短片（原生法语对白与环境声压测）",
+      "category": "short-drama",
+      "author": {
+        "name": "Geremy | Creative Strategist",
+        "handle": "gerem_x",
+        "url": "https://x.com/gerem_x"
+      },
+      "sourceUrl": "https://x.com/gerem_x/status/2133581271574188364",
+      "publishedAt": "2026-12-17T15:13:09Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133581271574188364-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133581271574188364-video.mp4",
+      "durationSeconds": 20,
+      "note": "20s multi-beat narrative test evaluating Muse Video 2 native French speech cadence, bakery ambience, and natural counter interaction without external audio references."
+    },
+    {
+      "id": "ronrauwerda-520191",
+      "title": "30s Multi-Shot Primetime Soap-Opera Drama Ad from One Prompt",
+      "titleZh": "单提示词 30 秒美剧狗血短剧多镜切分（4 张产品参考图一致）",
+      "category": "short-drama",
+      "author": {
+        "name": "Ron",
+        "handle": "RonRauwerda",
+        "url": "https://x.com/RonRauwerda"
+      },
+      "sourceUrl": "https://x.com/RonRauwerda/status/2133502541497520191",
+      "publishedAt": "2026-12-17T10:00:19Z",
+      "prompt": "Vertical 9:16 scripted TV drama scene, soap opera / reality-drama style, 30 seconds, native audio, multi-shot with cinematic cuts. Looks like a scene from a primetime drama series women watch: shot on a cinema camera with shallow depth of field, smooth stabilized camera, slow push-ins on faces, shot / reverse shot dialogue coverage, held reaction shots. Not a phone selfie, not a casual UGC skit.\n\nCharacters (2 on screen):\n- Carol, 56, shoulder length grey-brown hair, bare face with visible fine lines, tired looking skin and slight redness, elegant but simple cream blouse.\n- Diane, 55, her old friend, neat blonde bob, full glamorous makeup, fitted navy blazer, smug and condescending.\nSetting: an upscale but real living room in Carol's home, set for a family party tonight: a few balloons, glasses, candles and a gift bag on the table, warm practical lamps mixed with soft window light, cinematic contrast, warm filmic color grade.\n\n0 to 3s (cold open confrontation, dialogue from the very first frame): medium close-up on Diane holding a wine glass, she looks Carol slowly up and down with a pitying smile: \"oh Carol... you look so tired. are you sleeping at all?\"\n3 to 7s: reverse shot on Carol, frozen, hurt, she touches her cheek without thinking. Cut back to Diane, glancing toward the front door: \"and guess who's coming tonight. your ex. with his new girlfriend.\"\n7 to 9s: close-up on Carol's face, the sting lands, her eyes glisten, she turns and walks out. Hold the reaction for a beat.\n9 to 12s: cut to Carol's bathroom mirror, warm vanity light, she stares at her tired reflection, takes a breath, picks up the pink Smooche bottle from @Image1.\n12 to 17s: insert close-up: she pumps the bottle and dabs the white cream onto her cheek with her fingertips, leaving visible white streaks (like @Image3), then blends in small circles and the white turns into her natural skin tone as she blends (like @Image4). Slow push-in on the color change.\n17 to 21s: cut back to the living room. Carol walks in, skin even and fresh but still real with texture, chin up, standing tall. Reverse shot: Diane turns, stops mid sentence, stares, lowers her glass: \"wait... what did you do?\"\n21 to 26s: close-up on Carol, calm confident smile, she holds the pink Smooche bottle from @Image2 up so the label faces camera: \"it's smooche. it adapts to my skin tone and it doesnt settle into my fine lines.\" Hold Diane's stunned reaction.\n26 to 30s (cliffhanger): the front door opens, a man's voice off screen: \"Carol?\" Carol slowly turns toward the door with a confident look, Diane watches, frozen. End on Carol's face as the door opens. Cut to black.\n\nProduct must match the reference photos exactly: matte raspberry pink pump bottle with a rounded pink pump top with a small opening, vertical white \"SMOOCHE\" lettering, small white text \"COLOR CHANGING FOUNDATION\", \"15 SPF\" and \"30 ml / 1.01 fl oz\", pink cap. The cream comes out white and blends into her skin tone. No other brands or logos.\n\nRealism: real mature skin texture with visible pores, fine lines and small imperfections, natural makeup on Diane, no AI glow, no beauty filter, no skin smoothing, no plastic skin, realistic TV drama lighting and color grade, real detailed sets. Real restrained soap-opera acting played completely straight, natural reactions and timing, dramatic but believable. Clear natural voices, room tone, soft pump click, door opening sound, no music. No captions, no subtitles, no on screen text.",
+      "promptSourceUrl": "https://x.com/RonRauwerda/status/2133539659674423381",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133502541497520191-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133502541497520191-video.mp4",
+      "durationSeconds": 30,
+      "note": "Vertical 9:16 scripted TV-drama structure with cold-open dialogue, shot/reverse-shot coverage, bathroom mirror insert, @Image1-@Image4 reference consistency, and 26-30s cliffhanger."
+    },
+    {
+      "id": "xiemaimai610-963410",
+      "title": "Borrow Me a Cloud: 30s Original Pastoral Cel-Anime Short Film",
+      "titleZh": "《借我一朵云》30 秒原创手绘赛璐璐治愈系田园动画短片",
+      "category": "short-drama",
+      "author": {
+        "name": "谢麦麦",
+        "handle": "Xiemaimai610",
+        "url": "https://x.com/Xiemaimai610"
+      },
+      "sourceUrl": "https://x.com/Xiemaimai610/status/2133544930907963410",
+      "publishedAt": "2026-12-17T12:48:45Z",
+      "prompt": "《借我一朵云》30 秒原创动画短片方案\n一句话概念\n夏日山村，8 岁的小满在树下捡到一朵会下小雨的云，把它装进玻璃罐，带到外婆干涸的菜园。云落下雨，菜园复苏；雨停后，小云回到天空，留下彩虹。\n角色与风格锚点\n小满：8 岁女孩，黑色齐耳短发，圆脸，小黑点眼睛，黄色无袖棉布裙，草帽（红丝带），棕色凉鞋，手提系麻绳的透明玻璃罐。\n小云：巴掌大的白色云朵精灵，两只小黑点眼睛，小嘴，无四肢，边缘柔软半透明，会下极细的银丝小雨，带暖光；可长成一小片雨云。\n外婆：70 多岁，灰白头发盘成发髻，蓝色碎花衬衫，围裙，站在木屋廊下。\n场景：南方山村，夏日午后，稻田、田埂、老樟树、木桥、木屋、菜园、远山。\n风格：1980 年代日本手绘赛璐璐动画质感，水彩手绘背景，柔和夏日自然光，青草绿 / 稻田金 / 天空蓝，纸张纹理与轻微胶片颗粒，圆脸、简洁黑点眼睛、温暖手绘线条，安静舒缓的镜头，轻盈的魔法感，原创角色。不要出现龙猫、猫巴士、小梅 / 小月等现有角色。\n中文风格锚点（每次粘在镜头提示词前后）：\n1980 年代日本手绘赛璐璐动画质感，水彩手绘背景，夏日乡村，柔和的午后自然光，青草绿、稻田金、天空蓝，细腻的田园植物与老木屋，纸张纹理和轻微胶片颗粒，人物圆脸、简洁黑点眼睛、温暖手绘线条，安静舒缓的镜头，轻盈的魔法感，原创角色。\n30 秒分镜\n时间\n镜头\n画面\n运镜\n声音\n0–5s\n1 夏日田埂\n小满提玻璃罐跑过稻田；远处外婆在给干涸菜园浇水\n低机位广角，缓慢横移跟随\n蝉鸣、风声、脚步、远处水桶声\n5–10s\n2 树下发现\n老樟树下，小满发现一朵巴掌大的小云在给枯萎向日葵下小雨\n中景推近特写，浅景深\n树叶沙沙、极细的雨声\n10–15s\n3 装进罐子\n小满把云放进玻璃罐，云在罐里旋转发光\n特写微距，缓慢环绕\n玻璃轻响、轻柔钢琴进入\n15–20s\n4 抱罐奔跑\n小满抱着发光的罐子跑过田埂、木桥\n侧面跟拍\n风、稻浪、轻快的音乐盒\n20–25s\n5 菜园降雨\n打开罐子，小云变大降雨，菜叶抬头，外婆微笑\n广角中景，随云上摇\n雨声渐大，音乐舒展\n25–30s\n6 云归彩虹\n雨停，彩虹出现，小云升空，小满挥手，镜头拉远\n缓慢后拉\n雨后水滴、风声、音乐收束\n全局负面提示词\n不要3D渲染、不要写实、不要CGI塑料感、不要霓虹色、不要赛博朋克、不要粗黑描边、不要西式卡通、不要Q版、不要大眼睛、不要动作番风格、不要快速剪辑、不要抖动镜头、不要镜头光晕、不要文字、不要水印、不要logo、不要多余手指、不要多余肢体、不要变形的手、不要变形的脸、不要重复人物、不要现代建筑、不要汽车、不要电线、不要龙猫、猫巴士、小梅小月等任何现有动画角色、不要低分辨率、不要模糊、不要闪烁、不要变形。\n逐镜提示词\n镜头 1｜0–5s｜夏日田埂\n画面：夏日南方山村，稻田铺向远山。小满沿田埂跑来，远处外婆在菜园浇水。\n中文提示词：\n夏日南方山村，金绿色稻田一直铺到远山，木屋升起细烟。8 岁女孩小满，黑色短发，黄色连衣裙，草帽红丝带，手提系麻绳的透明玻璃罐，沿田埂轻快跑来。远处木屋前，外婆正提着小水桶，给一小块干涸的菜园浇水。风掠过稻穗和女孩的裙摆，阳光从树叶间洒下，蝉鸣。低机位广角，镜头缓慢横移跟随，手绘赛璐璐动画质感，水彩背景，柔和夏日光线，画面有纸张纹理。\n运镜：低机位广角，缓慢横移，跟随女孩。音效：蝉鸣、风吹稻穗、轻快脚步、远处水桶落地声。\n镜头 2｜5–10s｜树下发现\n画面：老樟树下，小满拨开蕨叶，发现小云卡在树根旁，正给一株枯萎向日葵下小雨。\n中文提示词：\n老樟树下，斑驳阳光。小满蹲下拨开蕨叶，发现一团巴掌大的白色小云卡在树根旁，云朵自带极细的小雨，正落在一株低垂的向日葵上。小云只有两只小黑点眼睛，边缘柔软半透明，微微发抖。小满慢慢伸手，小云先缩了一下，又轻轻靠近她的指尖。中景推近到特写，浅景深，手绘赛璐璐动画，水彩背景，安静、好奇、温柔。\n运镜：中景缓慢推近至特写，浅景深。音效：树叶沙沙、极细的雨丝声、轻微的呼吸声。\n镜头 3｜10–15s｜装进罐子\n画面：小满把云放进玻璃罐，云在罐里旋转，罐壁泛起暖光，罐底积起一层雨水。\n中文提示词：\n特写，小满的双手捧着巴掌大的小白云，小心地把它放进透明玻璃罐。小云在罐中轻轻旋转，柔软的云边贴着玻璃，罐壁泛起一圈暖光，罐底聚起浅浅一层雨水。小满的眼睛亮起来，露出安静的微笑。背景是虚化的树荫和金色光斑，微距，镜头缓慢环绕，手绘赛璐璐动画，水彩背景，通透的光线。\n运镜：特写微距，缓慢环绕。音效：玻璃轻响、细雨、钢琴单音进入。\n镜头 4｜15–20s｜抱罐奔跑\n画面：小满抱着发光的玻璃罐跑过田埂，跑过小木桥；罐里的云光随步伐晃动。\n中文提示词：\n侧面跟拍，小满抱着发光的玻璃罐沿田埂奔跑，跑过一座小木桥。稻浪向两边分开，蜻蜓掠过，风吹起她的裙摆和草帽红丝带。罐里的小云发出柔和的光，随着步伐轻轻晃动。远处是外婆的木屋和菜园，夏日午后，手绘赛璐璐动画，水彩背景，动态自然，镜头平稳跟随，不炫技。\n运镜：侧面跟拍，平稳，保持女孩在画面中。音效：风声、稻浪、轻快音乐盒、木桥轻响。\n镜头 5｜20–25s｜菜园降雨\n画面：小满打开罐子，小云升空变大，落下温柔的雨；菜叶抬头，外婆从廊下走来。\n中文提示词：\n外婆的菜园，午后阳光，土地有些干，菜叶低垂。小满站在菜园中央，打开玻璃罐，小云飘出来，在空中慢慢变大，变成一小片柔软的积雨云，落下细密温柔的雨。雨滴打在叶片上，水珠滚落，蔬菜慢慢抬起头。外婆从木屋廊下走来，手搭在额前，露出惊喜又温柔的笑。广角中景，镜头随云上升轻轻上摇，手绘赛璐璐动画，水彩背景，雨丝细腻，温暖治愈。\n运镜：广角中景，随云上升轻微上摇，最后稳住菜园和雨幕。音效：雨声渐大、叶片滴水、音乐舒展。\n镜头 6｜25–30s｜云归彩虹\n画面：雨停，彩虹出现，小云升回天空，小满挥手，镜头拉远露出山村暮色。\n中文提示词：\n雨停了，夕阳从云缝里照下来，菜园上空出现一道浅浅的彩虹。小云慢慢升上天空，变回一朵普通的白云，小满仰头挥手，外婆站在木廊下微笑。镜头从女孩的背影缓慢拉远，露出木屋、菜园、稻田和远山，暮色渐起，天空干净，手绘赛璐璐动画，水彩背景，温柔的告别感，最后定格在远景。\n运镜：从女孩背影缓慢后拉至山村全景，最后轻微上摇到天空。音效：雨后水滴、晚风、音乐收束，留一点蝉鸣。\n声音与剪辑建议\n音乐：钢琴 + 音乐盒 / 八音盒，60–70 BPM。0–5s 只有环境声；10s 起钢琴单音；20s 下雨时加入弦乐铺底；25s 后收束。\n旁白（可选）：开头一句“那年夏天，我向天空借了一朵云。”结尾一句“后来我才知道，它还给了我一整个夏天。”\n剪辑：6 段各 5 秒，镜头间用 0.5 秒柔和叠化；第 5 镜到第 6 镜用雨声做声音桥。\n片名：结尾可在画面右下角后期加小字“借我一朵云”，不要让模型直接生成文字。",
+      "promptSourceUrl": "https://x.com/Xiemaimai610/status/2133551372238995599",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133544930907963410-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133544930907963410-video.mp4",
+      "durationSeconds": 30.5,
+      "note": "Six-shot 30s original anime story with explicit style anchors (1980s hand-drawn cel animation, watercolor countryside, paper grain) and full shot-by-shot Chinese prompts."
+    },
+    {
+      "id": "salmaaboukarr-959263",
+      "title": "10s Minimalist Trench-Coat Fashion Runway Walk (Pure T2V)",
+      "titleZh": "10 秒极简风衣 T 台走秀一镜直出（纯文生视频）",
+      "category": "one-take",
+      "author": {
+        "name": "Salma",
+        "handle": "Salmaaboukarr",
+        "url": "https://x.com/Salmaaboukarr"
+      },
+      "sourceUrl": "https://x.com/Salmaaboukarr/status/2133661659725959263",
+      "publishedAt": "2026-12-17T20:32:35Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133661659725959263-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133661659725959263-video.mp4",
+      "durationSeconds": 10,
+      "note": "Clean vertical text-to-video runway test preserving garment drape, walking gait, front-row audience depth, and natural daylight shadows."
+    },
+    {
+      "id": "xiemaimai610-505555",
+      "title": "Cats Are Liquid: 8s Surreal Fluid-Physics Ginger Cat Loop",
+      "titleZh": "“猫是液体”8 秒毛流感流体物理循环实验（含中英原文提示词）",
+      "category": "one-take",
+      "author": {
+        "name": "谢麦麦",
+        "handle": "Xiemaimai610",
+        "url": "https://x.com/Xiemaimai610"
+      },
+      "sourceUrl": "https://x.com/Xiemaimai610/status/2133739958326505555",
+      "publishedAt": "2026-12-18T01:43:43Z",
+      "prompt": "A fluffy orange cat on a kitchen counter gradually melts into a glossy, fur-textured liquid puddle, flows smoothly across the counter, climbs up the side of a bookshelf, and reforms into a cat on the shelf, blinks and flicks its tail. Realistic fur and fluid physics, soft morning light, shallow depth of field, 4K, 24fps, vertical 9:16, 8 seconds, seamless loop, no text, no watermark.",
+      "promptSourceUrl": "https://x.com/Xiemaimai610/status/2133740307426795709",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133739958326505555-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133739958326505555-video.mp4",
+      "durationSeconds": 8,
+      "note": "8s vertical 9:16 physics showcase turning a fluffy orange cat into a glossy fur-textured stream that climbs a wooden bookshelf and reforms seamlessly."
+    },
+    {
+      "id": "gertywood5-185388",
+      "title": "Desert Standoff Dialogue: Directing Micro-Expressions & Breathing Pauses",
+      "titleZh": "荒漠对峙长镜头演技实测：微表情与台词呼吸停顿导演示范",
+      "category": "short-drama",
+      "author": {
+        "name": "Gertywood",
+        "handle": "Gertywood5",
+        "url": "https://x.com/Gertywood5"
+      },
+      "sourceUrl": "https://x.com/Gertywood5/status/2133745383885185388",
+      "publishedAt": "2026-12-18T02:05:17Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133745383885185388-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133745383885185388-video.mp4",
+      "durationSeconds": 68.5,
+      "note": "Creator demonstrates explicit micro-expression direction and unhurried dialogue beats in Muse Video 2 to keep dramatic acting grounded past the uncanny valley."
+    },
+    {
+      "id": "taney-01-199323",
+      "title": "20s Fictional Japanese Commercial with Readable Package Copy (Muse Image 2 + Video 2)",
+      "titleZh": "20 秒虚构“二度寝专用闹钟”三场景日系广告（包装日文字全程可读）",
+      "category": "r2v",
+      "author": {
+        "name": "たねぃ",
+        "handle": "taney_01",
+        "url": "https://x.com/taney_01"
+      },
+      "sourceUrl": "https://x.com/taney_01/status/2133744843537199323",
+      "publishedAt": "2026-12-18T02:03:08Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133744843537199323-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133744843537199323-video.mp4",
+      "durationSeconds": 20,
+      "note": "End-to-end Muse Image 2 + Muse Video 2 workflow generating a spoof alarm-clock package and 3-scene 20s TV spot with Japanese narration, BGM, SFX, and legible packaging typography."
+    },
+    {
+      "id": "miaemma-world-027594",
+      "title": "Dual-Character 2D Illustration to Synced BGM Idol Dance (R2V)",
+      "titleZh": "双原创角色 2D 插画转卡点 BGM 舞蹈动画（旋转跳跃不崩人设）",
+      "category": "r2v",
+      "author": {
+        "name": "ミア・エマワールド",
+        "handle": "MiaEmma_WORLD",
+        "url": "https://x.com/MiaEmma_WORLD"
+      },
+      "sourceUrl": "https://x.com/MiaEmma_WORLD/status/2133744205336027594",
+      "publishedAt": "2026-12-18T02:00:36Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133744205336027594-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133744205336027594-video.mp4",
+      "durationSeconds": 10,
+      "note": "Two original illustrated characters (Mia & Emma) animated from 2D reference art into a 10s synchronized-BGM dance clip holding spins, jumps, and peace signs without identity drift."
+    },
+    {
+      "id": "gear-ailab-998428",
+      "title": "15s Five-Member Idol Group Stage MV in One Generation",
+      "titleZh": "单次生成 15 秒五人女团舞台 MV（全景→特写→定格编舞连贯）",
+      "category": "mv",
+      "author": {
+        "name": "ギア｜AI音楽×Colab実戦ラボ",
+        "handle": "gear_ailab",
+        "url": "https://x.com/gear_ailab"
+      },
+      "sourceUrl": "https://x.com/gear_ailab/status/2133668563885998428",
+      "publishedAt": "2026-12-17T21:00:01Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133668563885998428-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133668563885998428-video.mp4",
+      "durationSeconds": 15,
+      "note": "Single-generation 15s stage music video with synced native audio seamlessly linking a five-member wide choreography shot, center close-up, and synchronized ending pose."
+    },
+    {
+      "id": "jack-dnf-133352",
+      "title": "30s Five-Act Dunhuang Flying-Apsaras Fashion Film with In-Scene Calligraphy",
+      "titleZh": "一条提示词 30 秒五幕敦煌飞天时装片（全程锁脸 + 画面内生书法字）",
+      "category": "one-take",
+      "author": {
+        "name": "Jack_zhang",
+        "handle": "Jack_dnf",
+        "url": "https://x.com/Jack_dnf"
+      },
+      "sourceUrl": "https://x.com/Jack_dnf/status/2133746053124133352",
+      "publishedAt": "2026-12-18T02:07:56Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133746053124133352-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133746053124133352-video.mp4",
+      "durationSeconds": 30,
+      "note": "30s single-prompt fashion film spanning Dunhuang grottoes, pipa split-collage, and desert scenes while keeping the model face locked and rendering Chinese calligraphy natively in-frame."
+    },
+    {
+      "id": "roomvri1-961529",
+      "title": "20s Tokyo Night Drone Aerial Flythrough (Muse Image 2 + Video 2)",
+      "titleZh": "20 秒东京夜景无人机航拍一镜穿越（Muse Image 2 + Video 2）",
+      "category": "one-take",
+      "author": {
+        "name": "なんでも発見ROOM",
+        "handle": "ROOMvri1",
+        "url": "https://x.com/ROOMvri1"
+      },
+      "sourceUrl": "https://x.com/ROOMvri1/status/2133744334310961529",
+      "publishedAt": "2026-12-18T02:01:07Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133744334310961529-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133744334310961529-video.mp4",
+      "durationSeconds": 20,
+      "note": "Continuous vertical dusk-to-night Tokyo cityscape flythrough over neon alleys, rail tracks, and skyline towers created with Muse Image 2 + Muse Video 2."
     }
   ]
 }
