@@ -7,7 +7,7 @@
   "description": "Curated Meta Muse Video 2 (4–30s 720p, native 48 kHz stereo audio, up to 20 reference images + 5 audio references, $0.08/s) creator videos, verbatim prompts, and an installable Agent Skill connected to the hosted SunoMV MCP server (suno.bi/api/mcp). Music videos, comparisons, 30s one-takes, and R2V route to SunoMV; short drama and anime storytelling route to DramaSo.",
   "descriptionZh": "精选 Meta Muse Video 2（单镜 4–30 秒、720p、48 kHz 原生立体声、最多 20 张参考图 + 5 段参考音频、$0.08/秒）创作者视频与原文提示词，首屏内置可一行安装的 Agent Skill 与托管付费 SunoMV MCP（suno.bi/api/mcp，默认模型 muse-video-2，32 cr/s）。音乐 MV / 对比 / 30 秒一镜 / 多参考图分流至 SunoMV，短剧与番剧叙事分流至 DramaSo。",
   "model": "Meta Muse Video 2",
-  "collectedOn": "2026-12-18",
+  "collectedOn": "2026-12-19",
   "publicationCutoffUtc": "2026-12-16T18:00:00Z",
   "maxDurationSeconds": 120,
   "topics": [
@@ -73,6 +73,11 @@
     "summaryZh": "一行安装 Meta Muse Video 2 提示词与工作流 Skill，直连托管 SunoMV MCP（默认视频模型已切至 `muse-video-2`，`32 cr/s`，每次扣费前先报价再执行）。"
   },
   "news": [
+    {
+      "date": "2026-12-19",
+      "en": "Daily refresh: +14 verified Meta Muse Video 2 videos (+4 verbatim public prompts, including 72s Prague tram film, 30s RUVESQ fragrance commercial, 26s one-take family comedy, and 90s Nokia-cam ball mouse tutorial) — now 83 videos (20 verbatim prompts) from 77 creators.",
+      "zh": "每日增量更新：新增 14 条核验通过的 Meta Muse Video 2 原创视频（含 +4 条作者原文提示词，覆盖 72 秒布拉格电车纪实短片、30 秒三世界高定香水广告、26 秒一镜到底家庭喜剧与 90 年代诺基亚画质清鼠标）——累计 83 条视频（20 条原文提示词），来自 77 位创作者。"
+    },
     {
       "date": "2026-12-18",
       "en": "Daily refresh: +16 verified Meta Muse Video 2 videos (+6 verbatim public prompts, including 30s casting audition, candid iPhone UGC, 360° whip-pan R2V face lock, and 30s cel-anime short) — now 69 videos (16 verbatim prompts) from 63 creators.",
@@ -1425,6 +1430,272 @@
       "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133744334310961529-video.mp4",
       "durationSeconds": 20,
       "note": "Continuous vertical dusk-to-night Tokyo cityscape flythrough over neon alleys, rail tracks, and skyline towers created with Muse Image 2 + Muse Video 2."
+    },
+    {
+      "id": "oozn-115929",
+      "title": "90s Nokia-Cam Tutorial: Cleaning a Beige Mechanical Ball Mouse",
+      "titleZh": "90 年代诺基亚画质复刻：手把手演示清理滚球鼠标（30 秒一镜实拍感）",
+      "category": "one-take",
+      "author": {
+        "name": "onur ozcan",
+        "handle": "oozn",
+        "url": "https://x.com/oozn"
+      },
+      "sourceUrl": "https://x.com/oozn/status/2133949911465115929",
+      "publishedAt": "2026-12-18T15:38:00Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133949911465115929-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2133949911465115929-video.mp4",
+      "durationSeconds": 30,
+      "note": "Viral 30s single-take nostalgia clip shot in early-2000s Nokia phone texture with CRT monitor, beige mechanical keyboard, and hands unscrewing a classic trackball mouse."
+    },
+    {
+      "id": "gizakdag-522961",
+      "title": "Black-and-White 1950s Retro Sci-Fi UFO Invasion Short",
+      "titleZh": "黑白 1950 年代复古科幻飞碟入侵短片（Midjourney + Muse Video 2）",
+      "category": "short-drama",
+      "author": {
+        "name": "Gizem Akdag",
+        "handle": "gizakdag",
+        "url": "https://x.com/gizakdag"
+      },
+      "sourceUrl": "https://x.com/gizakdag/status/2134024400714522961",
+      "publishedAt": "2026-12-18T20:34:00Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134024400714522961-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134024400714522961-video.mp4",
+      "durationSeconds": 25,
+      "note": "25s Midjourney + Muse Video 2 monochrome archival-cinema experiment turning vintage street scenes into a sudden flying-saucer comedy twist."
+    },
+    {
+      "id": "paulhan-23-141333",
+      "title": "4-Model Same-Prompt Drama Comparison: Muse Video 2 vs Wan 3.0 vs HappyWan vs Seedance 2.5",
+      "titleZh": "同提示词四模型短剧实测对比：Muse Video 2 → Wan 3.0 → HappyWan → Seedance 2.5",
+      "category": "comparison",
+      "author": {
+        "name": "Paul Han",
+        "handle": "paulhan_23",
+        "url": "https://x.com/paulhan_23"
+      },
+      "sourceUrl": "https://x.com/paulhan_23/status/2134048333522141333",
+      "publishedAt": "2026-12-18T22:09:06Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134048333522141333-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134048333522141333-video.mp4",
+      "durationSeconds": 32.1,
+      "note": "Sequential 32s benchmark running the exact same vertical drama prompt across Muse Video 2, Wan 3.0, HappyWan, and Seedance 2.5 with labeled cuts."
+    },
+    {
+      "id": "pon708-942386",
+      "title": "78s Original Indie Anime MV: Art Student Whose Shadow Moves One Beat Ahead",
+      "titleZh": "78 秒原创独立动画 MV《AIなんてクソくらい》：快人一拍的影子叙事",
+      "category": "mv",
+      "author": {
+        "name": "こづつみPON",
+        "handle": "pon708",
+        "url": "https://x.com/pon708"
+      },
+      "sourceUrl": "https://x.com/pon708/status/2134025890048942386",
+      "publishedAt": "2026-12-18T20:39:55Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134025890048942386-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134025890048942386-video.mp4",
+      "durationSeconds": 78.2,
+      "note": "Full 78s stylized 2D anime music video following art student Ritsu whose shadow acts one beat ahead of her across graphic transitions and synchronized track."
+    },
+    {
+      "id": "300baud-879875",
+      "title": "Sci-Fi Office Comedy: Alien IT Rep Resolves an HR Reply-All Crisis",
+      "titleZh": "科幻职场喜剧短片：外星 IT 客服处理 HR 全员回复危机（32 秒）",
+      "category": "short-drama",
+      "author": {
+        "name": "300Baud",
+        "handle": "300baud",
+        "url": "https://x.com/300baud"
+      },
+      "sourceUrl": "https://x.com/300baud/status/2134003072791879875",
+      "publishedAt": "2026-12-18T19:09:15Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134003072791879875-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134003072791879875-video.mp4",
+      "durationSeconds": 32.5,
+      "note": "32.5s multi-shot workplace comedy combining deadpan alien support dialogue, breakroom reaction cuts, and natural fluorescent office lighting."
+    },
+    {
+      "id": "akxstcyy-004865",
+      "title": "15s Single-Take Smartphone R2V Identity-Lock Timeline",
+      "titleZh": "15 秒固定手机机位单参考图 R2V 锁脸与细微手势时间轴（含原文提示词）",
+      "category": "r2v",
+      "author": {
+        "name": "Akx",
+        "handle": "akxstcyy",
+        "url": "https://x.com/akxstcyy"
+      },
+      "sourceUrl": "https://x.com/akxstcyy/status/2134042669425004865",
+      "publishedAt": "2026-12-18T21:46:35Z",
+      "prompt": "Vertical 9:16 handheld-style static smartphone video, 15 seconds, single continuous unbroken shot. The subject is the exact young woman shown in {image1}, strictly preserving her facial structure, eyes, nose, lips, skin tone, hair color, hairstyle, bangs, body proportions, and any defining features from {image1} across every frame with complete identity consistency.\n\nCAMERA & LIGHTING: Locked-off front-facing smartphone camera placed slightly below eye level, tilted subtly upward. Natural, authentic smartphone camera quality with soft diffused daylight coming from an off-camera window on the left side of the frame, creating gentle, flattering illumination across her face and shoulders and soft shadows on the right. Clean everyday mobile video texture, natural micro-grain, realistic skin texture, no cinematic color grading or artificial studio glow.\n\nCONTINUOUS MOTION & ACTION TIMELINE:\n\n- 0s to 1.5s: Opens in a chest close-up as she leans slightly forward toward the lens, head subtly tilted left, holding relaxed, direct eye contact with softly parted lips. She then smoothly straightens up and steps one pace back into a centered waist-up medium shot.\n\n- 1.5s to 2.5s: She stands squarely facing the camera at waist-up framing, arms relaxed at her sides, chin level, calm confident gaze locked on the lens.\n\n- 2.5s to 5.0s: She raises both hands symmetrically to her jawline, hooks her fingers gently under the sides of her hair to push it back behind her shoulders, then lifts both hands slightly to smooth the top and sides of her hair neatly down around her face before lowering both arms naturally back to her sides\n\n- 5.0s to 7.0s: She slowly leans and steps back toward the camera into a closer chest-up shot, gently tilting her head toward the right side of the frame while keeping soft, composed eye contact with the lens\n\n- 7.0s to 10.5s: She briefly lowers her eyelids as she lifts the hand on the right side of the frame up to the top of her head, slowly gliding her fingers back through the side of her hair while turning her face and gaze upward and off-camera to the upper left in a natural, candid pause. At 9 seconds she smoothly brings her eyes back down to lock onto the camera while her hand finishes brushing through her hair and lowers out of frame.\n\n- 10.5s to 12.5s: Remaining in a close chest-up framing, she makes a subtle natural shoulder sway and flashes a very faint, effortless closed-mouth smile, then straightens her head upright facing the camera directly\n\n- 12.5s to 14.0s: She holds steady, poised direct eye contact with the lens, lips slightly parted, showing subtle natural breathing and a relaxed blink\n\n- 14.0s to 15.0s: She gracefully raises her hand from the lower right of the frame and lightly rests the tip of her index finger against her lower lip, maintaining a cool, direct stare into the camera until the clip ends.\n\nPERFORMANCE & PHYSICS: Fluid, natural human micro-movements, realistic hair inertia and strand flow when touched, organic finger articulation, natural eye blinks, and subtle chest breathing. Generate the entire video with no audio. No dialogue, singing, lip-syncing\n\nAudio: subtle room tone,atmospheric reverb and light clothing movement",
+      "promptSourceUrl": "https://x.com/akxstcyy/status/2134042669425004865",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134042669425004865-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134042669425004865-video.mp4",
+      "durationSeconds": 15,
+      "note": "Structured 8-beat continuous motion prompt locking facial structure, hair inertia, natural window daylight, and subtle room tone from a single {image1} reference."
+    },
+    {
+      "id": "ezheng66099-187724",
+      "title": "26s One-Take Family Dinner Comedy: Dad Outsmarts Daughter for the Drumstick",
+      "titleZh": "26 秒固定机位家庭晚餐喜剧短片（一镜到底无剪辑 + 完整原文提示词）",
+      "category": "short-drama",
+      "author": {
+        "name": "EZ",
+        "handle": "EZheng66099",
+        "url": "https://x.com/EZheng66099"
+      },
+      "sourceUrl": "https://x.com/EZheng66099/status/2134049936677187724",
+      "publishedAt": "2026-12-18T22:15:28Z",
+      "prompt": "In one continuous shot, no cuts, a candid vertical phone video of an American family at dinnertime. A six-year-old girl with brown pigtails and a yellow T-shirt sits facing us in the only visible chair, absorbed in her pink phone. Her dad, a big guy in a faded navy tee, is at the kitchen counter one step behind her. Just these two. The wooden table is bare.\n\nSoft late afternoon window light from the left. Phone locked on a tripod across the dining table at seated eye level. The whole tabletop and kitchen counter stay in one fixed view. The chair stays centered for all 26 seconds, even when both people leave the frame. Everyday suburban American kitchen, fridge magnets, natural phone exposure. They ignore the camera.\n\nLive kitchen sound, soft fridge hum, dishes touching wood. The girl speaks once in casual American English. Dad stays silent. No music or narration.\n\n0-3s: Dad gives her phone an irritated glance as he sets a whole roast chicken on the right. She spots dinner and lays her phone aside.\n\n3-7s: He brings mashed potatoes to the left side. She sits up and rubs her palms together. Standing upright beside her, he steals a slightly envious glance down at her and the drumstick she's eyeing.\n\n7-10s: He puts one white dinner plate with a fork on it right in front of her. Looking down at the plate, she softly says \"Thanks, Dad.\"\n\n10-13s: On his way back to the counter he hesitates a moment, then turns back as she reaches for the fork.\n\n13-17s: Still a little annoyed, Dad scoops her up securely around the waist and sets her down just offscreen left. The empty chair stays centered for a beat, fork on the plate.\n\n17-22s: Dad comes back alone from the left and settles into her seat. Taking his time, he steadies the roast with one hand and tears that drumstick off with the other.\n\n22-26s: He takes a big bite. He settles back, chewing with deep, quiet satisfaction. Her phone still lies beside his plate.\n\nOne still camera, one unbroken take at ordinary real-life speed. No panning, reframing or captions.",
+      "promptSourceUrl": "https://x.com/EZheng66099/status/2134049941597352057",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134049936677187724-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134049936677187724-video.mp4",
+      "durationSeconds": 26,
+      "note": "Unbroken 26s tripod kitchen comedy using subtle glances, timing pauses, and silent dad comedy beats with natural kitchen ambience and zero cuts."
+    },
+    {
+      "id": "mave-yukikaze-402703",
+      "title": "15s Original Anime Character Night-Market Dim-Sum Shop MV",
+      "titleZh": "15 秒原创角色夜市中餐馆动感运镜动画 MV（参考原画转动态）",
+      "category": "mv",
+      "author": {
+        "name": "雪風",
+        "handle": "mave_yukikaze_",
+        "url": "https://x.com/mave_yukikaze_"
+      },
+      "sourceUrl": "https://x.com/mave_yukikaze_/status/2134095587184402703",
+      "publishedAt": "2026-12-19T01:16:52Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134095587184402703-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134095587184402703-video.mp4",
+      "durationSeconds": 15,
+      "note": "Original character sheet animated into a 15s high-momentum anime music-video sequence featuring steaming dumplings, whip-pan camera moves, and glowing night-market lanterns."
+    },
+    {
+      "id": "mzixioxio155612-279115",
+      "title": "RUVESQ Three-Worlds 30s Luxury Fragrance Commercial (Rose / Ocean / Molten Gold)",
+      "titleZh": "RUVESQ 30 秒高定香水商业广告大片（玫瑰/镜海/流金三世界 + 完整中文提示词）",
+      "category": "one-take",
+      "author": {
+        "name": "实习生白菲菲",
+        "handle": "mzixioxio155612",
+        "url": "https://x.com/mzixioxio155612"
+      },
+      "sourceUrl": "https://x.com/mzixioxio155612/status/2134105977272279115",
+      "publishedAt": "2026-12-19T01:58:09Z",
+      "prompt": "RUVESQ — A FRAGRANCE IN THREE WORLDS\n\n生成一支30秒原创高端香水品牌时尚广告MV。\n\n【生成规格】\n\n总时长30.00秒，横屏16:9，1280×720，24fps，共720帧。\n\n一次性生成完整30秒，正常播放速度，多场景、多机位、多景别、电影级商业广告剪辑。\n\n完整执行所有分镜，不循环、不慢动作、不提前结束，不重复前半段画面。\n\n整体视觉融合高级定制服装秀、奢华香水广告、超现实自然景观、动态时尚杂志排版。\n\n强调真实人物摄影、产品微距摄影、电影级光影、自然布料物理运动、精致的环境特效与富有节奏的穿插剪辑。\n\n核心创意是同一瓶香水中的三种视觉元素，分别进入三个不同的世界。\n\n红色花瓣对应玫瑰花海。\n冰蓝波纹对应镜面海洋。\n金色液体对应日落沙漠。\n\n【人物与参考图锁定】\n\n严格使用@图片1作为第一帧、人物身份、面部五官和开场服装参考。\n\n严格使用@图片2作为全片唯一香水产品的外形、材质、颜色、包装比例和品牌文字参考。\n\n两张图片中的香水属于同一款产品。\n\n女主角为27岁成年东亚女性，具有辨识度的东方时尚美人面孔，深棕色杏眼，眼尾微微上扬，柔和自然的浓眉，精致立体的鼻梁，清晰的唇峰，低饱和玫瑰色嘴唇。\n\n保留参考图中画面右侧面颊上的细小痣点。\n\n黑色浓密长发，身材高挑纤细，肩颈舒展，腰线自然，四肢比例真实优雅。\n\n全片保持同一张脸、同样的五官比例、肤色和身材比例。\n\n不同世界允许改变服装、发型和配饰，人物身份不变。\n\n表情冷静、自信、神秘，眼神有吸引力，嘴唇自然闭合，只在结尾出现极淡的笑意。\n\n【香水产品锁定】\n\n原创香水品牌名称严格为：\n\nRUVESQ\n\n采用@图片2中的独特产品设计。\n\n香水瓶为不对称的流线型厚重透明玻璃，左侧较高，向画面右侧形成自然下降的弧面，底部平整。\n\n瓶身下方具有三道冰蓝色立体潮汐玻璃波纹。\n\n内部为清澈的浅香槟金色香水液体。\n\n瓶颈为精致的拉丝黄金金属。\n\n瓶盖为单片猩红色透明琉璃花瓣，边缘自然卷曲，末端向画面右侧延伸。\n\n瓶身正面只有清晰、简洁、具有间距的深色衬线英文“RUVESQ”。\n\n香水瓶为正常50ml手持香水尺寸。\n\n全片保持相同瓶型、相同瓶盖轮廓、相同品牌拼写、相同玻璃波纹和液体颜色。\n\n不出现其他品牌、其他商标、其他香水瓶或额外包装。\n\n【贯穿全片的动态杂志设计】\n\n采用16:9横屏高级时尚杂志广告构图。\n\n巨大高对比度衬线英文标题、细金色分割线、半透明色块、动态数字编号、摄影取景框、十字准星、精致条形码、局部扫描线、时尚编辑排版。\n\n文字沿横屏左右两侧展开，充分利用人物两旁留白空间。\n\n巨大英文标题位于人物背后的空间图层，人物自然遮挡部分字母。\n\n文字随镜头推进产生空间视差。\n\n章节编号与对应场景严格同步出现和消失。\n\n不同场景使用不同颜色的排版系统。\n\n玫瑰世界使用猩红色与象牙白。\n海洋世界使用冰蓝色与银白色。\n沙漠世界使用香槟金与深棕色。\n\n背景英文标题随节拍快速放大、横向滑动、纵向展开、重新组合。\n\n文字、图形与人物发生前后遮挡关系，但不遮挡人物眼睛、嘴唇或香水瓶。\n\n禁止品牌标题全程固定在画面中央。\n\n人物镜头与产品镜头必须反复交替穿插。\n\n每组高定造型都必须拥有完整全身展示、人物面部特写、服装材质特写和对应的自然景观镜头。\n\n【30秒完整动作与分镜】\n\n第1阶段｜0.00—2.00秒\nOPENING — THE FIRST LIGHT\n\n严格从@图片1开始。\n\n深金色宫殿长廊，背景拥有高大的拱形建筑、暗金色墙面与柔和的空间光线。\n\n女主站在画面右侧，穿香槟金色不对称单肩高定礼服，肩部拥有立体扇形金色褶皱设计，佩戴金色水滴耳环，黑色侧分低盘发。\n\n画面左侧的手竖直举着香水瓶，停在脸颊旁边。\n\n她安静直视镜头，轻轻眨眼。\n\n摄影机缓慢向前推进。\n\n背景巨大金色衬线英文“RUVESQ”从画面左侧暗部逐渐显现，金色细边框和条形码随节拍快速展开。\n\n一道狭窄金色光线掠过香水瓶，照亮红色花瓣瓶盖及冰蓝色玻璃底座。\n\n形成高级奢华的动态杂志封面。\n\n第2阶段｜2.00—4.00秒\nTHE BOTTLE\n\n硬切至香水瓶极近距离微距摄影。\n\n黑色镜面水台，严格还原@图片2。\n\n摄影机沿着冰蓝色玻璃波纹快速向上移动，经过香槟金色液体、金属瓶颈，最后停在红色透明花瓣瓶盖。\n\n液体轻轻晃动，玻璃内部产生真实折射与金色焦散光。\n\n随后切入瓶盖被轻轻取下的产品特写，露出金色香水喷头。\n\n金色机械结构细节清晰。\n\n背景短暂出现细金色坐标线和小型产品编号。\n\n第3阶段｜4.00—6.00秒\nTHE MIST\n\n切回宫殿人物侧面近景。\n\n女主轻轻将打开瓶盖的香水举到颈侧。\n\n食指自然落在金属喷头上，向下按压一次。\n\n细密香水雾从喷嘴喷向颈侧，逆光照亮空气中的微小液滴。\n\n摄影机迅速穿过香雾，微小液滴在镜头前逐渐变成柔软的猩红色玫瑰花瓣。\n\n花瓣从画面右侧向左侧席卷，逐渐遮满整个画面。\n\n音乐低音增强。\n\n第4阶段｜6.00—8.00秒\n01 — ROSE\n\n红色花瓣突然散开。\n\n画面进入一望无际的深红色玫瑰花海，远处是浅灰色天空和微亮的晨光。\n\n女主瞬间切换为猩红色立体花瓣高定礼服。\n\n礼服由数百片层次分明的深红色欧根纱花瓣构成，单肩拥有大型雕塑感玫瑰结构，腰部收紧，裙摆宽大，向身后展开超长拖尾。\n\n黑色复古大波浪长发，佩戴深红色宝石耳环。\n\n低机位全身镜头，从裙摆前方平滑后退。\n\n她沿着玫瑰花海中央的小径向镜头优雅走来。\n\n每一步带动礼服花瓣层层起伏，拖尾沿地面铺开。\n\n身后巨大象牙白英文“ROSE”快速放大。\n\n画面左侧浮现巨大的数字“01”。\n\n第5阶段｜8.00—10.00秒\nROSE EDITORIAL\n\n连续穿插三个镜头。\n\n8.00—8.50秒，红色礼服肩部的立体花瓣微距，透光边缘和真实织物纹理清晰可见。\n\n8.50—9.00秒，人物脸部特写，一片红色花瓣从脸颊前掠过，她抬眼直视镜头。\n\n9.00—10.00秒，宽幅全身镜头，她轻轻侧转身体，巨大的花瓣裙摆向画面一侧展开。\n\n大量红色花瓣从地面被风托起，形成具有空间深度的旋转弧线。\n\n背景英文被花瓣逐渐擦除。\n\n最后一片花瓣贴近镜头，匹配切换至香水瓶的红色琉璃瓶盖。\n\n第6阶段｜10.00—12.00秒\nFROM ROSE TO WATER\n\n纯产品镜头。\n\n完整的香水瓶从空中轻轻降落到平静的黑色水面。\n\n瓶底接触水面的一瞬间，水花向两侧对称展开，细小水珠在金色逆光下清晰可见。\n\n摄影机迅速贴近冰蓝色玻璃瓶底。\n\n玻璃中的三道蓝色波纹逐渐扩大，匹配切换成真实海面上的三道波浪。\n\n镜头穿过一道蓝色水幕。\n\n画面色调由红色瞬间切换至清澈冰蓝色。\n\n第7阶段｜12.00—15.00秒\n02 — OCEAN\n\n场景进入无边无际的镜面浅海，天空与海水在远处连成一片，海面清澈，远处具有柔和的银白色云层。\n\n女主换成冰蓝色水晶高定礼服。\n\n礼服采用银蓝色细密水晶刺绣、鱼鳞结构的立体亮片、精致水晶流苏与透明欧根纱外层，内部拥有完整不透明的冰蓝色内衬。\n\n肩部拥有向外展开的透明冰晶结构，裙摆轻盈流动。\n\n黑色湿发背头造型，佩戴细长的水滴形水晶耳环。\n\n12.00—13.00秒，低角度拍摄她的裙摆掠过浅水，水面产生自然扩散的涟漪。\n\n13.00—14.00秒，摄影机从水面迅速向上抬起，露出完整全身造型，她向镜头走出一步。\n\n14.00—15.00秒，快速切换至半身侧面，她转头看向镜头，水晶流苏仍在轻轻摆动。\n\n巨大的银白色英文“OCEAN”从海平面后方升起。\n\n画面右侧出现冰蓝色数字“02”，细银色扫描线从上向下掠过。\n\n15秒为视频中间节点。\n\n此时女主仍然站在镜面海洋中，身体保持侧身回望姿势，裙摆轻轻流动，视频继续播放，不结束、不定格、不重新开始。\n\n第8阶段｜15.00—17.00秒\nTHE TIDE\n\n15.00—15.50秒，极近距离拍摄水晶耳环上的水滴，水滴映射出蓝色海面。\n\n15.50—16.00秒，硬切至香水瓶蓝色底座的微距，玻璃波纹与水滴轮廓匹配。\n\n16.00—17.00秒，回到女主全身远景。\n\n人物站在海面中央，双臂自然舒展。\n\n脚边的海水开始违背重力，形成两道巨大的透明弧形水幕，从她身体两侧缓缓向天空升起。\n\n人物保持稳定，脸部清楚，蓝色礼服仍然完整。\n\n海水的运动逐渐加快，音乐进入高潮前的蓄力。\n\n第9阶段｜17.00—20.00秒\nWATER INTO GOLD\n\n全片最重要的视觉特效转场。\n\n17.00—18.00秒。\n\n摄影机从人物正前方平滑向外拉开，展现两侧巨大的海水水幕向天空逆流。\n\n无数透明水滴悬浮在空中，真实折射天空和人物。\n\n18.00—19.00秒。\n\n夕阳金色光线从远处海平面照入。\n\n悬浮的水滴从边缘开始逐渐变成闪耀的金色细沙。\n\n颜色由冰蓝转为香槟金，水幕保持原来的弧形运动方向。\n\n19.00—20.00秒。\n\n金色沙粒形成巨大的流动帷幕，从画面左侧向右侧彻底遮挡摄影机。\n\n遮挡最完整的瞬间完成场景与服装硬切。\n\n金色沙幕散开，镜面海洋已经切换成夕阳沙漠。\n\n服装直接切换完成，禁止水晶礼服缓慢融化或变形。\n\n第10阶段｜20.00—22.00秒\n03 — GOLD\n\n一望无际的金色沙丘，低角度夕阳，天空由浅金色过渡到柔和的深橙色。\n\n女主穿液态黄金质感的金属褶皱高定长礼服。\n\n不对称单肩设计，肩部拥有雕塑感黄金折叠结构，腰部立体收束，腰侧连接两条超长金色真丝披帛。\n\n裙身拥有密集细腻的金属褶皱，随身体运动产生不同方向的金色高光。\n\n黑色高盘发，佩戴大型雕塑感黄金耳饰。\n\n20.00—21.00秒，宽幅远景，女主站在沙丘高处，金色披帛被风向画面右侧完全展开。\n\n21.00—22.00秒，低机位快速靠近，她向前走出一步，裙摆带起少量细沙。\n\n巨大英文“GOLD”在人物身后从地平线位置升起。\n\n画面左侧浮现金色数字“03”，细密的沙粒从文字边缘飞散。\n\n第11阶段｜22.00—24.00秒\nGOLD EDITORIAL\n\n22.00—22.50秒，金色礼服表面极近特写，密集褶皱像流动的金色液体。\n\n22.50—23.00秒，匹配切换至香水瓶内部的香槟金色液体，液面随瓶身轻微倾斜。\n\n23.00—24.00秒，回到人物全身镜头。\n\n女主优雅侧转四分之一圈，金色披帛在空中划出巨大的弧线。\n\n她回头直视镜头，夕阳从肩膀边缘照出金色轮廓光。\n\n人物姿势停稳，披帛仍然随着风继续运动。\n\n第12阶段｜24.00—27.00秒\nTHREE WORLDS\n\n全片第二个视觉高潮。\n\n保持同一人物、相同面部位置、相同眼睛高度和相同身体比例。\n\n使用六个连续音乐重拍进行精准匹配剪辑。\n\n每个镜头持续0.5秒，共12帧。\n\n24.00—24.50秒，玫瑰花海，红色花瓣高定礼服，全身展示，背景出现ROSE。\n\n24.50—25.00秒，镜面海洋，冰蓝色水晶高定礼服，全身展示，背景出现OCEAN。\n\n25.00—25.50秒，夕阳沙漠，液态黄金礼服，全身展示，背景出现GOLD。\n\n25.50—26.00秒，红色琉璃瓶盖超微距，红色光线扫过。\n\n26.00—26.50秒，冰蓝色玻璃波纹超微距，蓝色水光流动。\n\n26.50—27.00秒，香槟金色液体超微距，金色光线穿透液面。\n\n每一次换装与产品切换都发生在音乐重拍。\n\n每一次都是完整清晰的瞬间切换。\n\n禁止服装融合，禁止人物换脸，禁止重复同一镜头。\n\n第13阶段｜27.00—29.00秒\nTHE SIGNATURE\n\n金色液体的反光逐渐展开，切回开场的深金色宫殿。\n\n严格恢复@图片1中的女主造型、香槟金单肩褶皱礼服、低盘发、金色耳环和手持香水姿势。\n\n人物位于画面右侧，香水瓶位于画面中央偏左。\n\n她先轻轻垂眼看向香水瓶，随后缓缓抬眼直视镜头。\n\n嘴角浮现非常克制的浅笑。\n\n摄影机缓慢推进，眼睛和香水瓶同时清晰。\n\n背景左侧出现大幅金色衬线英文：\n\nRUVESQ\n\n一条极细金色线条从文字下方展开。\n\n画面形成高级时尚杂志封底构图。\n\n第14阶段｜29.00—30.00秒\nFINAL PRODUCT\n\n切换至严格还原@图片2的产品广告画面。\n\n纯黑色背景，黑色镜面水台。\n\n一支完整的香水瓶位于画面中间偏右。\n\n红色琉璃花瓣瓶盖、冰蓝色潮汐玻璃底座、金色香水液体同时清楚可见。\n\n一圈细小的水波从瓶底向外扩散。\n\n一道柔和的金色光线从产品左侧移动至右侧。\n\n画面左侧只出现以下两行文字：\n\nRUVESQ\n\n雾落成花，潮起成金。",
+      "promptSourceUrl": "https://x.com/mzixioxio155612/status/2134106102791094627",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134105977272279115-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134105977272279115-video.mp4",
+      "durationSeconds": 30,
+      "note": "30s 16:9 single-generation commercial locking an original protagonist and fictional RUVESQ bottle across four couture looks and editorial magazine typography."
+    },
+    {
+      "id": "futaporo-894838",
+      "title": "10s Dual Original Plush Mascot Characters Playing Badminton",
+      "titleZh": "10 秒双原创毛绒角色公园打羽毛球短片（动作与双角色形象双锁）",
+      "category": "r2v",
+      "author": {
+        "name": "ふたぽろの日常",
+        "handle": "futaporo",
+        "url": "https://x.com/futaporo"
+      },
+      "sourceUrl": "https://x.com/futaporo/status/2134098474123894838",
+      "publishedAt": "2026-12-19T01:28:20Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134098474123894838-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134098474123894838-video.mp4",
+      "durationSeconds": 10,
+      "note": "Two original mascot characters holding stable proportions, sunlit plush texture, and playful jump-and-swing badminton motion across a 10s vertical clip."
+    },
+    {
+      "id": "dougsilkstone-511150",
+      "title": "72s Prague Observational Short Film: Whistling Tram Driver & The City Rhythm",
+      "titleZh": "72 秒布拉格写实纪实短片：吹口哨的电车司机带起全城节拍（含基础与分镜提示词）",
+      "category": "short-drama",
+      "author": {
+        "name": "Doug. WithSeismic · Product & Growth Creative",
+        "handle": "DougSilkstone",
+        "url": "https://x.com/DougSilkstone"
+      },
+      "sourceUrl": "https://x.com/DougSilkstone/status/2134057242064511150",
+      "publishedAt": "2026-12-18T22:44:30Z",
+      "prompt": "Photorealistic observational Czech documentary. Shot on a locked tripod with a 45mm lens. Natural perspective, soft depth of field, restrained colours, fine film grain. Available daylight, realistic shadows, imperfect skin texture. Ordinary people going about their day. Subtle expressions and unconscious movements. No posing, no looking into the camera, no cinematic camera movement, no cuts. Natural location audio only.\n\nExample scene prompts\nA middle-aged Prague tram driver quietly whistles while driving. His fingers subtly mark the rhythm against the controller. A barely perceptible smile develops.\n\nAn elderly woman riding a worn red vinyl tram seat unconsciously nods to an imaginary rhythm. She remains completely deadpan.\n\nThree empty beer mats on an oak pub table. A waiter places three freshly poured Czech pilsners down individually, from left to right. Each glass stays exactly where it lands.",
+      "promptSourceUrl": "https://x.com/DougSilkstone/status/2134057242064511150",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134057242064511150-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134057242064511150-video.mp4",
+      "durationSeconds": 72,
+      "note": "Multi-clip 72s Czech documentary-style narrative built by extracting frames from Muse Video 2 shots as character/location references and syncing subtle micro-movements to beat."
+    },
+    {
+      "id": "su-nagomi-569693",
+      "title": "30s Fictional 1980s Showa TV Music Variety Show Performance",
+      "titleZh": "30 秒虚构昭和黄金年代电视歌谣榜舞台《梦色黑电话》",
+      "category": "mv",
+      "author": {
+        "name": "すーさん",
+        "handle": "su_nagomi",
+        "url": "https://x.com/su_nagomi"
+      },
+      "sourceUrl": "https://x.com/su_nagomi/status/2134076497237569693",
+      "publishedAt": "2026-12-19T00:01:00Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134076497237569693-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134076497237569693-video.mp4",
+      "durationSeconds": 30.1,
+      "note": "Retro 1980s Japanese TV music-show stage recreation featuring ruffled pastel idol costume, tuxedo MC interview, rotary telephone prop, and vintage broadcast lighting."
+    },
+    {
+      "id": "orodrigocaetano-368481",
+      "title": "Missing Sun: 15s Monochrome Rock Band Chorus MV",
+      "titleZh": "15 秒黑白暗黑摇滚乐队副歌 MV《Missing Sun》（原创曲目实测）",
+      "category": "mv",
+      "author": {
+        "name": "𝕽𝖔𝖉𝖗𝖎𝖌𝖔 𝕮𝖆𝖊𝖙𝖆𝖓𝖔",
+        "handle": "orodrigocaetano",
+        "url": "https://x.com/orodrigocaetano"
+      },
+      "sourceUrl": "https://x.com/orodrigocaetano/status/2134081974394368481",
+      "publishedAt": "2026-12-19T00:22:46Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134081974394368481-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134081974394368481-video.mp4",
+      "durationSeconds": 15,
+      "note": "Creator paired an original rock chorus with a fictional band in moody monochrome storm lighting, testing stage energy and vocal lip-sync cadence in Muse Video 2."
+    },
+    {
+      "id": "runa-himuro-527248",
+      "title": "13s Gothic Dark-Fantasy Anime Sequence: Shattering Mirrors Under the Full Moon",
+      "titleZh": "13 秒哥特暗黑奇幻原创角色动画《冰室露娜》：满月碎镜一镜展现",
+      "category": "one-take",
+      "author": {
+        "name": "氷室るな",
+        "handle": "runa_himuro_",
+        "url": "https://x.com/runa_himuro_"
+      },
+      "sourceUrl": "https://x.com/runa_himuro_/status/2134087995544527248",
+      "publishedAt": "2026-12-19T00:46:42Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134087995544527248-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134087995544527248-video.mp4",
+      "durationSeconds": 13,
+      "note": "Stylized dark-fantasy anime clip showcasing an original white-haired character transitioning from blue blade aura through floating glass shards to a full-moon silhouette."
     }
   ]
 }
