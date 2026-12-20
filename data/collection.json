@@ -7,7 +7,7 @@
   "description": "Curated Meta Muse Video 2 (4–30s 720p, native 48 kHz stereo audio, up to 20 reference images + 5 audio references, $0.08/s) creator videos, verbatim prompts, and an installable Agent Skill connected to the hosted SunoMV MCP server (suno.bi/api/mcp). Music videos, comparisons, 30s one-takes, and R2V route to SunoMV; short drama and anime storytelling route to DramaSo.",
   "descriptionZh": "精选 Meta Muse Video 2（单镜 4–30 秒、720p、48 kHz 原生立体声、最多 20 张参考图 + 5 段参考音频、$0.08/秒）创作者视频与原文提示词，首屏内置可一行安装的 Agent Skill 与托管付费 SunoMV MCP（suno.bi/api/mcp，默认模型 muse-video-2，32 cr/s）。音乐 MV / 对比 / 30 秒一镜 / 多参考图分流至 SunoMV，短剧与番剧叙事分流至 DramaSo。",
   "model": "Meta Muse Video 2",
-  "collectedOn": "2026-12-19",
+  "collectedOn": "2026-12-20",
   "publicationCutoffUtc": "2026-12-16T18:00:00Z",
   "maxDurationSeconds": 120,
   "topics": [
@@ -73,6 +73,11 @@
     "summaryZh": "一行安装 Meta Muse Video 2 提示词与工作流 Skill，直连托管 SunoMV MCP（默认视频模型已切至 `muse-video-2`，`32 cr/s`，每次扣费前先报价再执行）。"
   },
   "news": [
+    {
+      "date": "2026-12-20",
+      "en": "Daily refresh: +13 verified Meta Muse Video 2 videos (+3 verbatim public prompts: 30s FPV red-canyon plunge, 12s summer coastal anime MV, and before/after MMA R2V continuity) plus Muse 2 vs MiniMax H3 & v1 comparisons — now 96 videos (23 verbatim prompts) from 89 creators.",
+      "zh": "每日增量更新：新增 13 条核验通过的 Meta Muse Video 2 原创视频（含 +3 条作者原文提示词：30 秒红岩大峡谷 FPV 俯冲、12 秒夏日悬崖动画 MV、MMA 训练前后 R2V 连续性实测）及 vs MiniMax H3 / 初代 Muse 对比——累计 96 条视频（23 条原文提示词），来自 89 位创作者。"
+    },
     {
       "date": "2026-12-19",
       "en": "Daily refresh: +14 verified Meta Muse Video 2 videos (+4 verbatim public prompts, including 72s Prague tram film, 30s RUVESQ fragrance commercial, 26s one-take family comedy, and 90s Nokia-cam ball mouse tutorial) — now 83 videos (20 verbatim prompts) from 77 creators.",
@@ -1696,6 +1701,253 @@
       "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134087995544527248-video.mp4",
       "durationSeconds": 13,
       "note": "Stylized dark-fantasy anime clip showcasing an original white-haired character transitioning from blue blade aura through floating glass shards to a full-moon silhouette."
+    },
+    {
+      "id": "azed-ai-019797",
+      "title": "30s Close-Up Emotional Acting Transition: Doubt to Tears to Warm Smile",
+      "titleZh": "30 秒特写镜头复杂情绪演技过渡：迟疑 → 落泪 → 释然微笑",
+      "category": "short-drama",
+      "author": {
+        "name": "Amira Zairi",
+        "handle": "azed_ai",
+        "url": "https://x.com/azed_ai"
+      },
+      "sourceUrl": "https://x.com/azed_ai/status/2134288677107019797",
+      "publishedAt": "2026-12-19T14:04:08Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134288677107019797-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134288677107019797-video.mp4",
+      "durationSeconds": 30,
+      "note": "Continuous 30s cinema-lit close-up testing subtle facial micro-expressions and emotional arc transitions in Muse Video 2 without identity drift."
+    },
+    {
+      "id": "sakatayasha-770777",
+      "title": "Side-by-Side Same-Prompt Comparison: Muse Video 2 (1 min) vs MiniMax H3 (3 min)",
+      "titleZh": "同提示词左右分屏实测：Muse Video 2（1 分钟）vs MiniMax H3（3 分钟）",
+      "category": "comparison",
+      "author": {
+        "name": "Sakata",
+        "handle": "sakatayasha",
+        "url": "https://x.com/sakatayasha"
+      },
+      "sourceUrl": "https://x.com/sakatayasha/status/2134150037894770777",
+      "publishedAt": "2026-12-19T04:53:14Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134150037894770777-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134150037894770777-video.mp4",
+      "durationSeconds": 30.1,
+      "note": "30s side-by-side comparison on natural window-lit portrait expressions and smartphone realism, contrasting Muse Video 2 (~1 min gen) against MiniMax H3 (~3 min gen)."
+    },
+    {
+      "id": "chrisonss-849005",
+      "title": "Before & After MMA Training Single Hard-Cut R2V Continuity Test",
+      "titleZh": "MMA 训练前后单硬切 R2V 锁脸与汗水疲劳质感实测（含完整原文提示词）",
+      "category": "r2v",
+      "author": {
+        "name": "chris",
+        "handle": "chrisonss",
+        "url": "https://x.com/chrisonss"
+      },
+      "sourceUrl": "https://x.com/chrisonss/status/2134352487024849005",
+      "publishedAt": "2026-12-19T18:17:41Z",
+      "prompt": "=== VIDEO & REFERENCE CONSISTENCY ===\n\nVertical 9:16 ultra-realistic iPhone video, 11.9 seconds, 30 FPS. Authentic TikTok-style before-and-after MMA training video, consisting of two consecutive shots separated by a single hard cut.\n\nUse the attached image as the exact visual reference and starting frame. Preserve the woman's facial identity, facial proportions, skin tone, athletic body shape, hairstyle, clothing and physical characteristics throughout both sequences.\n\nMaintain the same oversized charcoal-black cropped sweatshirt, fitted black athletic shorts, white crew socks and white sneakers. Do not redesign, beautify or modify her appearance.\n\n=== ACTION & NATURAL MOVEMENT ===\n\nBEFORE MMA TRAINING (0–6s):\n\n0–1s: She starts close to the camera, leaning forward with one arm extended toward the phone as if she has just started recording. She looks directly into the lens with a relaxed, neutral expression.\n\n1–2.5s: She straightens her posture and takes several small steps backward, revealing her full athletic outfit. Her arms hang naturally beside her body as she briefly looks downward before returning her gaze toward the camera.\n\n2.5–4s: She slowly rotates her body into a side and three-quarter rear pose, casually looking back toward the camera over her shoulder. Her arms remain relaxed, and her weight shifts naturally between her legs.\n\n4–6s: She continues rotating until she faces the camera again. Her hair swings naturally with the momentum of the turn. She finishes with a small, genuine smile and relaxed posture.\n\nHARD CUT — AFTER MMA TRAINING (approximately 6s):\n\n6–8s: The same woman stands facing the stationary camera immediately after an intense MMA training session. Her hair is noticeably messy, partially tied into a loose, disheveled bun, with damp strands falling across her forehead and cheeks. She wears black MMA training gloves and a black mouthguard. Her arms hang heavily beside her body, and she looks visibly exhausted.\n\n8–10s: She slowly rotates into a three-quarter side and rear pose, looking back toward the camera with a tired expression. Her movements are slightly slower and heavier than in the first sequence. Her shoulders remain relaxed, and her chest moves subtly with post-workout breathing.\n\n10–11s: She turns back toward the camera and raises both gloved hands into a casual, playful shrug, as if acknowledging how exhausted and messy she looks. She tilts her head slightly and begins smiling.\n\n11–11.9s: She walks toward the camera, leans forward and smiles widely, revealing her black mouthguard. Her sweaty face and messy hair become clearly visible in close-up. She extends one arm toward the phone to stop recording. The video ends abruptly.\n\n=== POST-WORKOUT SWEAT & FATIGUE REALISM ===\n\nThe difference between the before and after sequences must be immediately noticeable but completely natural.\n\nAfter training, her forehead, temples, nose, cheeks, upper lip, neck and exposed abdomen have a realistic, uneven layer of perspiration. Include tiny individual sweat droplets, irregular moist highlights, slightly flushed cheeks and damp hair strands sticking naturally to her skin.\n\nSweat must interact physically with the overhead lighting, producing small specular reflections rather than an artificial glossy skin effect.\n\nHer hair appears genuinely disheveled from intense physical activity, with loose strands, uneven volume and damp sections. Her facial expression conveys believable physical exhaustion combined with playful satisfaction.\n\nInclude subtle heavy breathing through natural chest and shoulder movements, slightly lowered eyelids and relaxed facial muscles.\n\nNo exaggerated sweat, artificial water spray, oily plastic-looking skin or theatrical exhaustion.\n\n=== CAMERA REALISM ===\n\nAuthentic stationary iPhone camera positioned on a stable surface at approximately waist height, with a slightly upward-facing angle and imperfect framing.\n\nBoth sequences use a fixed, ordinary smartphone perspective. The subject changes size within the frame only by physically moving toward or away from the camera.\n\nAllow a slight difference in camera angle and positioning between the two sequences, consistent with separately recorded before-and-after clips.\n\nInclude subtle natural motion blur during body rotations, realistic smartphone lens distortion and minor camera movement when she reaches toward the phone at the beginning and end.\n\nNo cinematic camera movements, artificial zoom, tracking shots or professional stabilization.\n\n=== HUMAN REALISM & PHYSICS ===\n\nNatural irregular blinking, subtle eye movements, realistic facial muscle transitions and slightly asymmetrical expressions.\n\nEvery step, body rotation and gesture must include believable weight transfer, natural joint movement, realistic balance and physical inertia.\n\nHer hair reacts naturally to gravity and body rotations, with individual strands moving independently. Her sweatshirt folds and shifts naturally around her torso and arms.\n\nThe MMA gloves maintain consistent shape, material and positioning throughout the second sequence. The black mouthguard remains anatomically positioned inside her mouth and becomes clearly visible during her final smile.\n\nPreserve realistic athletic muscle definition and consistent body proportions throughout both sequences.\n\n=== ENVIRONMENT, LIGHTING & IMAGE QUALITY ===\n\nOrdinary indoor changing-room atmosphere with cream-colored walls, a brown wooden door, simple ceiling panels and warm overhead artificial lighting.\n\nThe first sequence features a light-colored tiled floor and wooden furniture partially visible on the right. The second sequence takes place in a similar room with a brown patterned floor and a slightly different camera angle.\n\nPreserve the mundane, imperfect appearance of a real indoor training facility. No cinematic environment or staged background.\n\nAuthentic iPhone image quality with mild digital compression, realistic smartphone sharpening, subtle noise, natural skin texture and occasional motion softness.\n\nNo beauty filters, skin smoothing, artificial background blur, cinematic color grading or professional studio lighting.\n\n=== AUDIO LAYER (COMPLETELY SILENT) ===\n\nGenerate the entire video with no audio. No dialogue, singing, lip-syncing, footsteps, heavy breathing sounds, clothing rustle, glove friction, phone handling sounds, environmental sounds or background music.\n\nAll breathing and physical movements remain visually realistic but completely silent. Music will be added separately in post-production.\n\n=== STRICT CONSISTENCY & NEGATIVE CONSTRAINTS ===\n\nNo facial identity drift, face morphing, body deformation, changing body proportions, unnatural fingers, distorted gloves, disappearing mouthguard, robotic movements, exaggerated expressions, artificial sweat, floating hair or flickering textures.\n\nOnly one abrupt hard cut between the before-training and after-training sequences. No transition effects, slow motion, speed ramps, captions, text, watermarks or overlays.\n\nThe final result must look indistinguishable from an authentic TikTok before-and-after MMA training video recorded by the exact woman in the attached reference image, showing her transformation from fresh and composed to sweaty, exhausted, messy-haired and genuinely happy after training.",
+      "promptSourceUrl": "https://x.com/chrisonss/status/2134352487024849005",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134352487024849005-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134352487024849005-video.mp4",
+      "durationSeconds": 11.9,
+      "note": "11.9s vertical iPhone R2V benchmark pairing a single reference image with a structured before/after hard cut preserving identity, outfit, MMA gloves, mouthguard, and post-workout perspiration."
+    },
+    {
+      "id": "luccaaiart-214382",
+      "title": "30s Realistic Korean Restaurant Dining Multi-Shot Scene",
+      "titleZh": "30 秒写实韩式餐厅用餐多景别直出（汤锅热气与动作细节）",
+      "category": "one-take",
+      "author": {
+        "name": "aiLucca",
+        "handle": "luccaaiart",
+        "url": "https://x.com/luccaaiart"
+      },
+      "sourceUrl": "https://x.com/luccaaiart/status/2134109995063214382",
+      "publishedAt": "2026-12-19T02:14:07Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134109995063214382-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134109995063214382-video.mp4",
+      "durationSeconds": 30,
+      "note": "30s sunlit restaurant slice-of-life clip maintaining food physics, steaming stew macro inserts, utensil handling, and natural dining gestures."
+    },
+    {
+      "id": "drewfromweb3-502877",
+      "title": "Before/After Video-to-Video Edit: Swapping a Live Club DJ with a Plush Mascot",
+      "titleZh": "视频转视频参考替换对比：黑白电音现场 DJ 无缝替换为毛绒玩偶角色",
+      "category": "r2v",
+      "author": {
+        "name": "Drew",
+        "handle": "Drewfromweb3",
+        "url": "https://x.com/Drewfromweb3"
+      },
+      "sourceUrl": "https://x.com/Drewfromweb3/status/2134375379259502877",
+      "publishedAt": "2026-12-19T19:48:39Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134375379259502877-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134375379259502877-video.mp4",
+      "durationSeconds": 27.8,
+      "note": "27.8s side-by-side video editing showcase replacing a real monochrome nightclub DJ with a plush character in one Muse Video 2 prompt while keeping crowd, lighting, and deck motion synced."
+    },
+    {
+      "id": "amynys-585694",
+      "title": "15s Twilight Rooftop Coming-of-Age Original Anime Short",
+      "titleZh": "15 秒暮色天台治愈系原创竖屏动漫短片",
+      "category": "short-drama",
+      "author": {
+        "name": "Amy G",
+        "handle": "amynys",
+        "url": "https://x.com/amynys"
+      },
+      "sourceUrl": "https://x.com/amynys/status/2134423537750585694",
+      "publishedAt": "2026-12-19T23:00:01Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134423537750585694-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134423537750585694-video.mp4",
+      "durationSeconds": 15,
+      "note": "15s vertical original hand-drawn anime narrative moving from quiet window reflection up a stairwell into an open pastel-sunset sky."
+    },
+    {
+      "id": "okz-mo-121485",
+      "title": "30s Continuous FPV Cliff Plunge Over Red Sandstone Canyon & Desert",
+      "titleZh": "30 秒西北红岩大峡谷一镜到底 FPV 俯冲穿越（含 3500 字分段英文提示词）",
+      "category": "one-take",
+      "author": {
+        "name": "okz okz",
+        "handle": "okz_mo",
+        "url": "https://x.com/okz_mo"
+      },
+      "sourceUrl": "https://x.com/okz_mo/status/2134364477521121485",
+      "publishedAt": "2026-12-19T19:05:20Z",
+      "prompt": "A single physically continuous 30-second forward FPV flight\nOVER THE EDGE of a colossal red sandstone plateau, plunging\ninto a deep desert canyon and flying out over an immense\ngolden desert in northwestern China.\n\nOne uninterrupted real-time shot from beginning to end.\n\n0–2 seconds: From the first frame the camera is racing forward\njust 20 cm above a fractured crimson sandstone plateau.\nRust-red gravel, jagged stones and golden sand streak past\nboth edges. Directly ahead the entire plateau abruptly\nENDS in empty air.\n\n2–4 seconds: Shoot straight off the precipice without slowing\ndown. The ground vanishes beneath the viewer. In one smooth,\nstomach-dropping forward pitching move, look STRAIGHT DOWN\nthe face of a tremendous vertical cliff toward a tiny winding\ngolden dry riverbed hundreds of meters below.\n\n4–13 seconds: PLUNGE downward like a stone, accelerating\nbeside the towering sandstone cliff at arm's length.\nThe immense layered red rock wall always on the LEFT,\nthe enormous open chasm on the RIGHT.\n\nStay beside the cliff, never touching the rock.\nAncient sandstone layers and jagged ledges rush UP past\nthe lens with tremendous parallax. Streaks of sunlit dust\npeel away. The golden sandy canyon floor rushes closer\nat terrifying speed.\n\n13–15 seconds: Just before reaching the ground smoothly\npull out of the dive in a fast powerful swooping arc\nthrough a thin wisp of desert dust and skim barely 30 cm\nabove the same golden dry riverbed.\n\n15–18 seconds: Race straight ahead following the winding\nsandy riverbed. Bank right around a massive red sandstone\nbuttress and rocket through a narrow twisting canyon.\nTowering sculpted walls fly backward past both sides\nof the lens. Alternating sunlight and shadow flash across\nthe sand.\n\n18–20 seconds: A gigantic natural sandstone arch appears\ndirectly ahead. Fly straight THROUGH its enormous opening\nat full speed, passing beneath the massive stone ceiling.\n\nThe confined canyon suddenly opens wide into a breathtaking\npanorama of endless golden sand dunes, isolated crimson\nsandstone towers and distant layers of immense red mountains\nbeneath a pale blue desert sky.\n\n20–30 seconds: Keep travelling FORWARD and UP in the very\nsame shot, smoothly climbing above this exact desert basin.\n\nKeep a monumental flat-topped sandstone mesa centered and\nvisible continuously ahead. The same winding dry riverbed\nand nearest golden dunes recede down the lower edge of\nthe frame as we climb, revealing wider and wider views\nof the immense desert stretching across the horizon.\n\nLong afternoon shadows fall across thousands of sculpted\nsand dunes. Fine wisps of sand drift over their golden\ncrests. Distant mountains fade into soft amber haze.\n\nKeep climbing forward through the final frame.\n\n14mm ultra-wide action camera, natural late afternoon\nsunlight from the front-left, crimson sandstone, burnt\norange rock, golden sand, cool natural shadows,\nphotorealistic expedition cinematography, realistic gravity,\nnatural inertia and authentic motion blur.\n\nOne physically continuous flight through the same landscape.\nAll new scenery is revealed through actual camera movement.\nThe terrain remains completely stable.\n\nNo cuts, no time jumps, no teleportation, no artificial zoom,\nno fade or freeze, no landscape transformation, no people,\nno animals, no vehicles, no drone parts, no buildings,\nno roads, no lettering, no music, no speech.\n\nSound is dry desert wind building into a tremendous wind\nroar during the plunge, giving way to deep canyon echoes\nand finally soft expansive wind above the open desert.",
+      "promptSourceUrl": "https://x.com/okz_mo/status/2134364657414807741",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134364477521121485-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134364477521121485-video.mp4",
+      "durationSeconds": 30,
+      "note": "Physically continuous 30s real-time FPV flight plunging off a crimson sandstone plateau, skimming 30 cm above a dry riverbed, and soaring over golden desert dunes with building wind roar."
+    },
+    {
+      "id": "alexkoumpas-270416",
+      "title": "1990s Practical-Puppet Mobster Cat 4:3 Phonk Montage",
+      "titleZh": "90 年代实体木偶风黑帮橘猫 4:3 Phonk 节奏短片（R2V 串联工作流）",
+      "category": "mv",
+      "author": {
+        "name": "Alex Koumpas",
+        "handle": "alexkoumpas",
+        "url": "https://x.com/alexkoumpas"
+      },
+      "sourceUrl": "https://x.com/alexkoumpas/status/2134430016029270416",
+      "publishedAt": "2026-12-19T23:25:46Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134430016029270416-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134430016029270416-video.mp4",
+      "durationSeconds": 19.1,
+      "note": "19s 4:3 practical-puppet homage built from 1 Nano Banana 3 character still fed into three 8s Muse Video 2 R2V clips hard-cut every 2s to an 808 phonk track with native SFX underneath."
+    },
+    {
+      "id": "meme2p00-292375",
+      "title": "Same-Prompt Generation Upgrade: Muse Built-In v1 vs Muse Video 2",
+      "titleZh": "同提示词代际对比：Muse 内置初代模型 vs Muse Video 2（夜景海风人像）",
+      "category": "comparison",
+      "author": {
+        "name": "MEme",
+        "handle": "MeME2P00",
+        "url": "https://x.com/MeME2P00"
+      },
+      "sourceUrl": "https://x.com/MeME2P00/status/2134172396798292375",
+      "publishedAt": "2026-12-19T06:22:05Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134172396798292375-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134172396798292375-video.mp4",
+      "durationSeconds": 15.4,
+      "note": "15.4s side-by-side comparison isolating Muse Video 2 improvements in eye focus, wind-blown hair strands, skin micro-detail, and dusk waterfront depth."
+    },
+    {
+      "id": "alex-tctr-155758",
+      "title": "15s Seven-Outfit Fashion Lookbook Ad with Readable Typography (One Prompt)",
+      "titleZh": "单提示词 15 秒七套高定穿搭 Lookbook 商业广告（画面动态英文排版清晰可读）",
+      "category": "one-take",
+      "author": {
+        "name": "Alex | TCTR",
+        "handle": "Alex_TCTR",
+        "url": "https://x.com/Alex_TCTR"
+      },
+      "sourceUrl": "https://x.com/Alex_TCTR/status/2134432924544155758",
+      "publishedAt": "2026-12-19T23:37:19Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134432924544155758-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134432924544155758-video.mp4",
+      "durationSeconds": 15,
+      "note": "Zero-edit 15s studio lookbook cycling seven distinct outfits on one model with clean kinetic editorial titles (\"LOOK 04 SPORT\", \"LOOK 07 CHARCOAL\") generated directly in-frame."
+    },
+    {
+      "id": "mssevier-693249",
+      "title": "15s Monochrome Candlelit Dinner Comedy Dialogue Scene",
+      "titleZh": "15 秒黑白烛光晚餐双人对话喜剧片段《Don’t We Look Good》",
+      "category": "short-drama",
+      "author": {
+        "name": "Ms. Sevier",
+        "handle": "MsSevier_",
+        "url": "https://x.com/MsSevier_"
+      },
+      "sourceUrl": "https://x.com/MsSevier_/status/2134460846868693249",
+      "publishedAt": "2026-12-20T01:28:16Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134460846868693249-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134460846868693249-video.mp4",
+      "durationSeconds": 15,
+      "note": "High-contrast black-and-white two-shot dinner banter demonstrating natural timing, table props, and conversational back-and-forth in Muse Video 2."
+    },
+    {
+      "id": "rainandust-378793",
+      "title": "12s Summer Coastal Cliffside Anime Travel MV (128 BPM City-Pop + Full Prompt)",
+      "titleZh": "12 秒夏日海边悬崖剧场版画风动画旅行 MV（128 BPM 节奏同步 + 完整中文提示词）",
+      "category": "mv",
+      "author": {
+        "name": "寻辰沐雨",
+        "handle": "Rainandust",
+        "url": "https://x.com/Rainandust"
+      },
+      "sourceUrl": "https://x.com/Rainandust/status/2134291294155378793",
+      "publishedAt": "2026-12-19T14:14:32Z",
+      "prompt": "附带图片是主角与场景的唯一标准参考。将输入图片解读为角色和画风参考，严格保持主角的面部、铂金色波浪长发、浅蓝灰色瞳孔、体型、头顶的黑色太阳镜、两侧深红色蝴蝶结发带、白色露肩荷叶边夏日连衣裙、多层金色项链、带金色链条的编织草编肩包、线稿和配色不变。从第一帧起呈现全屏完整画面，不显示设定图、边框或网格线。\n\n12秒，16:9。\n\n剧场版动画品质的夏日海岛旅行MV。舞台是阳光明媚的海边悬崖观景步道，碧蓝海水、白色悬崖、海浪与蓝天白云构成开阔背景。用生动表情、轻快转身与步伐、被海风吹动的头发和裙摆，表现主角初见大海时的惊喜与自由感。镜头语言要有动感和节奏，但保留海风吹拂时的呼吸感，形成轻快动作与安静凝望之间的张弛变化。不要女仆咖啡厅、室内场景或待客动作。\n\n海边悬崖上的木质围栏与碎石观景步道，远处是白色石灰岩悬崖、独立海蚀柱、沙滩和层层白色浪花。海面从近处透明的青绿色过渡到远处深蓝色，阳光在水面形成细碎闪光。天空清澈，分布蓬松积云。前景可出现被风吹动的野草、白色小花和木围栏，形成视差；远处只有少量海鸥自然飞过，不出现其他近距离人物。精细手绘动画背景美术，与主角保持同一画风。正午偏午后的明亮日光，柔和天光填充阴影，头发边缘和白色裙摆带清透轮廓光，保留参考图原有高明度蓝、白、金配色。\n\n全片以紧贴主角的近景为基础，以面部特写、胸像和腰部以上中景为主；即使短暂出现全身，也要让人物占满画面高度，不做遥远风景镜头。使用近距离广角、轻微鱼眼、俯拍、仰拍和克制的荷兰角。镜头随主角动作加速，在捕捉到眼神、笑容或转身定格的瞬间减速。木围栏、野草、花瓣和海鸥从镜头近处掠过，产生强烈视差。头发、红色发带、裙摆、项链和草编包随身体动作自然摆动，并略有延迟。硬切与音乐重音同步，也可用前景野草或飞鸟遮挡完成转场。关键处只使用白色星形闪光、浅蓝光点和细小海沫图形，不使用爱心贴纸。关键姿势清晰，动作有明确起势、加速、停顿和收势。\n\n从能看清整张脸、头顶太阳镜和两侧红色发带的超近距离广角镜头开始。海风迎面吹来，几缕铂金色长发横过画面前景；主角先望向画外的大海，听见浪声后转头看向镜头，眼睛微微睁大，随即露出明亮笑容。右手抬起轻轻按住被风吹起的一侧发丝，左手自然垂在身侧，草编包贴在腰旁。镜头随她转头的动作快速后拉到腰部以上，木围栏从画面左下角掠过，身后完整展开碧蓝海湾和白色悬崖。最后她向镜头轻快眨一下眼，音乐第一记重音落下时硬切。\n\n镜头降到木围栏高度并与主角并行移动。主角沿悬崖步道小步轻跑，白色裙摆和长发被海风托起，红色发带在身后飘动，草编包随步伐小幅摆动。前景野草、白色小花和围栏木桩高速掠过，远处海浪保持缓慢翻涌，形成速度差。一只海鸥从镜头正前方横穿画面，主角露出短暂惊讶表情，身体轻侧避开，随后回头看向镜头笑起来。镜头随避让动作轻微倾斜并迅速恢复水平，再沿她的视线急降向悬崖下拍打礁石的浪花；浪花溅起并遮满画面下半部的瞬间硬切。\n\n节奏放缓。主角停在木围栏旁，双手轻扶栏杆，上半身微微前倾，侧脸望向远处海平线。斜前方近景同时收进她的侧脸、被风吹动的发梢、金色项链和远处闪光海面。镜头缓慢绕到她正前方并靠近面部；她把右手伸向镜头与海面之间，像要触碰阳光在水面留下的闪光，指尖停在画面前景，浅蓝光点从指尖附近轻轻散开。她收回手，目光从海面移回镜头，表情由安静转为柔和微笑。背景海浪、云影和发丝持续自然运动，音乐密度降低。\n\n音乐重新推向高潮。主角离开围栏，在步道中央轻快转身一圈，白色裙摆展开成流畅弧面，长发与红色发带在空中划出连续轨迹；镜头以近距离广角绕她快速移动半圈，悬崖、海面和天空在背景中形成环绕视差。转身结束时她稳稳停住，裙摆和发梢延迟落下。镜头迅速贴近，主角双手背在身后，上半身向镜头前倾，整张脸和头顶占满画面。她轻轻歪头，露出灿烂笑容，用右手食指轻轻点向镜头；镜头轻微晃动，白色星形闪光与细小海沫图形迸开。最后她眨一只眼，身后巨浪拍向白色悬崖，与音乐最后的重音同步结束。\n\nBPM128。明亮清爽的夏日城市流行与轻电子流行纯音乐，加入木吉他扫弦、清透钢琴、柔和合成器和轻快鼓点。主角转头、脚步、转身、硬切和最后点向镜头都与音乐节拍同步；6〜9秒降低音乐密度，突出海浪与风声，9秒起重新进入高潮。加入海浪拍岸、海风、碎石步道脚步声、裙摆摩擦声、远处海鸥声和少量清脆流行音效。不加入歌唱、清晰对白和旁白。\n\n主角变成另一个人、复制主角、改变面部、发型、瞳色、体型或服装。摘掉或改变头顶太阳镜、深红色发带、金色项链和草编包。出现女仆装、咖啡厅、室内桌椅、托盘、餐具或待客动作。近距离出现其他人物。阴天、夜晚、暴雨或灰暗海面。实拍背景、照片素材、3DCG质感。主角与背景画风不一致。长时间远距离拍摄、长时间头部或面部出画。身体、关节、手指、头发或裙摆不自然变形。服装破损、走光或变成泳装。人物跌倒、撞上围栏或海鸥。镜头穿透人物、围栏或悬崖。无目的旋转、单调重复变焦、场景之间变形过渡。字幕、标题文字、标志和水印。",
+      "promptSourceUrl": "https://x.com/Rainandust/status/2134291294155378793",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134291294155378793-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134291294155378793-video.mp4",
+      "durationSeconds": 12.1,
+      "note": "12s 16:9 cel-anime music video locking an original blonde protagonist and coastal cliffside lighting across beat-synced turns, wave transitions, and 128 BPM city-pop instrumentals."
+    },
+    {
+      "id": "sinankarabalta-091284",
+      "title": "Son Bilet: 30s Rainy-Train Turkish Short Film Trailer with Native Dialogue",
+      "titleZh": "30 秒雨夜列车土耳其语短片预告《Son Bilet》（原生土耳其语对白）",
+      "category": "short-drama",
+      "author": {
+        "name": "Sinan karabalta",
+        "handle": "SinanKarabalta",
+        "url": "https://x.com/SinanKarabalta"
+      },
+      "sourceUrl": "https://x.com/SinanKarabalta/status/2134424022121091284",
+      "publishedAt": "2026-12-19T23:01:57Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134424022121091284-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134424022121091284-video.mp4",
+      "durationSeconds": 30,
+      "note": "Atmospheric 30s train-cabin dramatic monologue testing Muse Video 2 native Turkish speech intelligibility, rain-streaked glass reflections, and subdued filmic grading."
     }
   ]
 }
