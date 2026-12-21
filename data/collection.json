@@ -7,7 +7,7 @@
   "description": "Curated Meta Muse Video 2 (4–30s 720p, native 48 kHz stereo audio, up to 20 reference images + 5 audio references, $0.08/s) creator videos, verbatim prompts, and an installable Agent Skill connected to the hosted SunoMV MCP server (suno.bi/api/mcp). Music videos, comparisons, 30s one-takes, and R2V route to SunoMV; short drama and anime storytelling route to DramaSo.",
   "descriptionZh": "精选 Meta Muse Video 2（单镜 4–30 秒、720p、48 kHz 原生立体声、最多 20 张参考图 + 5 段参考音频、$0.08/秒）创作者视频与原文提示词，首屏内置可一行安装的 Agent Skill 与托管付费 SunoMV MCP（suno.bi/api/mcp，默认模型 muse-video-2，32 cr/s）。音乐 MV / 对比 / 30 秒一镜 / 多参考图分流至 SunoMV，短剧与番剧叙事分流至 DramaSo。",
   "model": "Meta Muse Video 2",
-  "collectedOn": "2026-12-20",
+  "collectedOn": "2026-12-21",
   "publicationCutoffUtc": "2026-12-16T18:00:00Z",
   "maxDurationSeconds": 120,
   "topics": [
@@ -73,6 +73,11 @@
     "summaryZh": "一行安装 Meta Muse Video 2 提示词与工作流 Skill，直连托管 SunoMV MCP（默认视频模型已切至 `muse-video-2`，`32 cr/s`，每次扣费前先报价再执行）。"
   },
   "news": [
+    {
+      "date": "2026-12-21",
+      "en": "Daily refresh (100+ milestone!): +15 verified Meta Muse Video 2 videos (+2 verbatim public prompts: Jolly 6-motion looping character sheet & 12s luxury leather-jacket triptych loop) plus Houdini MPM VFX & gait-biomechanics comparisons — now 111 videos (25 verbatim prompts) from 103 creators.",
+      "zh": "每日增量更新（突破 100 条里程碑）：新增 15 条核验通过的 Meta Muse Video 2 原创视频（含 +2 条作者原文提示词：单图 6 组循环动作角色表、2 参考图 12 秒三机位皮衣循环大片）以及 3D 白模 vs Houdini 实景解算、物理治疗师步态力学对比——累计 111 条视频（25 条原文提示词），来自 103 位创作者。"
+    },
     {
       "date": "2026-12-20",
       "en": "Daily refresh: +13 verified Meta Muse Video 2 videos (+3 verbatim public prompts: 30s FPV red-canyon plunge, 12s summer coastal anime MV, and before/after MMA R2V continuity) plus Muse 2 vs MiniMax H3 & v1 comparisons — now 96 videos (23 verbatim prompts) from 89 creators.",
@@ -1948,6 +1953,291 @@
       "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134424022121091284-video.mp4",
       "durationSeconds": 30,
       "note": "Atmospheric 30s train-cabin dramatic monologue testing Muse Video 2 native Turkish speech intelligibility, rain-streaked glass reflections, and subdued filmic grading."
+    },
+    {
+      "id": "meatmetac-089044",
+      "title": "Jolly Motion Guide: Six Looping Character Animations from One Reference Image",
+      "titleZh": "单参考图 6 组循环动作角色表（挥手/行走/好奇/开心/害羞/360°转身 + 完整原文提示词）",
+      "category": "r2v",
+      "author": {
+        "name": "Meat",
+        "handle": "MeatMETAc",
+        "url": "https://x.com/MeatMETAc"
+      },
+      "sourceUrl": "https://x.com/MeatMETAc/status/2134472889332089044",
+      "publishedAt": "2026-12-20T02:16:08Z",
+      "prompt": "IDENTITY BLOCK\nJolly, a small living creature about the size of a 3 year old child, not a toy or a doll. Keep him exactly as in the first frame: one rounded bean shaped body with no neck, light cream fur, smooth face plate, glossy black bead eyes, soft pink blush, tiny closed smile, mitten paws, stubby legs, no ears, no nose, no tail. The camera is locked and does not move or zoom. Plain clean studio background, nothing else in frame. Movements are small, soft and eased, scaled to his short limbs, never stretched to human proportions. His face stays smooth and never wrinkles, his eyes stay the same size, his mouth stays a tiny closed smile. He does not sway side to side. He ends in exactly the same pose and position as the first frame.\n\nWAVE\n0 to 1 second: he looks right at the viewer, happy to see them. 1 to 3.5 seconds: he raises one paw up beside his head, palm facing out, and waves twice, small and slow and friendly. 3.5 to 5 seconds: he lowers the paw back down to his side and stands still.\n\nWALK (6s)\n0 to 0.5 seconds: he turns to his left. 0.5 to 2.5 seconds: he takes three short steps to the side with a gentle weight shift from foot to foot, his body tipping very slightly with each step. 2.5 to 3.5 seconds: he turns around in a small curve. 3.5 to 5.5 seconds: he walks three short steps back to exactly where he started. 5.5 to 6 seconds: he turns to face the viewer again and stands still.\n\nCURIOUS\n0 to 1 second: he stands still facing the viewer. 1 to 1.5 seconds: his eyes catch something interesting just off frame to the left. 1.5 to 3 seconds: he tilts his whole body to one side like a puppy tilting its head, takes one small step toward it, and gives one slow blink. 3 to 3.8 seconds: he holds the tilt for a moment, wondering. 3.8 to 5 seconds: he straightens up, steps back to where he started and faces the viewer again.\n\nEXCITED\n0 to 1 second: he stands still facing the viewer. 1 to 1.5 seconds: he sees something wonderful right in front of him and his eyes close into happy upturned arcs, like ^^. 1.5 to 3.5 seconds: he claps his mitten paws together quickly three times in front of his chest and does a happy little stomp in place, left foot then right foot, his feet staying on the ground. 3.5 to 4.2 seconds: his eyes open again, still delighted. 4.2 to 5 seconds: his paws go back to his sides and he stands still, facing the viewer.\n\nSHY\n0 to 1 second: he stands still facing the viewer. 1 to 2 seconds: he gets bashful and brings both paws up to his cheeks. 2 to 3.5 seconds: he tucks himself in a little and turns his body slightly away, his eyes glancing back at the viewer. 3.5 to 5 seconds: he slowly turns back to face the viewer and lowers his paws to his sides.\n\nTURNAROUND\n0 to 5 seconds: he turns slowly in place a full 360 degrees with small shuffling steps, arms relaxed at his sides: first his side, then his smooth rounded back with no tail, then his other side, and he ends facing the viewer, standing still.",
+      "promptSourceUrl": "https://x.com/MeatMETAc/status/2134472892125429925",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134472889332089044-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134472889332089044-video.mp4",
+      "durationSeconds": 30,
+      "note": "Six seamless 5–6s character motion loops (Wave, Walk, Curious, Excited, Shy, Turnaround) generated from one clean front-view reference using a shared Identity Block prompt."
+    },
+    {
+      "id": "simulart-598022",
+      "title": "Sunlit Garden Breakfast Opening Scene: Mid-Action Realism Promptcraft",
+      "titleZh": "午后花园早餐开场戏：以“镜头抓拍真实瞬间”代替画面描述的电影感实测",
+      "category": "short-drama",
+      "author": {
+        "name": "Rich Kids of AI",
+        "handle": "simulart",
+        "url": "https://x.com/simulart"
+      },
+      "sourceUrl": "https://x.com/simulart/status/2134499295126598022",
+      "publishedAt": "2026-12-20T04:01:03Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134499295126598022-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134499295126598022-video.mp4",
+      "durationSeconds": 10,
+      "note": "10s naturalistic opening scene illustrating four Muse Video 2 directing principles: enter mid-scene, give concrete character detail, keep subtle camera imperfection, and hold the final seconds for reaction."
+    },
+    {
+      "id": "kaanakz-980880",
+      "title": "20s Home-Camera Found-Footage Father & Daughter Clip with Native Turkish Speech",
+      "titleZh": "20 秒家用手持 DV 风格父女互动（原生土耳其语对白 + 结尾刻意画面故障）",
+      "category": "one-take",
+      "author": {
+        "name": "Kaan",
+        "handle": "kaanakz",
+        "url": "https://x.com/kaanakz"
+      },
+      "sourceUrl": "https://x.com/kaanakz/status/2134708894504980880",
+      "publishedAt": "2026-12-20T17:53:56Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134708894504980880-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134708894504980880-video.mp4",
+      "durationSeconds": 20,
+      "note": "20s casual home-video clip structured with a 7-part found-footage template and 5-second beat blocks, demonstrating natural Turkish speech cadence and intentional end-of-tape glitch."
+    },
+    {
+      "id": "bunnoneta-090640",
+      "title": "28s Original Japanese Song Chorus Anime MV: Soaring Arrow Pastel Town",
+      "titleZh": "28 秒原创日语歌副歌动画 MV《きゅんきゅん急上昇》（Q 版角色乘红箭头飞跃小镇）",
+      "category": "mv",
+      "author": {
+        "name": "bun｜40代会社員、AIエージェント4人と副業実験中",
+        "handle": "bunnoneta",
+        "url": "https://x.com/bunnoneta"
+      },
+      "sourceUrl": "https://x.com/bunnoneta/status/2134550930033090640",
+      "publishedAt": "2026-12-20T07:26:14Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134550930033090640-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134550930033090640-video.mp4",
+      "durationSeconds": 28.6,
+      "note": "Original music chorus paired with a playful 28.6s hand-drawn anime MV featuring expressive chibi character reactions and dynamic city-flyover shots."
+    },
+    {
+      "id": "lopez-gillopez-440873",
+      "title": "39s Sci-Fi Comedy Short: Asking My AI Assistant to Clone Me",
+      "titleZh": "39 秒科幻喜剧短片：让 AI 助手克隆自己后彻底失控",
+      "category": "short-drama",
+      "author": {
+        "name": "Gil Lopez",
+        "handle": "lopez_gillopez",
+        "url": "https://x.com/lopez_gillopez"
+      },
+      "sourceUrl": "https://x.com/lopez_gillopez/status/2134753675310440873",
+      "publishedAt": "2026-12-20T20:51:52Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134753675310440873-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134753675310440873-video.mp4",
+      "durationSeconds": 38.8,
+      "note": "38.8s narrative comedy built with GPT-6.3 Astra, Nano Banana Pro, and Meta Muse Video 2 across living-room couch shots and phone-call reaction cuts."
+    },
+    {
+      "id": "tetumemo-292801",
+      "title": "Prompt Anatomy A/B Study: Generic \"Walk & Run\" vs Physical-Therapist Gait Biomechanics",
+      "titleZh": "提示词解剖学 A/B 对比实验：普通“走路小跑”vs 物理治疗师步态生物力学指令",
+      "category": "comparison",
+      "author": {
+        "name": "テツメモ｜AI図解×検証｜Newsletter",
+        "handle": "tetumemo",
+        "url": "https://x.com/tetumemo"
+      },
+      "sourceUrl": "https://x.com/tetumemo/status/2134802313483292801",
+      "publishedAt": "2026-12-21T00:05:08Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134802313483292801-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134802313483292801-video.mp4",
+      "durationSeconds": 10,
+      "note": "Side-by-side 10s controlled test showing how explicit pelvic center, heel-strike, knee-bend absorption, and airborne trot-phase cues visibly improve anime walk/run physics in Muse Video 2."
+    },
+    {
+      "id": "vgtpro-310225",
+      "title": "43s Dramatic Dialogue Short: Elderly Man Calls a \"Pharmacy\" and Reaches a Night-Shift Cook",
+      "titleZh": "43 秒深夜电话对戏短片：每晚打错药店电话的老人与夜班厨师",
+      "category": "short-drama",
+      "author": {
+        "name": "Vas Gutnik",
+        "handle": "vgtpro",
+        "url": "https://x.com/vgtpro"
+      },
+      "sourceUrl": "https://x.com/vgtpro/status/2134764525400310225",
+      "publishedAt": "2026-12-20T21:34:59Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134764525400310225-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134764525400310225-video.mp4",
+      "durationSeconds": 43.5,
+      "note": "43.5s multi-shot dramatic short highlighting Muse Video 2 acting restraint—natural pauses, attentive listening, and warm kitchen-vs-bedroom cross-cutting."
+    },
+    {
+      "id": "princedoesai-583498",
+      "title": "Before → After Video-to-Video Relighting, Outfit & Studio Background Replacement",
+      "titleZh": "视频转视频重打光对比：素颜白墙条纹衫原片一键变为电影级黑西装摄影棚",
+      "category": "r2v",
+      "author": {
+        "name": "Prince does AI",
+        "handle": "princedoesai",
+        "url": "https://x.com/princedoesai"
+      },
+      "sourceUrl": "https://x.com/princedoesai/status/2134819072701583498",
+      "publishedAt": "2026-12-21T01:11:44Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134819072701583498-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134819072701583498-video.mp4",
+      "durationSeconds": 23.2,
+      "note": "23.2s video-to-video edit transforming a plain-room striped-tee talking clip into a cinema-lit blazer studio shot while keeping facial performance and lip movement intact."
+    },
+    {
+      "id": "okomedaisyuki-710228",
+      "title": "30s Single-Generation Festive Christmas-Tree Anime Dance MV",
+      "titleZh": "单次直出 30 秒圣诞树前二次元唱跳动画 MV（原生人声伴奏 + 角色一致）",
+      "category": "mv",
+      "author": {
+        "name": "しおやき",
+        "handle": "Okomedaisyuki",
+        "url": "https://x.com/Okomedaisyuki"
+      },
+      "sourceUrl": "https://x.com/Okomedaisyuki/status/2134817681790710228",
+      "publishedAt": "2026-12-21T01:06:12Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134817681790710228-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134817681790710228-video.mp4",
+      "durationSeconds": 30,
+      "note": "30s vertical single-pass dance clip holding a purple-haired anime character, holiday costume, warm tree bokeh, and synchronized vocals without mid-clip drift."
+    },
+    {
+      "id": "kazuotani-865542",
+      "title": "32s Fictional K-Pop Boy Group Rooftop MV (\"NØV:5 — Afterimage\") from Album Cover Only",
+      "titleZh": "仅凭专辑封面参考图一次直出 32 秒虚构 K-Pop 男团首尔夜景天台 MV",
+      "category": "mv",
+      "author": {
+        "name": "Kazutoshi Otani",
+        "handle": "kazuotani",
+        "url": "https://x.com/kazuotani"
+      },
+      "sourceUrl": "https://x.com/kazuotani/status/2134650699262865542",
+      "publishedAt": "2026-12-20T14:02:41Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134650699262865542-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134650699262865542-video.mp4",
+      "durationSeconds": 32.4,
+      "note": "32.4s five-member nighttime Seoul rooftop choreography sequence generated in one Muse Video 2 pass using only the fictional group album jacket art as reference."
+    },
+    {
+      "id": "maxcasu-520975",
+      "title": "30s Neon Warehouse Hip-Hop Animals Music Video",
+      "titleZh": "30 秒霓虹仓库潮牌羽绒服动物说唱团 MV",
+      "category": "mv",
+      "author": {
+        "name": "max casu",
+        "handle": "MaxCasu",
+        "url": "https://x.com/MaxCasu"
+      },
+      "sourceUrl": "https://x.com/MaxCasu/status/2134759933027520975",
+      "publishedAt": "2026-12-20T21:16:44Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134759933027520975-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134759933027520975-video.mp4",
+      "durationSeconds": 30,
+      "note": "30s high-energy music video starring puffer-jacket bulldogs and cats rapping in sync under magenta/cyan warehouse club lighting."
+    },
+    {
+      "id": "insanysays-255739",
+      "title": "30s Multi-Location Winter Cafe Vlog from Character Sheet (Upscaled 1080p)",
+      "titleZh": "30 秒多场景冬日探店 Vlog（Seedream 5 Pro 角色设定图 → Muse Video 2 锁脸直出）",
+      "category": "r2v",
+      "author": {
+        "name": "Awais",
+        "handle": "insanysays",
+        "url": "https://x.com/insanysays"
+      },
+      "sourceUrl": "https://x.com/insanysays/status/2134596471706255739",
+      "publishedAt": "2026-12-20T10:27:12Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134596471706255739-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134596471706255739-video.mp4",
+      "durationSeconds": 30,
+      "note": "30s lifestyle vlog maintaining one character identity from indoor mirror fit-check through snowy window pastry shop to cozy warm-lit diner table."
+    },
+    {
+      "id": "nuruk-log-474690",
+      "title": "12s Three-Angle Leather Jacket Luxury Fashion Triptych Loop (2 Ref Images + Prompt)",
+      "titleZh": "2 张参考图 + 1 条提示词直出 12 秒三机位皮衣时尚循环大片（含完整英文提示词）",
+      "category": "r2v",
+      "author": {
+        "name": "nuruk",
+        "handle": "nuruk_log",
+        "url": "https://x.com/nuruk_log"
+      },
+      "sourceUrl": "https://x.com/nuruk_log/status/2134531472627474690",
+      "publishedAt": "2026-12-20T06:08:55Z",
+      "prompt": "Create a 12-second, 16:9 luxury outerwear film with synchronized sound. Use @Image1 for the same adult model, blunt black bob, freckles, black leather jacket, single silver snap and straight zipper throughout. Use @Image2 for the three-panel layout and lighting. Each panel is a separate moving camera angle on the same woman. Only the center shows her face.\n\n0-2s. Open full-screen on the black leather shoulder in motion. A streak of silver light races along the curved seam. On the first bass hit, two vertical cuts snap open to reveal the triptych from @Image2.\n\n2-6s. Left, track the leather grain. Center, she turns sharply over her shoulder and locks eyes with the lens. Her bob swings, then settles. Right, she takes one step away, seen from behind. Keep the panel edges crisp and still.\n\n6-9s. The center panel pushes the others off screen. Match cut from the glint in her eye to the silver collar snap. Pull back to the waist-up pose in @Image1 as she squares her shoulders.\n\n9-12s. Hold her gaze for one beat. She pivots past the lens. Her shoulder fills the frame, matching the opening seam, light and direction of movement for a seamless loop.\n\nCool ivory studio, deep blacks, tactile leather, natural skin, fine film grain. Original minimal 120 BPM runway beat, dry metallic clicks on cuts, soft leather creak on the turn. No speech, vocals, text, logos or face morphing.",
+      "promptSourceUrl": "https://x.com/nuruk_log/status/2134531475659985198",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134531472627474690-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134531472627474690-video.mp4",
+      "durationSeconds": 12,
+      "note": "12s seamless-loop editorial outerwear spot combining @Image1 (model & jacket) and @Image2 (three-panel layout) with a 120 BPM runway beat, match-cut snap close-up, and tactile leather foley."
+    },
+    {
+      "id": "dhavall15-040729",
+      "title": "VFX Benchmark: 3D Clay Previs → Muse Video 2 vs Real Houdini MPM Snow Simulation",
+      "titleZh": "VFX 工业级对比：3D 白模预演喂 Muse Video 2 vs 真实 Houdini MPM 积雪解算",
+      "category": "comparison",
+      "author": {
+        "name": "Dhaval Parmar",
+        "handle": "dhavall15",
+        "url": "https://x.com/dhavall15"
+      },
+      "sourceUrl": "https://x.com/dhavall15/status/2134676449437040729",
+      "publishedAt": "2026-12-20T15:45:00Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134676449437040729-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134676449437040729-video.mp4",
+      "durationSeconds": 8.4,
+      "note": "8.4s four-panel VFX test comparing one-shot Muse Video 2 render from a GPT-6.3 Astra 3D clay previs against a production Houdini MPM shot (praising camera/tile tracking while noting 720p & logo limits)."
+    },
+    {
+      "id": "akaneko-p-177228",
+      "title": "30s Pure Text-to-Video: White Cat in a Quiet Sunlit Study Room (Ambient Audio)",
+      "titleZh": "无参考图纯文生 30 秒一镜到底：午后阳光书房里的白猫与自然环境音",
+      "category": "one-take",
+      "author": {
+        "name": "あかねこP",
+        "handle": "akaneko_P",
+        "url": "https://x.com/akaneko_P"
+      },
+      "sourceUrl": "https://x.com/akaneko_P/status/2134832307383177228",
+      "publishedAt": "2026-12-21T02:04:20Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134832307383177228-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134832307383177228-video.mp4",
+      "durationSeconds": 30,
+      "note": "30s zero-reference text-to-video clip holding steady cat anatomy, sunlit curtain shadows, and gentle natural room ambience across a full continuous half-minute take."
     }
   ]
 }
