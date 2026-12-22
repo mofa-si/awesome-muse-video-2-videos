@@ -7,7 +7,7 @@
   "description": "Curated Meta Muse Video 2 (4–30s 720p, native 48 kHz stereo audio, up to 20 reference images + 5 audio references, $0.08/s) creator videos, verbatim prompts, and an installable Agent Skill connected to the hosted SunoMV MCP server (suno.bi/api/mcp). Music videos, comparisons, 30s one-takes, and R2V route to SunoMV; short drama and anime storytelling route to DramaSo.",
   "descriptionZh": "精选 Meta Muse Video 2（单镜 4–30 秒、720p、48 kHz 原生立体声、最多 20 张参考图 + 5 段参考音频、$0.08/秒）创作者视频与原文提示词，首屏内置可一行安装的 Agent Skill 与托管付费 SunoMV MCP（suno.bi/api/mcp，默认模型 muse-video-2，32 cr/s）。音乐 MV / 对比 / 30 秒一镜 / 多参考图分流至 SunoMV，短剧与番剧叙事分流至 DramaSo。",
   "model": "Meta Muse Video 2",
-  "collectedOn": "2026-12-21",
+  "collectedOn": "2026-12-22",
   "publicationCutoffUtc": "2026-12-16T18:00:00Z",
   "maxDurationSeconds": 120,
   "topics": [
@@ -73,6 +73,11 @@
     "summaryZh": "一行安装 Meta Muse Video 2 提示词与工作流 Skill，直连托管 SunoMV MCP（默认视频模型已切至 `muse-video-2`，`32 cr/s`，每次扣费前先报价再执行）。"
   },
   "news": [
+    {
+      "date": "2026-12-22",
+      "en": "Daily refresh: +14 verified Meta Muse Video 2 videos (+6 verbatim public prompts: MJ V9 sci-fi acting & comedy trailer, 30s Forbidden City golden-hour IMAX one-take, Tokyo Christmas POV, and kinetic menswear lookbook) — now 125 videos (31 verbatim prompts) from 115 creators.",
+      "zh": "每日增量更新：新增 14 条核验通过的 Meta Muse Video 2 原创视频（含 +6 条作者原文提示词：Midjourney V9 科幻告别独白与预告片、30 秒故宫黄金时刻 IMAX 一镜到底、东京晴空塔圣诞夜 POV 与高定男装动态排版）——累计 125 条视频（31 条原文提示词），来自 115 位创作者。"
+    },
     {
       "date": "2026-12-21",
       "en": "Daily refresh (100+ milestone!): +15 verified Meta Muse Video 2 videos (+2 verbatim public prompts: Jolly 6-motion looping character sheet & 12s luxury leather-jacket triptych loop) plus Houdini MPM VFX & gait-biomechanics comparisons — now 111 videos (25 verbatim prompts) from 103 creators.",
@@ -2238,6 +2243,272 @@
       "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134832307383177228-video.mp4",
       "durationSeconds": 30,
       "note": "30s zero-reference text-to-video clip holding steady cat anatomy, sunlit curtain shadows, and gentle natural room ambience across a full continuous half-minute take."
+    },
+    {
+      "id": "cavecoder-444092",
+      "title": "30s Post-Match Neighborhood Soccer Handheld Interview (Single Prompt)",
+      "titleZh": "单提示词 30 秒阿根廷社区球赛赛后手持采访实拍感直出",
+      "category": "one-take",
+      "author": {
+        "name": "Gabriel - The Coder Cave",
+        "handle": "CaveCoder",
+        "url": "https://x.com/CaveCoder"
+      },
+      "sourceUrl": "https://x.com/CaveCoder/status/2135030259766444092",
+      "publishedAt": "2026-12-21T15:10:55Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135030259766444092-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135030259766444092-video.mp4",
+      "durationSeconds": 30,
+      "note": "30s casual outdoor amateur-football handheld interview capturing natural sweat, jersey texture, plastic bottle handling, and spontaneous Spanish speech."
+    },
+    {
+      "id": "maxescu-514178",
+      "title": "25s Unbroken Sci-Fi Feature-Film Acting Monologue: Rover Driver Saying Goodbye (MJ V9 + Prompt)",
+      "titleZh": "Midjourney V9 首帧 → 25 秒一镜到底科幻片告别独白演技实测（含完整英文提示词）",
+      "category": "short-drama",
+      "author": {
+        "name": "Alex Patrascu",
+        "handle": "maxescu",
+        "url": "https://x.com/maxescu"
+      },
+      "sourceUrl": "https://x.com/maxescu/status/2135099680971514178",
+      "publishedAt": "2026-12-21T19:46:46Z",
+      "prompt": "[Image 1] is a frame from a science-fiction feature film. Make the 25-second scene it belongs to, beginning on the exact frame of Image 1 and keeping its people, faces, clothes, place, light and colour. One single continuous shot with no cuts: it holds the frontal close-up of Image 1, screen light on her wet skin, and barely moves. A rover driver on the last shift of a fifteen-year mission talks to her machine on another world as she parks it for good. Spoken lines: She: \"Okay, old girl. Last hill.\" She watches. \"Ninety days, they gave you. Fifteen years.\" A small proud laugh. \"Park facing east. No. East. There.\" She breathes out. \"You'll get the sunrise.\" Her finger hovers. \"I'm switching your heater off now.\" Her eyes shine. \"Good girl.\" Award-level screen acting, completely believable: small and unforced, the thought arriving in the eyes before each line, breath catching, voices low and natural with real pauses, nothing theatrical. Shot on RED V-RAPTOR with a Laowa Argus spherical lens, wide aperture, shallow depth of field: the eyes stay precisely focused, lights far behind become large soft round highlights, pores and wet skin texture stay visible, restrained handheld breathing with focus following small head movements. Each line is spoken once, clearly, in the order written, by the person named; the last word comes a few seconds before the end and the scene finishes in silence on a living face. Photoreal live action. Native production sound and the spoken voices only, no music. No captions, no subtitles, no titles, no added text; the camera and lens describe the image only. End on a lit frame that is still in motion.",
+      "promptSourceUrl": "https://x.com/maxescu/status/2135099680971514178",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135099680971514178-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135099680971514178-video.mp4",
+      "durationSeconds": 25,
+      "note": "Starts from a single Midjourney V9 frontal close-up and holds 25 unbroken seconds of restrained screen acting as a rover driver shuts down her 15-year machine for the last time."
+    },
+    {
+      "id": "ddjcxx-292529",
+      "title": "Prompt Formula A/B Test: \"8K Cinematic Perfection\" vs \"Intentional Imperfection\" in Muse Video 2",
+      "titleZh": "同模型提示词去 AI 味对比：传统“8K 电影光效”vs“主动造瑕疵”实测（同台词）",
+      "category": "comparison",
+      "author": {
+        "name": "硅基废话",
+        "handle": "DDJCXX",
+        "url": "https://x.com/DDJCXX"
+      },
+      "sourceUrl": "https://x.com/DDJCXX/status/2134891617249292529",
+      "publishedAt": "2026-12-21T06:00:00Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134891617249292529-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134891617249292529-video.mp4",
+      "durationSeconds": 18,
+      "note": "18s side-by-side pure text-to-video comparison inside Muse Video 2 proving how specifying imperfect lighting, rain reflections, and candid framing removes glossy AI look."
+    },
+    {
+      "id": "maxescu-968607",
+      "title": "25s Fast-Cut Sci-Fi Comedy Theatrical Trailer (~20 Shots from 1 MJ V9 Still + Prompt)",
+      "titleZh": "单张 Midjourney V9 剧照 → 25 秒 20 镜快切科幻喜剧院线预告片（含原文提示词）",
+      "category": "short-drama",
+      "author": {
+        "name": "Alex Patrascu",
+        "handle": "maxescu",
+        "url": "https://x.com/maxescu"
+      },
+      "sourceUrl": "https://x.com/maxescu/status/2134999097668968607",
+      "publishedAt": "2026-12-21T13:07:05Z",
+      "prompt": "[Image 1] is a frame from a feature film, a science-fiction comedy. Make its fast-cut 25-second theatrical trailer: about twenty shots, hard cuts, every shot in the world, design and palette of Image 1, building to a climax. Tone: funny from the first shot, quick comic timing, visual gags, dry spoken lines, real stakes played straight",
+      "promptSourceUrl": "https://x.com/maxescu/status/2134999097668968607",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134999097668968607-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134999097668968607-video.mp4",
+      "durationSeconds": 25,
+      "note": "Expands one Midjourney V9 still into an ~20-shot fast-cut sci-fi comedy theatrical trailer keeping world design, color palette, and deadpan visual gags consistent."
+    },
+    {
+      "id": "rovvmut-506702",
+      "title": "15s High-Fashion Menswear Lookbook with Kinetic Graphic Overlays (Full Prompt)",
+      "titleZh": "15 秒男士高定 Lookbook 动态杂志排版大片（HEIS / 05 SPORT / 08 TAILORING + 完整提示词）",
+      "category": "one-take",
+      "author": {
+        "name": "Heisenberg",
+        "handle": "rovvmut_",
+        "url": "https://x.com/rovvmut_"
+      },
+      "sourceUrl": "https://x.com/rovvmut_/status/2135012923999506702",
+      "publishedAt": "2026-12-21T14:02:02Z",
+      "prompt": "15-second high-fashion lookbook video with animated graphic design overlays. Same man throughout: man in his mid-30s with dark hair, well groomed beard and mustache, black rectangular sunglasses, confident expression with occasional slight smile. Studio setting with continuous falling white particles. Bold black, white, and red graphic system: large sans-serif typography that animates in (slides, scales, and reveals), numbered looks, color blocks, abstract lines, grids, and barcodes that move and settle.\n\n0–1.5s: Full-body of the man standing in an oversized grey suit jacket and wide grey trousers over a black t-shirt, hands in pockets. Large white “01” animates in on the left. “FASHION LOOKBOOK” and “PARIS MILAN LONDON” appear above. Abstract white lines and a barcode slide into place on the dark grey background. Particles fall.\n\n1.5–3s: Medium shot, man in the grey suit turns his head. Massive white “HEIS” letters slam and scale into frame with red accent bars sliding across. Cut to close-up of his face as the text holds and subtle UI lines move.\n\n3–4.5s: Full-body of the man in a black leather bomber jacket and dark wide trousers, hands in pockets. Large white “02 LEATHER” text animates across the frame while geometric black and white panels and red blocks shift and lock into place.\n\n4.5–6s: Man walks forward in a cream ivory double-breasted suit. Large “03 IVORY” letters reveal and stretch across the background with marble and abstract shapes. Cut to side/back view in a burgundy leather jacket as “04 BURGUNDY” and red panels slide in and settle.\n\n6–7.5s: Close-up of the man smiling in the burgundy leather jacket as the text holds. Then close-up in a black/white/red sport racing jacket on a red background while “05 SPORT” and digital UI elements animate on screen.\n\n7.5–9s: Lower-body shot of black track pants with white side stripes and chunky sneakers on a red floor as graphic elements shift. Then the man crouches in a light-wash denim jacket and loose jeans while large white “06 DENIM” letters scale and lock behind him.\n\n9–11s: Side view of the man in a grey oversized coat with a long red scarf flowing. Full-body standing pose as large white “07 GRAPHITE” text and “FINAL LOOK” animate in with barcode and grid elements sliding into position.\n\n11–13s: Man walks then stands in a dark pinstripe double-breasted suit, white shirt, and black tie while large white “08 TAILORING” letters animate across the black background with a red bar sliding in from the top.\n\n13–15s: Final full-body of the man standing with arms crossed in a solid black suit. Big white “HEIS” text with a red vertical stripe animates and locks into place. Particles continue falling.\n\nThroughout: continuous white particles falling, clean studio lighting, sharp fashion editorial look, hard cuts between looks, all typography and graphic elements animate in with slide, scale, and reveal motion. No speech. Sound: driving electronic fashion track with deep bass, crisp percussion, and whooshes synced to the text and cut animations, playing the whole time. No dialogue.",
+      "promptSourceUrl": "https://x.com/rovvmut_/status/2135012923999506702",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135012923999506702-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135012923999506702-video.mp4",
+      "durationSeconds": 15,
+      "note": "15s studio editorial lookbook locking one male model across rapid wardrobe cuts with sliding/scaling sans-serif typography, barcodes, falling particles, and synced electronic percussion."
+    },
+    {
+      "id": "levelma100-009992",
+      "title": "Autumn Shrine Sword-Duel Original Japanese Anime Action Cut",
+      "titleZh": "红叶鸟居夕阳原创日系动画剑术对决动作镜头",
+      "category": "short-drama",
+      "author": {
+        "name": "レベルマ【生成AI情報発信】",
+        "handle": "levelma100",
+        "url": "https://x.com/levelma100"
+      },
+      "sourceUrl": "https://x.com/levelma100/status/2134964476890009992",
+      "publishedAt": "2026-12-21T10:49:31Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134964476890009992-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134964476890009992-video.mp4",
+      "durationSeconds": 6.9,
+      "note": "6.9s original hand-drawn anime action clash beneath glowing maple trees and a sunset torii gate with clean blade streaks and airborne camera tracking."
+    },
+    {
+      "id": "preda2005-690195",
+      "title": "12s Pure T2V Tokyo Christmas Night POV Walk with Intentional Camera Flaws (Full JP Prompt)",
+      "titleZh": "纯文生 12 秒东京晴空塔圣诞夜第一视角散步（刻意写入噪点与半拍跟焦 + 完整日文提示词）",
+      "category": "one-take",
+      "author": {
+        "name": "Marcio Lima 利真 マルシオ 💎",
+        "handle": "Preda2005",
+        "url": "https://x.com/Preda2005"
+      },
+      "sourceUrl": "https://x.com/Preda2005/status/2135168943186690195",
+      "publishedAt": "2026-12-22T00:22:00Z",
+      "prompt": "クリスマスの東京。イルミネーションが輝く夜の街を、彼女と二人で歩いている。\n\n彼氏が自分のスマートフォンで、何気なく彼女を撮影している一人称視点の動画。\n\n彼女は少し前を歩きながら、ふと振り返り、自然な笑顔でカメラに話しかける。\n\nスマートフォン特有の夜間撮影のノイズ、暗部のざらつき、イルミネーションに反応する自動露出のわずかな揺れ、オートフォーカスの一瞬の迷いを再現する。\n\n歩くたびに生じる自然な手ブレ。彼女が突然動いたとき、カメラは半拍遅れて追いかける。\n\n肌の質感は自然に。過度な美肌補正、人工的な照明、完璧すぎる構図、映画のようなカメラワークは避ける。\n\n冬の街の環境音、足音、行き交う人々の声。\n\n恋人同士の何気ない思い出が、スマホのカメラロールに残っているような映像。\n\n縦型9:16、12秒、ノーカット、ワンテイク。",
+      "promptSourceUrl": "https://x.com/Preda2005/status/2135168944247800131",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135168943186690195-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135168943186690195-video.mp4",
+      "durationSeconds": 12,
+      "note": "Zero-reference 12s vertical POV smartphone clip demonstrating how prompting night sensor noise, exposure jitter, and half-beat camera lag achieves candid camera-roll realism."
+    },
+    {
+      "id": "123dghas-001598",
+      "title": "38s Eastern-Aesthetic Quanzhou Floral Headdress (Zanhua) Micro-Film (With Storyboard Prompt)",
+      "titleZh": "38 秒泉州蟳埔簪花东方美学微电影：孙子笨拙为奶奶戴簪花（附分段中文提示词）",
+      "category": "short-drama",
+      "author": {
+        "name": "野生观察员",
+        "handle": "123dghas",
+        "url": "https://x.com/123dghas"
+      },
+      "sourceUrl": "https://x.com/123dghas/status/2134960570487001598",
+      "publishedAt": "2026-12-21T10:34:00Z",
+      "prompt": "第1段：大远景渔村全貌（蚵壳屋顶、渔船海面）→远景巷中他提花篮走来→中景推开老宅木门。清晨薄雾。\n第2段：全景小院奶奶晒渔网→中景奶奶抬头→祖孙相见，奶奶惊喜笑。\n第3段：中景他笨拙给奶奶簪花，手抖→手部特写一朵花掉地上→中景祖孙相视而笑。\n第4段：中景奶奶握住他的手手把手教簪花，簪花围渐成形→近景祖孙相视而笑。\n第5段（待补）：中景奶奶坐镜前、他身后扶肩→缓推奶奶近景，触花、眼眶泛红却笑着。\n第6段（待补）：大远景夕阳海边祖孙坐海堤，他靠奶奶肩望海，镜头缓拉远渐暗。",
+      "promptSourceUrl": "https://x.com/123dghas/status/2134981774824308966",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134960570487001598-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134960570487001598-video.mp4",
+      "durationSeconds": 38.5,
+      "note": "Heartwarming 38.5s multi-scene coastal fishing-village short film capturing tender intergenerational expressions and hand-guided traditional floral wreath crafting."
+    },
+    {
+      "id": "meme2p00-800298",
+      "title": "4-Model Quadrant Same-Prompt Test: Muse v1 vs Muse Video 2 vs Seedance 2.6 vs Google Flow",
+      "titleZh": "四模型同屏四宫格对比：Muse 初代 vs Muse Video 2 vs Seedance 2.6 vs Google Flow（雪地小橘猫）",
+      "category": "comparison",
+      "author": {
+        "name": "MEme",
+        "handle": "MeME2P00",
+        "url": "https://x.com/MeME2P00"
+      },
+      "sourceUrl": "https://x.com/MeME2P00/status/2135003169029800298",
+      "publishedAt": "2026-12-21T13:23:16Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135003169029800298-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135003169029800298-video.mp4",
+      "durationSeconds": 10,
+      "note": "10s four-way simultaneous benchmark comparing fur physics, snow footprints, and mitten interaction across Muse v1, Muse Video 2, Seedance 2.6, and Google Flow."
+    },
+    {
+      "id": "onomatoai-307139",
+      "title": "13s Original Penguin-Hoodie Character Anime MV with Native Soundtrack (1 Illustration)",
+      "titleZh": "单张原画一次直出 13 秒原创企鹅帽角色动感动画 MV（含原生配乐）",
+      "category": "mv",
+      "author": {
+        "name": "オノマト｜AIでCMをつくる人",
+        "handle": "onomatoai",
+        "url": "https://x.com/onomatoai"
+      },
+      "sourceUrl": "https://x.com/onomatoai/status/2135190039353307139",
+      "publishedAt": "2026-12-22T01:45:49Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135190039353307139-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135190039353307139-video.mp4",
+      "durationSeconds": 13,
+      "note": "Single character illustration transformed in one Muse Video 2 generation into a stylized 13s anime music video with red-white graphic slashes, side-glance poses, and synced music."
+    },
+    {
+      "id": "juntaohello-415231",
+      "title": "30s Golden-Hour IMAX Single-Take Documentary Gliding Through the Forbidden City (Full Prompt)",
+      "titleZh": "30 秒黄金时刻 IMAX 一镜到底飞越明清故宫纪录片（锁物理常量 + 2000 字完整中文提示词）",
+      "category": "one-take",
+      "author": {
+        "name": "conrad",
+        "handle": "Juntaohello",
+        "url": "https://x.com/Juntaohello"
+      },
+      "sourceUrl": "https://x.com/Juntaohello/status/2134926417406415231",
+      "publishedAt": "2026-12-21T08:18:17Z",
+      "prompt": "【MUSE 单镜 30 秒主提示词：故宫黄金时刻纪录片】\n超写实 8K IMAX 纪录片影像，拍摄北京明清故宫（Gugong），为单次连续 30 秒不间断长镜头设计，要求画面在时间上极度稳定：零闪烁、零掉帧、零 AI 变形，物理规律严格一致。使用 ARRI Alexa 65 大画幅电影摄影机拍摄，35mm–50mm 平滑球面镜头质感，真 24fps，180 度快门角，ACEScct 自然电影级反差，细腻有机的银盐颗粒，暗部层次丰富，高光过渡干净。\n【锁定的物理常量】\n黄金时刻傍晚，低角度夕阳固定于西南偏西方向，仰角 14 度，投下细长清晰的斜影。持续微风严格锁定为从左至右 2.2 米 / 秒，以完全一致的方式吹动每一面旗帜、柳枝、袍角与香烟。建筑几何严格锁定：红色立柱笔直，墙体绝对垂直，黄琉璃屋顶左右对称，带窑烧陶瓷的光泽、发丝般的开片纹与真实的风化痕迹。没有现代游客，没有现代物件，没有突然的曝光跳变。\n【连续 30 秒单镜调度】\n00–03 秒：摄影机稳稳滑行在南北中轴线上方 90 米，笔直向北推向午门。下方是广阔对称、闪着光的黄琉璃屋顶海洋，在暖金阳光下铺开；屋脊小兽的剪影在清透的琥珀蓝天空中轮廓锐利，远处有北京特有的柔和薄霾。\n03–06 秒：阻尼平顺下降至 50 米；掠射阳光显出风化的红砖墙层、内凹的格子窗，以及高大城台两翼上手绘的青绿金彩画檐口。\n06–09 秒：低空流畅贴掠过双阙楼与墨玉色的金水河；白色石桥干净地拱在水面之上，水面泛着真实的多尺度风纹反光，严格从左向右移动，不出现频闪。\n09–12 秒：精确稳定的滑行，直接穿过午门中央石券门洞；厚重砖石拱壁以真实的视差从画面两侧快速掠过，投影深重，几何零变形。\n12–15 秒：不间断驶出，进入阳光充沛的巨大外朝广场；风化的灰色花岗岩地砖板缝清晰，拖着长长的斜影。远处汉白玉栏杆旁的仪仗丝绸旗幡，以同步的从左至右波浪状飘动。\n15–18 秒：匀速贴地滑轨，沿中央御道推进至太和门；两侧身着暗绛红与靛蓝丝袍的明清侍卫静立不动，手握仪仗戟，袍角被风轻轻掀起，同一方向向右。\n18–21 秒：平顺穿行于太和门廊下；两侧巨大的朱红木柱与铜箍柱础干净掠过，头顶雕金藻井与彩绘斗拱在暖色反弹光中清晰锐利。\n21–24 秒：广场展开，正对太和殿三层汉白玉台基；摄影机在推进中做 12 度的缓幅上摇，捕捉水晶般的石材纹理、雕龙螭首与泛光的铜香炉上的金光。\n24–27 秒：近距离滑过雕花汉白玉栏杆与一只冒烟的铜香炉；浅色檀香烟雾的细薄丝缕轻轻卷起，顺风平稳向右飘移，边缘柔和半透明，无块状噪点。\n27–30 秒：一个庄严的上升弧线揭示镜头，优雅升到太和殿重檐金顶上方，略微后拉，框入整条对称的金色宫殿轴线，尽头融进温暖的琥珀紫色暮霭，地平线稳定至最后一帧。\n二、Muse 单次直出 30 秒音频提示词（中文版）\n【MUSE 单镜 30 秒音频：杜比全景声纪录片声景】\n真实电影纪录片现场录音，96kHz/24bit 自然保真，-24 LUFS，无现代交通声，无合成嗡鸣，无突发音频断点。声学过渡与摄影机位置严格同步、物理准确，风向从左至右 2.2 米 / 秒：\n00–06 秒：开阔通透的高空风声掠过广袤瓦顶，下降过程中音高轻微降低，伴以燕翅拍击声微弱地在左右声场间移动。\n06–09 秒：静水轻拍雕花石岸，涟漪质感清晰，左声场有柔和的柳叶窸窣。\n09–12 秒：进入午门石券门洞时的自然声遮挡：高频平滑衰减约 6dB，温暖空旷的低中频拱顶共鸣（120–250Hz）包裹听者，夹杂极轻的远处脚步声残响。\n12–15 秒：骤然展开进入阳光外朝广场：红墙之间宽阔干燥的拍击回声（RT60 约 3.2 秒），伴有稀疏、有节奏的软底布靴踏在花岗岩上的脚步声。\n15–18 秒：贴地层次中，静止侍卫丝绸袍角的细微立体声摩擦、戟杆轻微的木质吱呀，以及同步轻响的旗幡拍动。\n18–21 秒：太和门斗拱下方短暂而亲密的木质顶棚共鸣，院中风声转柔。\n21–24 秒：开阔阳光下的汉白玉台基环境声，一声深沉庄严的古代铜磬从宫殿深处响起，泛音丰富、有机地绽放。\n24–27 秒：檀香阴燃的极轻嘶嘶声随微风自左向右掠过，与铜磬悠长的暖色余韵交织。\n27–30 秒：高空中暮色风势平顺回升，铜磬最后的庄严泛音自然消散，归于静谧。\n三、统一反向词（分别填入视频 / 音频负面框）\n视频反向词：闪烁、频闪、掉帧、卡顿、抖动、晃动、变形、建筑扭曲、立柱歪斜、屋顶融化、贴图滑动、烟雾沸腾、模糊、虚焦、低分辨率、CG 塑料感、虚幻引擎质感、过饱和、高光死白、暗部死黑、现代游客、现代汽车、电线、突然切镜、快速变焦、水印、文字。\n音频反向词：现代交通声、汽车喇叭、飞机嗡鸣、游客喧哗、快门声、电子合成器、激昂史诗鼓、预告片低音冲击、假风声、失真低频、削波、数码刺耳感、突然静音、爆音、嘶声。",
+      "promptSourceUrl": "https://x.com/Juntaohello/status/2134926420149404097",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134926417406415231-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134926417406415231-video.mp4",
+      "durationSeconds": 30,
+      "note": "Unbroken 30s aerial-to-courtyard dolly gliding over the Meridian Gate, Golden Water River, and Hall of Supreme Harmony with locked sun angle, wind direction, and bronze chime ambience."
+    },
+    {
+      "id": "great-jk-951834",
+      "title": "10s Seamless Pixel-Art Loop of Gwanghwamun Gate in Seoul (First & Last Frame Locked)",
+      "titleZh": "10 秒首尔光化门像素风无缝循环动画（首尾帧锁定一次成功）",
+      "category": "one-take",
+      "author": {
+        "name": "Great JK | Daily Life & AI in Korea",
+        "handle": "Great_JK_",
+        "url": "https://x.com/Great_JK_"
+      },
+      "sourceUrl": "https://x.com/Great_JK_/status/2135170303877951834",
+      "publishedAt": "2026-12-22T00:27:24Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135170303877951834-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135170303877951834-video.mp4",
+      "durationSeconds": 10,
+      "note": "Clean vertical 10s pixel-art architectural showcase locking first and last frames of Seoul Gwanghwamun Gate with drifting clouds and strolling figures."
+    },
+    {
+      "id": "scarab2000-604822",
+      "title": "15s Sunlit Tennis-Court Original Anime Scene Testing Native Russian Dialogue & Lip-Sync",
+      "titleZh": "15 秒网球场原创动画原生俄语对白与口型同步实测",
+      "category": "short-drama",
+      "author": {
+        "name": "Yevhenii Shevalov",
+        "handle": "Scarab2000",
+        "url": "https://x.com/Scarab2000"
+      },
+      "sourceUrl": "https://x.com/Scarab2000/status/2135100712799604822",
+      "publishedAt": "2026-12-21T19:50:52Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135100712799604822-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135100712799604822-video.mp4",
+      "durationSeconds": 15.1,
+      "note": "15s hand-drawn anime dialogue clip evaluating Muse Video 2 Russian speech pronunciation, facial animation, and lip-sync accuracy on original characters."
+    },
+    {
+      "id": "adam-balazy-164700",
+      "title": "One Original Character Dropped Into Four Surreal Worlds (360° Spin, Physics & Sound)",
+      "titleZh": "单角色设定图穿越四个奇幻世界实测（360° 环拍、真实物理与原生音效）",
+      "category": "r2v",
+      "author": {
+        "name": "Adam Balazy",
+        "handle": "adam_balazy",
+        "url": "https://x.com/adam_balazy"
+      },
+      "sourceUrl": "https://x.com/adam_balazy/status/2135156895992164700",
+      "publishedAt": "2026-12-21T23:34:07Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135156895992164700-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135156895992164700-video.mp4",
+      "durationSeconds": 25.8,
+      "note": "25.8s multi-world R2V stress test keeping one original character face consistent across dark portrait, office dance, and a street flooded with tumbling yellow rubber ducks."
     }
   ]
 }
