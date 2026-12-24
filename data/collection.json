@@ -7,7 +7,7 @@
   "description": "Curated Meta Muse Video 2 (4–30s 720p, native 48 kHz stereo audio, up to 20 reference images + 5 audio references, $0.08/s) creator videos, verbatim prompts, and an installable Agent Skill connected to the hosted SunoMV MCP server (suno.bi/api/mcp). Music videos, comparisons, 30s one-takes, and R2V route to SunoMV; short drama and anime storytelling route to DramaSo.",
   "descriptionZh": "精选 Meta Muse Video 2（单镜 4–30 秒、720p、48 kHz 原生立体声、最多 20 张参考图 + 5 段参考音频、$0.08/秒）创作者视频与原文提示词，首屏内置可一行安装的 Agent Skill 与托管付费 SunoMV MCP（suno.bi/api/mcp，默认模型 muse-video-2，32 cr/s）。音乐 MV / 对比 / 30 秒一镜 / 多参考图分流至 SunoMV，短剧与番剧叙事分流至 DramaSo。",
   "model": "Meta Muse Video 2",
-  "collectedOn": "2026-12-23",
+  "collectedOn": "2026-12-24",
   "publicationCutoffUtc": "2026-12-16T18:00:00Z",
   "maxDurationSeconds": 120,
   "topics": [
@@ -73,6 +73,11 @@
     "summaryZh": "一行安装 Meta Muse Video 2 提示词与工作流 Skill，直连托管 SunoMV MCP（默认视频模型已切至 `muse-video-2`，`32 cr/s`，每次扣费前先报价再执行）。"
   },
   "news": [
+    {
+      "date": "2026-12-24",
+      "en": "Daily refresh (D+7 · 150+ milestone!): +13 verified Meta Muse Video 2 videos (+3 verbatim public prompts: MJ V9 single-take acting monologue, 6-shot ARRICAM sci-fi confrontation, and 9-word sunset ocean progression) plus Muse 2 vs Seedance 2.6 subway acting benchmark and 13-look couture reel — now 153 videos (38 verbatim prompts) from 136 creators.",
+      "zh": "每日增量更新（D+7 · 突破 150 条里程碑）：新增 13 条核验通过的 Meta Muse Video 2 原创视频（含 +3 条作者原文提示词：Midjourney V9 25 秒电影级独白一镜到底、6 镜头科幻军官室对峙、9 词落日海泳三镜递进）以及 Muse 2 vs Seedance 2.6 地铁站台演技对比、30 秒 13 套高定混剪——累计 153 条视频（38 条原文提示词），来自 136 位创作者。"
+    },
     {
       "date": "2026-12-23",
       "en": "Daily refresh: +15 verified Meta Muse Video 2 videos (+4 verbatim public prompts: 360° Ming-dynasty snow-pine orbit, hand-cover outfit transition, dark-studio pizza commercial, and golden-hour selfie) plus 63s sci-fi short LAST IGNITION and 4-model mech combat benchmark — now 140 videos (35 verbatim prompts) from 126 creators.",
@@ -2799,6 +2804,253 @@
       "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/kinzarra-292964.mp4",
       "durationSeconds": 15.5,
       "note": "15.5s blind A/B unboxing test pitting a human creator video against an 11-second $0.88 Muse Video 2 clip with synchronized hand gestures and reveal."
+    },
+    {
+      "id": "maxescu-685577",
+      "title": "MJ V9 → Muse Video 2: 25s Single-Take Feature-Film Acting Monologue",
+      "titleZh": "Midjourney V9 → Muse Video 2：25 秒电影级独白一镜到底（Tesseract 调色）",
+      "category": "short-drama",
+      "author": {
+        "name": "Alex Patrascu",
+        "handle": "maxescu",
+        "url": "https://x.com/maxescu"
+      },
+      "sourceUrl": "https://x.com/maxescu/status/2135663948833685577",
+      "publishedAt": "2026-12-23T09:08:58Z",
+      "prompt": "Image 1 is a frame from a feature film. Make the 25-second scene it belongs to, beginning on the exact frame of Image 1 and keeping its people, place, light and colour. One single continuous shot with no cuts: locked on his face, a very slow push-in. He speaks to someone just beside the lens: controlled, cold, frightening, then one crack of feeling. Great screen acting: thought visible in eyes, breath and hands before any word, lines that sound overheard, not written. Shot on RED V-RAPTOR with a Laowa Argus spherical lens, wide aperture, shallow depth of field: the eyes stay precisely focused, lights far behind become large soft round highlights, gentle side light keeps pores and wet skin texture, restrained handheld breathing with focus following small head movements. You decide what happens next; let it escalate and land on a strong moment. Photoreal live action with real weight and physics. Native production sound and spoken dialogue. No captions, no titles, no added text; the camera and lens describe the image only. End on a lit frame that is still in motion.",
+      "promptSourceUrl": "https://x.com/maxescu/status/2135663948833685577",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/maxescu-685577.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/maxescu-685577.mp4",
+      "durationSeconds": 25,
+      "note": "25s unbroken RED V-RAPTOR push-in animated from a Midjourney V9 still and graded in Tesseract, showcasing restrained micro-expressions, spoken dialogue, and wet skin texture; full verbatim prompt in original post."
+    },
+    {
+      "id": "feo-ozz-206626",
+      "title": "What Really Matters on Christmas Eve — 60s Cozy Plush Short Film",
+      "titleZh": "圣诞夜真正需要的礼物：60 秒治愈系毛绒公仔动画短片",
+      "category": "short-drama",
+      "author": {
+        "name": "鉄錆",
+        "handle": "Feo_ozz",
+        "url": "https://x.com/Feo_ozz"
+      },
+      "sourceUrl": "https://x.com/Feo_ozz/status/2135865535741206626",
+      "publishedAt": "2026-12-23T22:30:00Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/feo_ozz-206626.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/feo_ozz-206626.mp4",
+      "durationSeconds": 60,
+      "note": "60s heartwarming Christmas Eve animated short with synchronized music: a Santa-hat plush companion brings a GPU gift box to a snowy bedroom before curling up beside the sleeping protagonist."
+    },
+    {
+      "id": "michoco96o8-898616",
+      "title": "Fluffy Village Walk — Takoyaki Stall & Cottage Ukulele Night (30s)",
+      "titleZh": "毛绒精灵小镇漫游：章鱼烧摊与夜间小屋弹唱（30 秒）",
+      "category": "short-drama",
+      "author": {
+        "name": "みちょこ",
+        "handle": "michoco96o8",
+        "url": "https://x.com/michoco96o8"
+      },
+      "sourceUrl": "https://x.com/michoco96o8/status/2135743865818898616",
+      "publishedAt": "2026-12-23T14:26:32Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/michoco96o8-898616.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/michoco96o8-898616.mp4",
+      "durationSeconds": 30.02,
+      "note": "30s multi-scene plush-character world tour covering a sunlit cobblestone lane, a steaming Japanese takoyaki stand, and a moonlit cottage ukulele jam with consistent mascot designs."
+    },
+    {
+      "id": "wagachanmini-254016",
+      "title": "Fluffy Mascot Morning Routine — Ice-Water Wash & Heading Out (16s)",
+      "titleZh": "毛绒萌宠忙碌早间日常：冰水洗脸与出门拿包（16 秒）",
+      "category": "one-take",
+      "author": {
+        "name": "ワガチャン 誰かの中で生きるものづくり",
+        "handle": "wagachanmini",
+        "url": "https://x.com/wagachanmini"
+      },
+      "sourceUrl": "https://x.com/wagachanmini/status/2135679785024254016",
+      "publishedAt": "2026-12-23T10:11:54Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/wagachanmini-254016.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/wagachanmini-254016.mp4",
+      "durationSeconds": 16,
+      "note": "16s vertical animated slice-of-life clip tracking a fluffy white mascot pouring water over ice, patting its face dry with a towel, and grabbing its shoulder bag by the door."
+    },
+    {
+      "id": "vibeeverything-135836",
+      "title": "Muse Video 2 vs Seedance 2.6 — Subway Platform Emotional Acting Comparison",
+      "titleZh": "Muse Video 2 对比 Seedance 2.6：地铁站台情绪演技同提示词实测",
+      "category": "comparison",
+      "author": {
+        "name": "LOOPY",
+        "handle": "VibeEverything",
+        "url": "https://x.com/VibeEverything"
+      },
+      "sourceUrl": "https://x.com/VibeEverything/status/2135664406143135836",
+      "publishedAt": "2026-12-23T09:10:47Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/vibeeverything-135836.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/vibeeverything-135836.mp4",
+      "durationSeconds": 20.04,
+      "note": "20s stacked side-by-side comparison using the identical prompt at ~1/3 the generation cost, highlighting Muse Video 2's stronger tearful micro-expressions and dialogue pacing on a night subway platform."
+    },
+    {
+      "id": "spwfeijen-695042",
+      "title": "25s Natural UGC Talking-Head Ad — Eye-Patch Skincare Monologue",
+      "titleZh": "25 秒原生音画 UGC 口播实测（眼膜护肤自然微表情）",
+      "category": "one-take",
+      "author": {
+        "name": "Stijn Feijen",
+        "handle": "spwfeijen",
+        "url": "https://x.com/spwfeijen"
+      },
+      "sourceUrl": "https://x.com/spwfeijen/status/2135752308646695042",
+      "publishedAt": "2026-12-23T15:00:05Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/spwfeijen-695042.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/spwfeijen-695042.mp4",
+      "durationSeconds": 25,
+      "note": "25s handheld smartphone-style UGC monologue generated in a single pass with natural pauses, casual eye-patch styling, and synchronized conversational voice."
+    },
+    {
+      "id": "maxescu-777384",
+      "title": "MJ V9 → Muse Video 2: 6-Shot Sci-Fi Room Confrontation (ARRICAM 500T)",
+      "titleZh": "Midjourney V9 → Muse Video 2：6 镜头科幻军官室对峙短片",
+      "category": "short-drama",
+      "author": {
+        "name": "Alex Patrascu",
+        "handle": "maxescu",
+        "url": "https://x.com/maxescu"
+      },
+      "sourceUrl": "https://x.com/maxescu/status/2135865930135777384",
+      "publishedAt": "2026-12-23T22:31:34Z",
+      "prompt": "[Image 1] is a frame from a feature film. Make the 25-second scene it belongs to, beginning on the exact frame of Image 1 and keeping its people, place, light and colour. A multi-shot scene with hard cuts, about 6 shots of different sizes and angles: his close-up, her close-up, her hand on his shoulder, the silent officers watching behind them. A confrontation in front of the whole room, voices kept low. Great screen acting: thought visible in eyes, breath and hands before any word, lines that sound overheard, not written. Shot on ARRICAM LT with Cooke S4/i lenses, Kodak VISION3 500T film look: fine organic grain, gentle highlight roll-off, detailed shadows, visible texture in skin, cloth and wet surfaces, sharp eyes, natural motion blur. You decide what happens next; let it escalate and land on a strong moment. Photoreal live action with real weight and physics. Native production sound and spoken dialogue. No captions, no titles, no added text; the camera and lens describe the image only. End on a lit frame that is still in motion.",
+      "promptSourceUrl": "https://x.com/maxescu/status/2135865930135777384",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/maxescu-777384.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/maxescu-777384.mp4",
+      "durationSeconds": 25,
+      "note": "25s multi-shot confrontation scene with hard cuts across close-ups, hand-on-shoulder beats, and silent officers watching in the background; shot-directed from one Midjourney V9 still with full verbatim prompt."
+    },
+    {
+      "id": "vliver0sane-693407",
+      "title": "Christmas Fireplace Plush Dance & Gift Reveal (12s Vertical)",
+      "titleZh": "圣诞壁炉毛绒公仔热舞与送礼短片（12 秒竖屏）",
+      "category": "mv",
+      "author": {
+        "name": "翡翠さね＠知性エンタメ系Vtuber【ΛVIA】",
+        "handle": "vliver0sane",
+        "url": "https://x.com/vliver0sane"
+      },
+      "sourceUrl": "https://x.com/vliver0sane/status/2135897735664693407",
+      "publishedAt": "2026-12-24T00:37:57Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/vliver0sane-693407.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/vliver0sane-693407.mp4",
+      "durationSeconds": 12,
+      "note": "12s festive vertical clip featuring a plush character in a Santa dress bouncing beside a lit Christmas tree and fireplace before presenting a ribboned gift box to camera."
+    },
+    {
+      "id": "onomatoai-114868",
+      "title": "Single-Icon Anime Opening Sequence with Native Music (13s)",
+      "titleZh": "单张头像驱动 13 秒原创动漫 OP（画面与配乐同出）",
+      "category": "mv",
+      "author": {
+        "name": "オノマト｜AIでCMをつくる人",
+        "handle": "onomatoai",
+        "url": "https://x.com/onomatoai"
+      },
+      "sourceUrl": "https://x.com/onomatoai/status/2135893215438114868",
+      "publishedAt": "2026-12-24T00:20:00Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/onomatoai-114868.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/onomatoai-114868.mp4",
+      "durationSeconds": 13.01,
+      "note": "13s stylized anime opening sequence driven by one penguin-hoodie character illustration and second-by-second camera transitions, with both animation and theme music generated by Muse Video 2."
+    },
+    {
+      "id": "firus04-070286",
+      "title": "YouTube Knight vs X Swordsman — 30s Original Anime Arena Battle",
+      "titleZh": "YouTube 骑士 vs X 剑士：30 秒原创日漫动作对决",
+      "category": "short-drama",
+      "author": {
+        "name": "Firus",
+        "handle": "firus04",
+        "url": "https://x.com/firus04"
+      },
+      "sourceUrl": "https://x.com/firus04/status/2135905903409070286",
+      "publishedAt": "2026-12-24T01:10:25Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/firus04-070286.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/firus04-070286.mp4",
+      "durationSeconds": 30,
+      "note": "30s high-octane 2D anime action clash pitting a red-armored bell-wielding knight against an X-emblem swordsman across shattering glass and neon floor tiles."
+    },
+    {
+      "id": "kchap75151-433915",
+      "title": "3-Shot Sunset Ocean Swim from a 9-Word Open Prompt (30s)",
+      "titleZh": "九字开放提示词直出 30 秒三镜头落日海泳实拍",
+      "category": "one-take",
+      "author": {
+        "name": "Khalil Chapman",
+        "handle": "KChap75151",
+        "url": "https://x.com/KChap75151"
+      },
+      "sourceUrl": "https://x.com/KChap75151/status/2135767402390433915",
+      "publishedAt": "2026-12-23T16:00:04Z",
+      "prompt": "Use your imagination and show me what happens next",
+      "promptSourceUrl": "https://x.com/KChap75151/status/2135767402390433915",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/kchap75151-433915.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/kchap75151-433915.mp4",
+      "durationSeconds": 30,
+      "note": "30s three-shot cinematic progression from ocean close-up to wide sunset float generated from one still frame and the 9-word prompt 'Use your imagination and show me what happens next'."
+    },
+    {
+      "id": "deliushca-816776",
+      "title": "13 Couture Looks in One 30-Second Editorial Fashion Film",
+      "titleZh": "单次 30 秒生成 13 套高定时装杂志感混剪大片",
+      "category": "mv",
+      "author": {
+        "name": "Delia Mija",
+        "handle": "deliushca",
+        "url": "https://x.com/deliushca"
+      },
+      "sourceUrl": "https://x.com/deliushca/status/2135879642053816776",
+      "publishedAt": "2026-12-23T23:26:04Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/deliushca-816776.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/deliushca-816776.mp4",
+      "durationSeconds": 30,
+      "note": "30s high-fashion editorial montage cycling seamlessly through 13 distinct runway and outdoor looks in a single 720p Muse Video 2 generation."
+    },
+    {
+      "id": "peopolyncher-354185",
+      "title": "Cyber-Spider Plush Daily Loop — Morning Commute to Night Charging (24s)",
+      "titleZh": "赛博机械蜘蛛腿毛绒崽的一天：早安出门到夜里充电入睡（24 秒）",
+      "category": "short-drama",
+      "author": {
+        "name": "山田ジュリアン",
+        "handle": "PeopoLyncher",
+        "url": "https://x.com/PeopoLyncher"
+      },
+      "sourceUrl": "https://x.com/PeopoLyncher/status/2135686963403354185",
+      "publishedAt": "2026-12-23T10:40:25Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/peopolyncher-354185.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/peopolyncher-354185.mp4",
+      "durationSeconds": 24.04,
+      "note": "24s humorous Japanese-subtitled short following an adorable plush character mounted on glowing cybernetic spider legs from morning wake-up and dusk street stroll to bedtime charging."
     }
   ]
 }
