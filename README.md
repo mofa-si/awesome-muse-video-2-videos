@@ -8,6 +8,12 @@ Curated Meta Muse Video 2 (4–30s 720p, native 48 kHz stereo audio, up to 20 re
 
 > If this helps, a ⭐ keeps it coming — new Meta Muse Video 2 work is still appearing daily and we keep adding it.
 
+## 🎬 Featured Showcase Film
+
+<a href="https://www.youtube.com/watch?v=6klpcd04Xus"><img src="https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/film/thumbnail-play.jpg" alt="Muse Video 2: The 69 Best AI Video Clips From 153 Works (3:09)" width="760"></a>
+
+**[▶ Muse Video 2: The 69 Best AI Video Clips From 153 Works (3:09)](https://www.youtube.com/watch?v=6klpcd04Xus)** — Watch the 3-minute YouTube showcase cutting 69 standout clips across Music Videos, One-Takes, Character Lock, Head-to-Head benchmarks, and Stories.
+
 ## 💝 Sponsor
 
 **[SunoMV & DramaSo](https://suno.bi/muse-video?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=sponsor)** — Run Meta Muse Video 2 (4–30s native stereo, 32 cr/s) in the browser or via hosted MCP (suno.bi/api/mcp) — built for AI music videos on SunoMV and AI short dramas on DramaSo.
@@ -35,7 +41,7 @@ claude mcp add --transport http sunomv https://suno.bi/api/mcp
 
 ## 📰 News
 
-- **2026-12-24**: Daily refresh (D+7 · 150+ milestone!): +13 verified Meta Muse Video 2 videos (+3 verbatim public prompts: MJ V9 single-take acting monologue, 6-shot ARRICAM sci-fi confrontation, and 9-word sunset ocean progression) plus Muse 2 vs Seedance 2.6 subway acting benchmark and 13-look couture reel — now 153 videos (38 verbatim prompts) from 136 creators.
+- **2026-12-24**: 🎬 Published our 3-minute YouTube showcase film (69 best clips from 153 works, clickable cover above) + Daily refresh (D+7 · 150+ milestone!): +13 verified Meta Muse Video 2 videos (+3 verbatim public prompts: MJ V9 single-take acting monologue, 6-shot ARRICAM sci-fi confrontation, and 9-word sunset ocean progression) plus Muse 2 vs Seedance 2.6 subway acting benchmark and 13-look couture reel — now 153 videos (38 verbatim prompts) from 136 creators.
 - **2026-12-23**: Daily refresh: +15 verified Meta Muse Video 2 videos (+4 verbatim public prompts: 360° Ming-dynasty snow-pine orbit, hand-cover outfit transition, dark-studio pizza commercial, and golden-hour selfie) plus 63s sci-fi short LAST IGNITION and 4-model mech combat benchmark — now 140 videos (35 verbatim prompts) from 126 creators.
 - **2026-12-22**: Daily refresh: +14 verified Meta Muse Video 2 videos (+6 verbatim public prompts: MJ V9 sci-fi acting & comedy trailer, 30s Forbidden City golden-hour IMAX one-take, Tokyo Christmas POV, and kinetic menswear lookbook) — now 125 videos (31 verbatim prompts) from 115 creators.
 - **2026-12-21**: Daily refresh (100+ milestone!): +15 verified Meta Muse Video 2 videos (+2 verbatim public prompts: Jolly 6-motion looping character sheet & 12s luxury leather-jacket triptych loop) plus Houdini MPM VFX & gait-biomechanics comparisons — now 111 videos (25 verbatim prompts) from 103 creators.

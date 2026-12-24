@@ -75,8 +75,8 @@
   "news": [
     {
       "date": "2026-12-24",
-      "en": "Daily refresh (D+7 · 150+ milestone!): +13 verified Meta Muse Video 2 videos (+3 verbatim public prompts: MJ V9 single-take acting monologue, 6-shot ARRICAM sci-fi confrontation, and 9-word sunset ocean progression) plus Muse 2 vs Seedance 2.6 subway acting benchmark and 13-look couture reel — now 153 videos (38 verbatim prompts) from 136 creators.",
-      "zh": "每日增量更新（D+7 · 突破 150 条里程碑）：新增 13 条核验通过的 Meta Muse Video 2 原创视频（含 +3 条作者原文提示词：Midjourney V9 25 秒电影级独白一镜到底、6 镜头科幻军官室对峙、9 词落日海泳三镜递进）以及 Muse 2 vs Seedance 2.6 地铁站台演技对比、30 秒 13 套高定混剪——累计 153 条视频（38 条原文提示词），来自 136 位创作者。"
+      "en": "🎬 Published our 3-minute YouTube showcase film (69 best clips from 153 works, clickable cover above) + Daily refresh (D+7 · 150+ milestone!): +13 verified Meta Muse Video 2 videos (+3 verbatim public prompts: MJ V9 single-take acting monologue, 6-shot ARRICAM sci-fi confrontation, and 9-word sunset ocean progression) plus Muse 2 vs Seedance 2.6 subway acting benchmark and 13-look couture reel — now 153 videos (38 verbatim prompts) from 136 creators.",
+      "zh": "🎬 上线 3 分钟 YouTube 精选合集片（153 选 69，点击顶部封面观看）+ 每日增量更新（D+7 · 突破 150 条里程碑）：新增 13 条核验通过的 Meta Muse Video 2 原创视频（含 +3 条作者原文提示词：Midjourney V9 25 秒电影级独白一镜到底、6 镜头科幻军官室对峙、9 词落日海泳三镜递进）以及 Muse 2 vs Seedance 2.6 地铁站台演技对比、30 秒 13 套高定混剪——累计 153 条视频（38 条原文提示词），来自 136 位创作者。"
     },
     {
       "date": "2026-12-23",
@@ -3052,5 +3052,13 @@
       "durationSeconds": 24.04,
       "note": "24s humorous Japanese-subtitled short following an adorable plush character mounted on glowing cybernetic spider legs from morning wake-up and dusk street stroll to bedtime charging."
     }
-  ]
+  ],
+  "showcaseVideo": {
+    "title": "Muse Video 2: The 69 Best AI Video Clips From 153 Works (3:09)",
+    "titleZh": "Muse Video 2 精选合集：153 条实收作品中精选 69 条（3:09）",
+    "url": "https://www.youtube.com/watch?v=6klpcd04Xus",
+    "thumbnailUrl": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/film/thumbnail-play.jpg",
+    "caption": "Watch the 3-minute YouTube showcase cutting 69 standout clips across Music Videos, One-Takes, Character Lock, Head-to-Head benchmarks, and Stories.",
+    "captionZh": "点击封面直达 YouTube 观看 3 分钟精选合集（覆盖音乐 MV、一镜到底、角色锁定、多模型对比与短片故事五大章节，含 25 条原文提示词角标）。"
+  }
 }

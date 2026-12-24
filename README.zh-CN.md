@@ -8,6 +8,12 @@
 
 > 觉得有用就点个 ⭐，Meta Muse Video 2 的新作品每天都在冒出来，我们会持续更新。
 
+## 🎬 精选合集视频
+
+<a href="https://www.youtube.com/watch?v=6klpcd04Xus"><img src="https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/film/thumbnail-play.jpg" alt="Muse Video 2 精选合集：153 条实收作品中精选 69 条（3:09）" width="760"></a>
+
+**[▶ Muse Video 2 精选合集：153 条实收作品中精选 69 条（3:09）](https://www.youtube.com/watch?v=6klpcd04Xus)** — 点击封面直达 YouTube 观看 3 分钟精选合集（覆盖音乐 MV、一镜到底、角色锁定、多模型对比与短片故事五大章节，含 25 条原文提示词角标）。
+
 ## 💝 赞助
 
 **[SunoMV & DramaSo](https://suno.bi/muse-video?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-videos&utm_content=sponsor)** — 在网页或托管 MCP（suno.bi/api/mcp）直接跑 Meta Muse Video 2（4–30 秒原生立体声、32 积分/秒），覆盖 SunoMV 音乐 MV 与 DramaSo AI 短剧全流程。
@@ -35,7 +41,7 @@ claude mcp add --transport http sunomv https://suno.bi/api/mcp
 
 ## 📰 更新记录
 
-- **2026-12-24**：每日增量更新（D+7 · 突破 150 条里程碑）：新增 13 条核验通过的 Meta Muse Video 2 原创视频（含 +3 条作者原文提示词：Midjourney V9 25 秒电影级独白一镜到底、6 镜头科幻军官室对峙、9 词落日海泳三镜递进）以及 Muse 2 vs Seedance 2.6 地铁站台演技对比、30 秒 13 套高定混剪——累计 153 条视频（38 条原文提示词），来自 136 位创作者。
+- **2026-12-24**：🎬 上线 3 分钟 YouTube 精选合集片（153 选 69，点击顶部封面观看）+ 每日增量更新（D+7 · 突破 150 条里程碑）：新增 13 条核验通过的 Meta Muse Video 2 原创视频（含 +3 条作者原文提示词：Midjourney V9 25 秒电影级独白一镜到底、6 镜头科幻军官室对峙、9 词落日海泳三镜递进）以及 Muse 2 vs Seedance 2.6 地铁站台演技对比、30 秒 13 套高定混剪——累计 153 条视频（38 条原文提示词），来自 136 位创作者。
 - **2026-12-23**：每日增量更新：新增 15 条核验通过的 Meta Muse Video 2 原创视频（含 +4 条作者原文提示词：雪松明制古风 360° 环绕一镜到底、手掌遮镜换装、黑底微距披萨商业大片与夕阳车窗回眸自拍）以及 63 秒科幻短片《LAST IGNITION》、四模型机甲近战对比——累计 140 条视频（35 条原文提示词），来自 126 位创作者。
 - **2026-12-22**：每日增量更新：新增 14 条核验通过的 Meta Muse Video 2 原创视频（含 +6 条作者原文提示词：Midjourney V9 科幻告别独白与预告片、30 秒故宫黄金时刻 IMAX 一镜到底、东京晴空塔圣诞夜 POV 与高定男装动态排版）——累计 125 条视频（31 条原文提示词），来自 115 位创作者。
 - **2026-12-21**：每日增量更新（突破 100 条里程碑）：新增 15 条核验通过的 Meta Muse Video 2 原创视频（含 +2 条作者原文提示词：单图 6 组循环动作角色表、2 参考图 12 秒三机位皮衣循环大片）以及 3D 白模 vs Houdini 实景解算、物理治疗师步态力学对比——累计 111 条视频（25 条原文提示词），来自 103 位创作者。
